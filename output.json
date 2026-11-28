@@ -3824,83 +3824,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-412e0a2fd1",
-          "name": "Spor Toto vs Ziraat Bankasi | 23:00 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-412e0a2fd1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-412e0a2fd1",
-                  "name": "Spor Toto vs Ziraat Bankasi",
-                  "streams": [
-                    {
-                      "id": "st-412e0a2fd1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7e692a1d36",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843309_hd/1795843309_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkey Sultanlar Ligi",
-            "team_a": "Spor Toto",
-            "team_b": "Ziraat Bankasi",
-            "logo_a": "https://static.flashscore.com/res/image/data/U7VD3hCr-hhkSSKkE.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
-            "time": "23:00:00",
-            "date": "28/11",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hx1z2j0uagms_219d95ca_20261129.png?v=219d95ca",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-960da27a9d",
           "name": "Ageo Nữ vs Gunma Greenwings Nữ | 11:05 29/11",
