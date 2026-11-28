@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -305,6 +305,294 @@
           }
         },
         {
+          "id": "gv-336320d3b5",
+          "name": "Koln vs SV Elversberg | 21:30 28/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-336320d3b5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-336320d3b5",
+                  "name": "Koln vs SV Elversberg",
+                  "streams": [
+                    {
+                      "id": "st-336320d3b5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cc7f4c7087",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795839105_hd/1795839105_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Koln",
+            "team_b": "SV Elversberg",
+            "logo_a": "https://images.keovip88.net/images/teams/fc-koln.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sv-elversberg.png",
+            "time": "21:30:00",
+            "date": "28/11",
+            "blv": "Trĩ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db870538415_944c39ac_20261128.png?v=944c39ac",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-5bd58ea088",
+          "name": "SC Paderborn 07 vs Schalke 04 | 21:30 28/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5bd58ea088",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5bd58ea088",
+                  "name": "SC Paderborn 07 vs Schalke 04",
+                  "streams": [
+                    {
+                      "id": "st-5bd58ea088",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-25ab6d8cc5",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574527_hd/1795574527_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "SC Paderborn 07",
+            "team_b": "Schalke 04",
+            "logo_a": "https://images.keovip88.net/images/teams/sc-paderborn-07.png",
+            "logo_b": "https://images.keovip88.net/images/teams/schalke-04.png",
+            "time": "21:30:00",
+            "date": "28/11",
+            "blv": "Mason",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db870538429_aa494b28_20261128.png?v=aa494b28",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-4dc3d37ff1",
+          "name": "Mainz vs Union Berlin | 21:30 28/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4dc3d37ff1",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4dc3d37ff1",
+                  "name": "Mainz vs Union Berlin",
+                  "streams": [
+                    {
+                      "id": "st-4dc3d37ff1",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2bfbedd704",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574554_hd/1795574554_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Mainz",
+            "team_b": "Union Berlin",
+            "logo_a": "https://images.keovip88.net/images/teams/fsv-mainz-05.png",
+            "logo_b": "https://images.keovip88.net/images/teams/union-berlin.png",
+            "time": "21:30:00",
+            "date": "28/11",
+            "blv": "Cầy",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db870538421_c5784b32_20261128.png?v=c5784b32",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3c7f3f3c5d",
+          "name": "Hamburger vs Bayern Munich | 21:30 28/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3c7f3f3c5d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3c7f3f3c5d",
+                  "name": "Hamburger vs Bayern Munich",
+                  "streams": [
+                    {
+                      "id": "st-3c7f3f3c5d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b40f8ffe39",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574578_hd/1795574578_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Hamburger",
+            "team_b": "Bayern Munich",
+            "logo_a": "https://images.keovip88.net/images/teams/hamburger-sv.png",
+            "logo_b": "https://images.keovip88.net/images/teams/bayern-munchen.png",
+            "time": "21:30:00",
+            "date": "28/11",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db87053841d_4a661902_20261128.png?v=4a661902",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-ac834af1ed",
           "name": "Cao Su Đồng Tháp vs Becamex Bình Dương | 16:00 28/11",
           "type": "single",
@@ -372,294 +660,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dcc24d46db870537d73_a45b489a_20261128.png?v=a45b489a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-336320d3b5",
-          "name": "Koln vs SV Elversberg | 21:30 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-336320d3b5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-336320d3b5",
-                  "name": "Koln vs SV Elversberg",
-                  "streams": [
-                    {
-                      "id": "st-336320d3b5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cc7f4c7087",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795839105_hd/1795839105_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Koln",
-            "team_b": "SV Elversberg",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-koln.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sv-elversberg.png",
-            "time": "21:30:00",
-            "date": "28/11",
-            "blv": "Trĩ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db870538415_944c39ac_20261128.png?v=944c39ac",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-5bd58ea088",
-          "name": "SC Paderborn 07 vs Schalke 04 | 21:30 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5bd58ea088",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5bd58ea088",
-                  "name": "SC Paderborn 07 vs Schalke 04",
-                  "streams": [
-                    {
-                      "id": "st-5bd58ea088",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-25ab6d8cc5",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574527_hd/1795574527_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "SC Paderborn 07",
-            "team_b": "Schalke 04",
-            "logo_a": "https://images.keovip88.net/images/teams/sc-paderborn-07.png",
-            "logo_b": "https://images.keovip88.net/images/teams/schalke-04.png",
-            "time": "21:30:00",
-            "date": "28/11",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db870538429_aa494b28_20261128.png?v=aa494b28",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4dc3d37ff1",
-          "name": "Mainz vs Union Berlin | 21:30 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4dc3d37ff1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4dc3d37ff1",
-                  "name": "Mainz vs Union Berlin",
-                  "streams": [
-                    {
-                      "id": "st-4dc3d37ff1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2bfbedd704",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574554_hd/1795574554_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Mainz",
-            "team_b": "Union Berlin",
-            "logo_a": "https://images.keovip88.net/images/teams/fsv-mainz-05.png",
-            "logo_b": "https://images.keovip88.net/images/teams/union-berlin.png",
-            "time": "21:30:00",
-            "date": "28/11",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db870538421_c5784b32_20261128.png?v=c5784b32",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-3c7f3f3c5d",
-          "name": "Hamburger vs Bayern Munich | 21:30 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3c7f3f3c5d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3c7f3f3c5d",
-                  "name": "Hamburger vs Bayern Munich",
-                  "streams": [
-                    {
-                      "id": "st-3c7f3f3c5d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b40f8ffe39",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574578_hd/1795574578_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Hamburger",
-            "team_b": "Bayern Munich",
-            "logo_a": "https://images.keovip88.net/images/teams/hamburger-sv.png",
-            "logo_b": "https://images.keovip88.net/images/teams/bayern-munchen.png",
-            "time": "21:30:00",
-            "date": "28/11",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd124d46db87053841d_4a661902_20261128.png?v=4a661902",
             "width": 1600,
             "height": 1200
           }
@@ -2134,6 +2134,294 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4624d46db87041d943_123b394f_20261128.png?v=123b394f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-49687d2d17",
+          "name": "Crystal Palace vs Hull City | 21:05 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-49687d2d17",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-49687d2d17",
+                  "name": "Crystal Palace vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-49687d2d17",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-80277d3f3c",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574958_hd/1795574958_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Crystal Palace",
+            "team_b": "Hull City",
+            "logo_a": "https://images.keovip88.net/images/teams/crystal-palace.png",
+            "logo_b": "https://images.keovip88.net/images/teams/hull-city.png",
+            "time": "21:05:00",
+            "date": "29/11",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4724d46db87041dabb_630ca0dd_20261128.png?v=630ca0dd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a1d09c030e",
+          "name": "Sunderland vs Tottenham Hotspur | 21:05 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a1d09c030e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a1d09c030e",
+                  "name": "Sunderland vs Tottenham Hotspur",
+                  "streams": [
+                    {
+                      "id": "st-a1d09c030e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-47e16d195d",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574991_hd/1795574991_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Sunderland",
+            "team_b": "Tottenham Hotspur",
+            "logo_a": "https://images.keovip88.net/images/teams/sunderland-afc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
+            "time": "21:05:00",
+            "date": "29/11",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0711_0b443ee6_20261128.png?v=0b443ee6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-56044c23bb",
+          "name": "Fulham vs AFC Bournemouth | 21:05 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-56044c23bb",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-56044c23bb",
+                  "name": "Fulham vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-56044c23bb",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d28ba5d223",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795575010_hd/1795575010_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Fulham",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
+            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
+            "time": "21:05:00",
+            "date": "29/11",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4724d46db87041dac7_3e6323e9_20261128.png?v=3e6323e9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-48ad79cb69",
+          "name": "Brighton   Hove Albion vs Newcastle United | 21:05 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-48ad79cb69",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-48ad79cb69",
+                  "name": "Brighton   Hove Albion vs Newcastle United",
+                  "streams": [
+                    {
+                      "id": "st-48ad79cb69",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-254e3b2b91",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795575026_hd/1795575026_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Brighton   Hove Albion",
+            "team_b": "Newcastle United",
+            "logo_a": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
+            "logo_b": "https://images.keovip88.net/images/teams/newcastle-united.png",
+            "time": "21:05:00",
+            "date": "29/11",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4724d46db87041dab7_e974c82f_20261128.png?v=e974c82f",
             "width": 1600,
             "height": 1200
           }
@@ -3618,7 +3906,7 @@
     },
     {
       "id": "cate_duaxe",
-      "name": "🏎️ Đua Xe",
+      "name": "🏎️ Đua Xe (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3631,10 +3919,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3683,7 +3971,7 @@
             "time": "21:30:00",
             "date": "28/11",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "duaxe"
           },
           "image": {
