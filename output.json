@@ -2586,6 +2586,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-ddff4b8070",
+          "name": "Toulouse vs Stade Rennais FC | 23:15 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ddff4b8070",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ddff4b8070",
+                  "name": "Toulouse vs Stade Rennais FC",
+                  "streams": [
+                    {
+                      "id": "st-ddff4b8070",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-99ad766128",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842561_hd/1795842561_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Toulouse",
+            "team_b": "Stade Rennais FC",
+            "logo_a": "https://images.keovip88.net/images/teams/toulouse.png",
+            "logo_b": "https://images.keovip88.net/images/teams/rennes.png",
+            "time": "23:15:00",
+            "date": "29/11",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4c24d46db87041e0d0_a68344c8_20261128.png?v=a68344c8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
