@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-de3f57ed94",
-          "name": "TDTT Bac Ninh vs SHB Đà Nẵng | 18:00 28/11",
+          "id": "gv-7fee3f83a1",
+          "name": "Al-Hazm vs Al-Nassr FC | 19:15 28/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-de3f57ed94",
+              "id": "src-7fee3f83a1",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-de3f57ed94",
-                  "name": "TDTT Bac Ninh vs SHB Đà Nẵng",
+                  "id": "ct-7fee3f83a1",
+                  "name": "Al-Hazm vs Al-Nassr FC",
                   "streams": [
                     {
-                      "id": "st-de3f57ed94",
+                      "id": "st-7fee3f83a1",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-a630f4fbd8",
-                          "name": "Súp",
+                          "id": "lnk-59e863533f",
+                          "name": "Trĩ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574313_hd/1795574313_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574405_hd/1795574405_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,14 +68,14 @@
             }
           ],
           "org_metadata": {
-            "league": "V-League",
-            "team_a": "TDTT Bac Ninh",
-            "team_b": "SHB Đà Nẵng",
-            "logo_a": "https://images.keovip88.net/images/teams/tdtt-bac-ninh.PNG",
-            "logo_b": "https://images.keovip88.net/images/teams/da-nang.png",
-            "time": "18:00:00",
+            "league": "VĐQG Ả Rập Xê Út",
+            "team_a": "Al-Hazm",
+            "team_b": "Al-Nassr FC",
+            "logo_a": "https://images.keovip88.net/images/teams/al-hazm.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-nassr.png",
+            "time": "19:15:00",
             "date": "28/11",
-            "blv": "Súp",
+            "blv": "Trĩ",
             "is_live": true,
             "cate_type": "football"
           },
@@ -83,79 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dcd24d46db870537e20_a6b65a12_20261128.png?v=a6b65a12",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-32c39fe2af",
-          "name": "TP Hồ Chí Minh vs Hoàng Anh Gia Lai | 18:00 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-32c39fe2af",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-32c39fe2af",
-                  "name": "TP Hồ Chí Minh vs Hoàng Anh Gia Lai",
-                  "streams": [
-                    {
-                      "id": "st-32c39fe2af",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-aeb4338a5d",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574339_hd/1795574339_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "TP Hồ Chí Minh",
-            "team_b": "Hoàng Anh Gia Lai",
-            "logo_a": "https://static.flashscore.com/res/image/data/Cf2X2OAr-pnSvBhcE.png",
-            "logo_b": "https://images.keovip88.net/images/teams/hoang-anh-gia-lai.png",
-            "time": "18:00:00",
-            "date": "28/11",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dcd24d46db870537e26_be145cb5_20261128.png?v=be145cb5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ae28cd624d46db87027b4871_3bfcff20_20261128.png?v=3bfcff20",
             "width": 1600,
             "height": 1200
           }
@@ -228,78 +156,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dce24d46db870537f6b_3f83112f_20261128.png?v=3f83112f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7fee3f83a1",
-          "name": "Al-Hazm vs Al-Nassr FC | 19:15 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7fee3f83a1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7fee3f83a1",
-                  "name": "Al-Hazm vs Al-Nassr FC",
-                  "streams": [
-                    {
-                      "id": "st-7fee3f83a1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-59e863533f",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574405_hd/1795574405_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al-Hazm",
-            "team_b": "Al-Nassr FC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-hazm.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-nassr.png",
-            "time": "19:15:00",
-            "date": "28/11",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ae28cd624d46db87027b4871_3bfcff20_20261128.png?v=3bfcff20",
             "width": 1600,
             "height": 1200
           }
@@ -2134,6 +1990,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4524d46db87041d708_13fc32ab_20261128.png?v=13fc32ab",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-86f6b0ab4c",
+          "name": "Valencia vs Osasuna | 20:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-86f6b0ab4c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-86f6b0ab4c",
+                  "name": "Valencia vs Osasuna",
+                  "streams": [
+                    {
+                      "id": "st-86f6b0ab4c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-50cab27753",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842544_hd/1795842544_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Valencia",
+            "team_b": "Osasuna",
+            "logo_a": "https://images.keovip88.net/images/teams/valencia.png",
+            "logo_b": "https://images.keovip88.net/images/teams/osasuna.png",
+            "time": "20:00:00",
+            "date": "29/11",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e5bce5e6975d550f0761_2b3621d9_20261128.png?v=2b3621d9",
             "width": 1600,
             "height": 1200
           }
