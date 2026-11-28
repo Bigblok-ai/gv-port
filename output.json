@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a0e90ac77e",
-          "name": "Malaga vs Athletic Bilbao | 22:15 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a0e90ac77e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a0e90ac77e",
-                  "name": "Malaga vs Athletic Bilbao",
-                  "streams": [
-                    {
-                      "id": "st-a0e90ac77e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-82a471566f",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574680_hd/1795574680_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Malaga",
-            "team_b": "Athletic Bilbao",
-            "logo_a": "https://images.keovip88.net/images/teams/malaga.png",
-            "logo_b": "https://images.keovip88.net/images/teams/athletic-bilbao.png",
-            "time": "22:15:00",
-            "date": "28/11",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd424d46db8705388ab_9c65f141_20261129.png?v=9c65f141",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-320a401012",
           "name": "Angers SCO vs Lens | 23:15 28/11",
