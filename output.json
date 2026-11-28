@@ -11,11 +11,83 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-21dfaafbc3",
+          "name": "Inter Milan vs Genoa | 02:45 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-21dfaafbc3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-21dfaafbc3",
+                  "name": "Inter Milan vs Genoa",
+                  "streams": [
+                    {
+                      "id": "st-21dfaafbc3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-54cecbb5c5",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842338_hd/1795842338_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Inter Milan",
+            "team_b": "Genoa",
+            "logo_a": "https://images.keovip88.net/images/teams/inter-milan.png",
+            "logo_b": "https://images.keovip88.net/images/teams/genoa.png",
+            "time": "02:45:00",
+            "date": "29/11",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4124d46db87041cc4b_c70ba4db_20261129.png?v=c70ba4db",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-8c67171d6f",
           "name": "Le Mans vs Lille OSC | 02:45 29/11",
@@ -89,6 +161,78 @@
           }
         },
         {
+          "id": "gv-ee5c95b933",
+          "name": "Paris Saint Germain vs Lorient | 02:45 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ee5c95b933",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ee5c95b933",
+                  "name": "Paris Saint Germain vs Lorient",
+                  "streams": [
+                    {
+                      "id": "st-ee5c95b933",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bdeb4b1a5a",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842382_hd/1795842382_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Paris Saint Germain",
+            "team_b": "Lorient",
+            "logo_a": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
+            "logo_b": "https://images.keovip88.net/images/teams/lorient.png",
+            "time": "02:45:00",
+            "date": "29/11",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4124d46db87041ccc4_25412762_20261129.png?v=25412762",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-7d73578f05",
           "name": "Real Madrid vs Alaves | 03:00 29/11",
           "type": "single",
@@ -156,150 +300,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e5bce5e6975d550f0760_c936c485_20261129.png?v=c936c485",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-21dfaafbc3",
-          "name": "Inter Milan vs Genoa | 02:45 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-21dfaafbc3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-21dfaafbc3",
-                  "name": "Inter Milan vs Genoa",
-                  "streams": [
-                    {
-                      "id": "st-21dfaafbc3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54cecbb5c5",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842338_hd/1795842338_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Inter Milan",
-            "team_b": "Genoa",
-            "logo_a": "https://images.keovip88.net/images/teams/inter-milan.png",
-            "logo_b": "https://images.keovip88.net/images/teams/genoa.png",
-            "time": "02:45:00",
-            "date": "29/11",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4124d46db87041cc4b_c70ba4db_20261129.png?v=c70ba4db",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ee5c95b933",
-          "name": "Paris Saint Germain vs Lorient | 02:45 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ee5c95b933",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ee5c95b933",
-                  "name": "Paris Saint Germain vs Lorient",
-                  "streams": [
-                    {
-                      "id": "st-ee5c95b933",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bdeb4b1a5a",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842382_hd/1795842382_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Paris Saint Germain",
-            "team_b": "Lorient",
-            "logo_a": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
-            "logo_b": "https://images.keovip88.net/images/teams/lorient.png",
-            "time": "02:45:00",
-            "date": "29/11",
-            "blv": "Súp",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4124d46db87041ccc4_25412762_20261129.png?v=25412762",
             "width": 1600,
             "height": 1200
           }
