@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2628e26a49",
-          "name": "Torino vs Lazio | 00:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2628e26a49",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2628e26a49",
-                  "name": "Torino vs Lazio",
-                  "streams": [
-                    {
-                      "id": "st-2628e26a49",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b68a31b4f5",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842259_hd/1795842259_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Torino",
-            "team_b": "Lazio",
-            "logo_a": "https://images.keovip88.net/images/teams/torino.png",
-            "logo_b": "https://images.keovip88.net/images/teams/lazio.png",
-            "time": "00:00:00",
-            "date": "29/11",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df3f24d46db87041c188_1abfdd60_20261129.png?v=1abfdd60",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d2701bce8c",
           "name": "Ipswich vs Aston Villa | 00:30 29/11",
@@ -2367,6 +2295,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0230bb24d46db8704ba5d3_fff8bc01_20261129.png?v=fff8bc01",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-99768ac60f",
+          "name": "Coritiba (PR) vs Flamengo | 02:00 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-99768ac60f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-99768ac60f",
+                  "name": "Coritiba (PR) vs Flamengo",
+                  "streams": [
+                    {
+                      "id": "st-99768ac60f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-edf6166e8e",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842712_hd/1795842712_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Brazil",
+            "team_a": "Coritiba (PR)",
+            "team_b": "Flamengo",
+            "logo_a": "https://images.keovip88.net/images/teams/coritiba-pr.png",
+            "logo_b": "https://images.keovip88.net/images/teams/flamengo.png",
+            "time": "02:00:00",
+            "date": "30/11",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0230bb24d46db8704ba604_80933878_20261129.png?v=80933878",
             "width": 1600,
             "height": 1200
           }
