@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (9 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1ed502ad1b",
-          "name": "Frosinone vs Parma | 21:00 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1ed502ad1b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1ed502ad1b",
-                  "name": "Frosinone vs Parma",
-                  "streams": [
-                    {
-                      "id": "st-1ed502ad1b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e54ea964d0",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795574509_hd/1795574509_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Frosinone",
-            "team_b": "Parma",
-            "logo_a": "https://images.keovip88.net/images/teams/frosinone.png",
-            "logo_b": "https://images.keovip88.net/images/teams/parma.png",
-            "time": "21:00:00",
-            "date": "28/11",
-            "blv": "Hứa",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aff8dd024d46db8705382a6_92827b63_20261128.png?v=92827b63",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-336320d3b5",
           "name": "Koln vs SV Elversberg | 21:30 28/11",
@@ -4643,83 +4571,11 @@
     },
     {
       "id": "cate_duaxe",
-      "name": "🏎️ Đua Xe (1 LIVE)",
+      "name": "🏎️ Đua Xe",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7aeb677e07",
-          "name": "Qatar vs Grand Prix | 21:30 28/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7aeb677e07",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7aeb677e07",
-                  "name": "Qatar vs Grand Prix",
-                  "streams": [
-                    {
-                      "id": "st-7aeb677e07",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3d70268ed1",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795792473_hd/1795792473_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "F1",
-            "team_a": "Qatar",
-            "team_b": "Grand Prix",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ihomSoN70duyfMlEESNOZgzBajiH7TPKkBbYO7PsGboV8MT09I3xjxV4&s=10",
-            "logo_b": "https://livesport-ott-images.ssl.cdn.cra.cz/r900xfq60/0f7d57c3-6f0e-436b-951a-17425b25fabb.jpeg",
-            "time": "21:30:00",
-            "date": "28/11",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "duaxe"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vhycl2qv9oy6_c7fb56e1_20261128.png?v=c7fb56e1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0c68f8338f",
           "name": "F1 vs F1 | 01:00 29/11",
