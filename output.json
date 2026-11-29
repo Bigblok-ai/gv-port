@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-811378d3ea",
-          "name": "SC Freiburg vs RB Leipzig | 21:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-811378d3ea",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-811378d3ea",
-                  "name": "SC Freiburg vs RB Leipzig",
-                  "streams": [
-                    {
-                      "id": "st-811378d3ea",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8b239aeaea",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795575098_hd/1795575098_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "SC Freiburg",
-            "team_b": "RB Leipzig",
-            "logo_a": "https://images.keovip88.net/images/teams/sc-freiburg.png",
-            "logo_b": "https://images.keovip88.net/images/teams/rb-leipzig.png",
-            "time": "21:30:00",
-            "date": "29/11",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4824d46db87041dad4_6cad1bb6_20261129.png?v=6cad1bb6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-42d546d818",
           "name": "Deportivo La Coruna vs Barcelona | 22:15 29/11",
@@ -295,7 +223,7 @@
                         },
                         {
                           "id": "lnk-b6b8d024f0",
-                          "name": "Ben",
+                          "name": "MC: Ben",
                           "type": "hls",
                           "default": false,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1795842591_hd/1795842591_hd@720p.m3u8",
@@ -325,7 +253,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
             "time": "23:30:00",
             "date": "29/11",
-            "blv": "Fan Arsenal: Ngọng + Cận, Trung lập: Hấu + Chồn, Ben",
+            "blv": "Fan Arsenal: Ngọng + Cận, Trung lập: Hấu + Chồn, MC: Ben",
             "is_live": true,
             "cate_type": "football"
           },
@@ -1672,7 +1600,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-7477845b77",
-                          "name": "Ben",
+                          "name": "MC: Ben",
                           "type": "hls",
                           "default": true,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1795843128_hd/1795843128_hd@720p.m3u8",
@@ -1702,7 +1630,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png",
             "time": "04:00:00",
             "date": "30/11",
-            "blv": "Ben",
+            "blv": "MC: Ben",
             "is_live": false,
             "cate_type": "basketball"
           },
