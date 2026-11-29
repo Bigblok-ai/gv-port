@@ -2430,83 +2430,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1b4380e4de",
-          "name": "Fiji vs Indonesia | 12:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1b4380e4de",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1b4380e4de",
-                  "name": "Fiji vs Indonesia",
-                  "streams": [
-                    {
-                      "id": "st-1b4380e4de",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7805a56bf1",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795879262_hd/1795879262_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asia Cup Qualifiers",
-            "team_a": "Fiji",
-            "team_b": "Indonesia",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/96160a8149d100c6cb317cf2c52ca4f8.jpg",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/373559b1eae432eecb6bb29589f1bcfe.gif",
-            "time": "12:00:00",
-            "date": "29/11",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20574578_bbe92fcf_20261129.png?v=bbe92fcf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1470706556",
           "name": "Syria vs New Zealand | 13:00 29/11",
@@ -2791,6 +2719,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/32574570_035aa9fa_20261129.png?v=035aa9fa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a4dbf45206",
+          "name": "Georgia vs Portugal | 22:30 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a4dbf45206",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a4dbf45206",
+                  "name": "Georgia vs Portugal",
+                  "streams": [
+                    {
+                      "id": "st-a4dbf45206",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-470d6ce3b6",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795934787_hd/1795934787_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "World Cup European qualifiers",
+            "team_a": "Georgia",
+            "team_b": "Portugal",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/812a646fab3764f88481d6799a699378.jpg",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/54a2542e4ab145fb0d90bd19dc0ca4a2.png",
+            "time": "22:30:00",
+            "date": "29/11",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24108272_d67ae4cd_20261129.png?v=d67ae4cd",
             "width": 1600,
             "height": 1200
           }
@@ -3673,6 +3673,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9d0jcqndq5hc_ef92f8c4_20261129.png?v=ef92f8c4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7fc8d3046a",
+          "name": "Eczacibasi Nữ vs Galatasaray Nữ | 22:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7fc8d3046a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7fc8d3046a",
+                  "name": "Eczacibasi Nữ vs Galatasaray Nữ",
+                  "streams": [
+                    {
+                      "id": "st-7fc8d3046a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3b3633ab71",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795934672_hd/1795934672_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkey Sultanlar Ligi Nữ ",
+            "team_a": "Eczacibasi Nữ",
+            "team_b": "Galatasaray Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/x417hkDa-GdosgdYA.png",
+            "time": "22:00:00",
+            "date": "29/11",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lwa2ghssowqo_6326dc7f_20261129.png?v=6326dc7f",
             "width": 1600,
             "height": 1200
           }
