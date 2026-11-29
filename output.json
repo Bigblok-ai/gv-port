@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -240,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +292,7 @@
             "time": "14:00:00",
             "date": "29/11",
             "blv": "Mason",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -876,6 +876,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4624d46db87041d943_123b394f_20261129.png?v=123b394f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ba401d8246",
+          "name": "Auxerre vs Marseille | 21:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ba401d8246",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ba401d8246",
+                  "name": "Auxerre vs Marseille",
+                  "streams": [
+                    {
+                      "id": "st-ba401d8246",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f21fd9b738",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795934407_hd/1795934407_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Auxerre",
+            "team_b": "Marseille",
+            "logo_a": "https://images.keovip88.net/images/teams/aj-auxerre.png",
+            "logo_b": "https://images.keovip88.net/images/teams/marseille.png",
+            "time": "21:00:00",
+            "date": "29/11",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4624d46db87041d94c_209016f7_20261129.png?v=209016f7",
             "width": 1600,
             "height": 1200
           }
@@ -2724,78 +2796,6 @@
           }
         },
         {
-          "id": "gv-0926978d45",
-          "name": "Jordan vs Australia | 19:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0926978d45",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0926978d45",
-                  "name": "Jordan vs Australia",
-                  "streams": [
-                    {
-                      "id": "st-0926978d45",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3e2f24b205",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795575639_hd/1795575639_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup Asia qualifiers",
-            "team_a": "Jordan",
-            "team_b": "Australia",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e43e71c4c323cd8cbfa066024d17bef0.jpg",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/55a362ade39ca0e222f3f243dc091372.jpg",
-            "time": "19:00:00",
-            "date": "29/11",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36808271_ab474d8b_20261129.png?v=ab474d8b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-d7c50d4d59",
           "name": "Serbia vs Italy | 01:00 30/11",
           "type": "single",
@@ -3511,6 +3511,168 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38838276_e18ad968_20261129.png?v=e18ad968",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_tennis",
+      "name": "🎾 Tennis",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-3e0770224a",
+          "name": "Italy vs Spain | 21:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3e0770224a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3e0770224a",
+                  "name": "Italy vs Spain",
+                  "streams": [
+                    {
+                      "id": "st-3e0770224a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-887040677c",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795934539_hd/1795934539_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Davis Cup",
+            "team_a": "Italy",
+            "team_b": "Spain",
+            "logo_a": "https://static.flashscore.com/res/image/data/zgZ3N3Yg-KfXjzrxU.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Od7JGXZA-0E8Iihe1.png",
+            "time": "21:00:00",
+            "date": "29/11",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/833kpl4cx1xp_2c4b96ff_20261129.png?v=2c4b96ff",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-276ff5850a",
+          "name": "Fenerbahce Nữ vs Ilbank Nữ | 17:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-276ff5850a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-276ff5850a",
+                  "name": "Fenerbahce Nữ vs Ilbank Nữ",
+                  "streams": [
+                    {
+                      "id": "st-276ff5850a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5aea6ac3ae",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795934631_hd/1795934631_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkey Sultanlar Ligi Nữ ",
+            "team_a": "Fenerbahce Nữ",
+            "team_b": "Ilbank Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/OpjISOXg-AabQOsPn.png",
+            "time": "17:00:00",
+            "date": "29/11",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9d0jcqndq5hc_ef92f8c4_20261129.png?v=ef92f8c4",
             "width": 1600,
             "height": 1200
           }
