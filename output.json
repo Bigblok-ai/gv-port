@@ -2381,78 +2381,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-b31556c16d",
-          "name": "Washington Wizards vs Orlando Magic | 05:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b31556c16d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b31556c16d",
-                  "name": "Washington Wizards vs Orlando Magic",
-                  "streams": [
-                    {
-                      "id": "st-b31556c16d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-abc1459181",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842986_hd/1795842986_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Washington Wizards",
-            "team_b": "Orlando Magic",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
-            "time": "05:00:00",
-            "date": "29/11",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34838272_9b77fbc6_20261129.png?v=9b77fbc6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-94977e3c31",
           "name": "Charlotte Hornets vs Brooklyn Nets | 06:00 29/11",
           "type": "single",
@@ -2532,10 +2460,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2584,7 +2512,7 @@
             "time": "08:00:00",
             "date": "29/11",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
