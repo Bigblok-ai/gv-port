@@ -1134,83 +1134,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-6ed9bb666c",
-          "name": "Saudi Arabia vs South Korea | 23:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6ed9bb666c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6ed9bb666c",
-                  "name": "Saudi Arabia vs South Korea",
-                  "streams": [
-                    {
-                      "id": "st-6ed9bb666c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e63b5ce837",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795956944_hd/1795956944_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup Asia qualifiers",
-            "team_a": "Saudi Arabia",
-            "team_b": "South Korea",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/079847bad6b01cbc4b326fbbac8c9df8.jpg",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/7ee1b69b240a2e774705414f32c6c940.jpg",
-            "time": "23:00:00",
-            "date": "29/11",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25018273_d7b8ac48_20261130.png?v=d7b8ac48",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d7c50d4d59",
           "name": "Serbia vs Italy | 01:00 30/11",
