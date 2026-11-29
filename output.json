@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-efef9d62c0",
-          "name": "Kawasaki Frontale vs Gamba Osaka | 13:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-efef9d62c0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-efef9d62c0",
-                  "name": "Kawasaki Frontale vs Gamba Osaka",
-                  "streams": [
-                    {
-                      "id": "st-efef9d62c0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-27e6eb4ed3",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795879095_hd/1795879095_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Kawasaki Frontale",
-            "team_b": "Gamba Osaka",
-            "logo_a": "https://images.keovip88.net/images/teams/kawasaki-frontale.png",
-            "logo_b": "https://images.keovip88.net/images/teams/gamba-osaka.png",
-            "time": "13:00:00",
-            "date": "29/11",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4324d46db87041d333_d59560e4_20261129.png?v=d59560e4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-81d7c80f28",
           "name": "FC Machida Zelvia vs Tokyo Verdy | 14:00 29/11",
@@ -3874,25 +3802,7 @@
                     {
                       "id": "st-e594a778d7",
                       "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-46d1ca6b8a",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843690_hd/1795843690_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
+                      "stream_links": []
                     }
                   ]
                 }
@@ -3907,7 +3817,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png",
             "time": "04:25:00",
             "date": "30/11",
-            "blv": "Riko",
+            "blv": "",
             "is_live": false,
             "cate_type": "rugby"
           },
