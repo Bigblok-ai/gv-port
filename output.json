@@ -1134,83 +1134,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a4dbf45206",
-          "name": "Georgia vs Portugal | 22:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a4dbf45206",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a4dbf45206",
-                  "name": "Georgia vs Portugal",
-                  "streams": [
-                    {
-                      "id": "st-a4dbf45206",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-470d6ce3b6",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795934787_hd/1795934787_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup European qualifiers",
-            "team_a": "Georgia",
-            "team_b": "Portugal",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/812a646fab3764f88481d6799a699378.jpg",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/54a2542e4ab145fb0d90bd19dc0ca4a2.png",
-            "time": "22:30:00",
-            "date": "29/11",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24108272_d67ae4cd_20261130.png?v=d67ae4cd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-6ed9bb666c",
           "name": "Saudi Arabia vs South Korea | 23:00 29/11",
@@ -3187,6 +3115,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/owvblz1akd8m_cdb00f01_20261130.png?v=cdb00f01",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-fff1631ace",
+          "name": "Las Vegas Raiders vs Cleveland Browns | 08:20 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fff1631ace",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-fff1631ace",
+                  "name": "Las Vegas Raiders vs Cleveland Browns",
+                  "streams": [
+                    {
+                      "id": "st-fff1631ace",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6976fb1c6f",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972820_hd/1795972820_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Las Vegas Raiders",
+            "team_b": "Cleveland Browns",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/UVLlczXJQ1wxxKMT9ShJQw_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rcEbdDpgOvasova75gwf9g_96x96.png",
+            "time": "08:20:00",
+            "date": "30/11",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wu3hkiz61an8_4441efbd_20261130.png?v=4441efbd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-364988d8d0",
+          "name": "Carolina Panthers vs Tampa Bay Buccaneers | 08:15 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-364988d8d0",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-364988d8d0",
+                  "name": "Carolina Panthers vs Tampa Bay Buccaneers",
+                  "streams": [
+                    {
+                      "id": "st-364988d8d0",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3e1ef54f55",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972865_hd/1795972865_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Carolina Panthers",
+            "team_b": "Tampa Bay Buccaneers",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CXMe1uLygmmxPU3PNKga7g_96x96.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Ym4bBOeM-SAmySbid.png",
+            "time": "08:15:00",
+            "date": "01/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/0r07sx7pkyzg_576a9867_20261130.png?v=576a9867",
             "width": 1600,
             "height": 1200
           }
