@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064076_9bbcf672_20261130.png?v=9bbcf672",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-91ed0be863",
-          "name": "Ý U17 vs Tajikistan U17 | 19:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-91ed0be863",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-91ed0be863",
-                  "name": "Ý U17 vs Tajikistan U17",
-                  "streams": [
-                    {
-                      "id": "st-91ed0be863",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-92f6880ec2",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796033010_hd/1796033010_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Ý U17",
-            "team_b": "Tajikistan U17",
-            "logo_a": "https://images.keovip88.net/images/teams/italy-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/tajikistan-u17.png",
-            "time": "19:30:00",
-            "date": "30/11",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064077_b9fd55c5_20261130.png?v=b9fd55c5",
             "width": 1600,
             "height": 1200
           }
@@ -474,7 +402,25 @@
                     {
                       "id": "st-87d3f12059",
                       "name": "GV",
-                      "stream_links": []
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f94c09b6e",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005715_hd/1796005715_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -489,7 +435,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/ac-milan.png",
             "time": "02:45:00",
             "date": "01/12",
-            "blv": "",
+            "blv": "Ngọng",
             "is_live": false,
             "cate_type": "football"
           },
@@ -1257,7 +1203,25 @@
                     {
                       "id": "st-1481148cae",
                       "name": "GV",
-                      "stream_links": []
+                      "stream_links": [
+                        {
+                          "id": "lnk-250d8399ef",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005838_hd/1796005838_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -1272,7 +1236,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/8c461c07aaa52929101f0f3f369ce9a1.gif",
             "time": "01:00:00",
             "date": "01/12",
-            "blv": "",
+            "blv": "Cầy",
             "is_live": false,
             "cate_type": "basketball"
           },
