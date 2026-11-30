@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4ed312f522",
-          "name": "Lecce vs Atalanta | 00:30 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4ed312f522",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4ed312f522",
-                  "name": "Lecce vs Atalanta",
-                  "streams": [
-                    {
-                      "id": "st-4ed312f522",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c78f147868",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005694_hd/1796005694_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Lecce",
-            "team_b": "Atalanta",
-            "logo_a": "https://images.keovip88.net/images/teams/lecce.png",
-            "logo_b": "https://images.keovip88.net/images/teams/atalanta.png",
-            "time": "00:30:00",
-            "date": "01/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b03824224d46db87046024f_e2c4b680_20261201.png?v=e2c4b680",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-87d3f12059",
           "name": "Cagliari vs AC Milan | 02:45 01/12",
@@ -240,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -292,7 +220,7 @@
             "time": "03:15:00",
             "date": "01/12",
             "blv": "Mason",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
