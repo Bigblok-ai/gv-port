@@ -1262,83 +1262,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e594a778d7",
-          "name": "San Francisco 49ers vs Seattle Seahawks | 04:25 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e594a778d7",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e594a778d7",
-                  "name": "San Francisco 49ers vs Seattle Seahawks",
-                  "streams": [
-                    {
-                      "id": "st-e594a778d7",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-46d1ca6b8a",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843690_hd/1795843690_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "San Francisco 49ers",
-            "team_b": "Seattle Seahawks",
-            "logo_a": "https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png",
-            "time": "04:25:00",
-            "date": "30/11",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/owvblz1akd8m_cdb00f01_20261130.png?v=cdb00f01",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-fff1631ace",
           "name": "Las Vegas Raiders vs Cleveland Browns | 08:20 30/11",
