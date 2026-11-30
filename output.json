@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-20d73af779",
-          "name": "Croatia U17 vs U17 Uruguay | 19:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-20d73af779",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-20d73af779",
-                  "name": "Croatia U17 vs U17 Uruguay",
-                  "streams": [
-                    {
-                      "id": "st-20d73af779",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fded561c57",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796032975_hd/1796032975_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Croatia U17",
-            "team_b": "U17 Uruguay",
-            "logo_a": "https://images.keovip88.net/images/teams/croatia-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/uruguay-u17.png",
-            "time": "19:30:00",
-            "date": "30/11",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064076_9bbcf672_20261130.png?v=9bbcf672",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-91ed0be863",
-          "name": "Ý U17 vs Tajikistan U17 | 19:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-91ed0be863",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-91ed0be863",
-                  "name": "Ý U17 vs Tajikistan U17",
-                  "streams": [
-                    {
-                      "id": "st-91ed0be863",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-92f6880ec2",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796033010_hd/1796033010_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Ý U17",
-            "team_b": "Tajikistan U17",
-            "logo_a": "https://images.keovip88.net/images/teams/italy-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/tajikistan-u17.png",
-            "time": "19:30:00",
-            "date": "30/11",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064077_b9fd55c5_20261130.png?v=b9fd55c5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f75724c128",
           "name": "Ireland U17 vs U17 Bờ Biển Ngà | 21:30 30/11",
@@ -474,25 +330,7 @@
                     {
                       "id": "st-87d3f12059",
                       "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3f94c09b6e",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005715_hd/1796005715_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
+                      "stream_links": []
                     }
                   ]
                 }
@@ -507,7 +345,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/ac-milan.png",
             "time": "02:45:00",
             "date": "01/12",
-            "blv": "Ngọng",
+            "blv": "",
             "is_live": false,
             "cate_type": "football"
           },
@@ -618,25 +456,7 @@
                     {
                       "id": "st-97a3752179",
                       "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d6575101f9",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005765_hd/1796005765_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
+                      "stream_links": []
                     }
                   ]
                 }
@@ -651,7 +471,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/fc-famalicao.png",
             "time": "03:15:00",
             "date": "01/12",
-            "blv": "Mason",
+            "blv": "",
             "is_live": false,
             "cate_type": "football"
           },
@@ -1172,83 +992,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-fb0aecf23b",
-          "name": "Sri Lanka vs Kuwait | 19:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fb0aecf23b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fb0aecf23b",
-                  "name": "Sri Lanka vs Kuwait",
-                  "streams": [
-                    {
-                      "id": "st-fb0aecf23b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-131f990590",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795974585_hd/1795974585_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asia Cup Qualifiers",
-            "team_a": "Sri Lanka",
-            "team_b": "Kuwait",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/7fde79664952b15c263a879bc59211ba.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/32b8f5bfe059d6037af184154177dec0.gif",
-            "time": "19:00:00",
-            "date": "30/11",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21474578_cf93fa86_20261130.png?v=cf93fa86",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-05647420a9",
           "name": "Kazakhstan vs United Arab Emirates | 22:00 30/11",
@@ -1275,25 +1023,7 @@
                     {
                       "id": "st-05647420a9",
                       "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-952d52a5dc",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795975086_hd/1795975086_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
+                      "stream_links": []
                     }
                   ]
                 }
@@ -1308,7 +1038,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2b794e95819c64c838fd0b228aa31404.png",
             "time": "22:00:00",
             "date": "30/11",
-            "blv": "Chồn",
+            "blv": "",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -2126,155 +1856,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-d7c078db4a",
-          "name": "PGL Major Stage 2 vs Swiss Round 4-Stream A | 13:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d7c078db4a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d7c078db4a",
-                  "name": "PGL Major Stage 2 vs Swiss Round 4-Stream A",
-                  "streams": [
-                    {
-                      "id": "st-d7c078db4a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-43d9a27c50",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972641_hd/1795972641_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PGL Major Singapore 2026 Stage 2",
-            "team_a": "PGL Major Stage 2",
-            "team_b": "Swiss Round 4-Stream A",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaWaIyxG_EIe7F0FDQgl5G3l3a7L2PVKk3ESX4ksyurA&s=10",
-            "logo_b": "https://i.ytimg.com/vi/UTu-pY5W4zY/sddefault.jpg?v=6b0506ed",
-            "time": "13:00:00",
-            "date": "30/11",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9ish5xhgryjv_becb45c3_20261130.png?v=becb45c3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4cf84413ac",
-          "name": "PGL Major Stage 2 vs Swiss Round 4-Stream B | 13:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4cf84413ac",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4cf84413ac",
-                  "name": "PGL Major Stage 2 vs Swiss Round 4-Stream B",
-                  "streams": [
-                    {
-                      "id": "st-4cf84413ac",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cc6d1d4218",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972698_hd/1795972698_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PGL Major Singapore 2026 Stage 2",
-            "team_a": "PGL Major Stage 2",
-            "team_b": "Swiss Round 4-Stream B",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaWaIyxG_EIe7F0FDQgl5G3l3a7L2PVKk3ESX4ksyurA&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaWaIyxG_EIe7F0FDQgl5G3l3a7L2PVKk3ESX4ksyurA&s=10",
-            "time": "13:00:00",
-            "date": "30/11",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fwju2pzt9lu0_953d7a46_20261130.png?v=953d7a46",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7f158b597e",
           "name": "Super High Roller Series North Cyprus 2026 Day 17 vs Super High Roller Series North Cyprus 2026 Day 17 | 21:00 30/11",
