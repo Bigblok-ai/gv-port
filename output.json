@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-97a3752179",
-          "name": "SL Benfica vs FC Famalicao | 03:15 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-97a3752179",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-97a3752179",
-                  "name": "SL Benfica vs FC Famalicao",
-                  "streams": [
-                    {
-                      "id": "st-97a3752179",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d6575101f9",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005765_hd/1796005765_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "SL Benfica",
-            "team_b": "FC Famalicao",
-            "logo_a": "https://images.keovip88.net/images/teams/benfica.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-famalicao.png",
-            "time": "03:15:00",
-            "date": "01/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b03824224d46db8704602fa_e645b4d4_20261201.png?v=e645b4d4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-056a560dc1",
           "name": "Huế FC vs PVF-CAND | 15:30 01/12",
