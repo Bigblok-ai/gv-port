@@ -1455,6 +1455,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-01c9b1f48f",
+          "name": "Port FC vs Kashima Antlers | 19:15 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-01c9b1f48f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-01c9b1f48f",
+                  "name": "Port FC vs Kashima Antlers",
+                  "streams": [
+                    {
+                      "id": "st-01c9b1f48f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-75f7cbccd7",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795976586_hd/1795976586_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League",
+            "team_a": "Port FC",
+            "team_b": "Kashima Antlers",
+            "logo_a": "https://images.keovip88.net/images/teams/port-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/kashima-antlers.png",
+            "time": "19:15:00",
+            "date": "02/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7865d02aeccba005270_2de3175f_20261201.png?v=2de3175f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
