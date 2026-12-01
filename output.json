@@ -306,7 +306,7 @@
         },
         {
           "id": "gv-ffd28e7f49",
-          "name": "Holstein Kiel vs Koln | 00:00 02/12",
+          "name": "Holstein Kiel vs Koln | 23:59 01/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -361,8 +361,8 @@
             "team_b": "Koln",
             "logo_a": "https://images.keovip88.net/images/teams/holstein-kiel.png",
             "logo_b": "https://images.keovip88.net/images/teams/fc-koln.png",
-            "time": "00:00:00",
-            "date": "02/12",
+            "time": "23:59:00",
+            "date": "01/12",
             "blv": "Súp",
             "is_live": false,
             "cate_type": "football"
@@ -378,7 +378,7 @@
         },
         {
           "id": "gv-94092901a7",
-          "name": "VfB Stuttgart vs Dynamo Dresden | 00:00 02/12",
+          "name": "VfB Stuttgart vs Dynamo Dresden | 23:59 01/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -433,8 +433,8 @@
             "team_b": "Dynamo Dresden",
             "logo_a": "https://images.keovip88.net/images/teams/vfb-stuttgart.png",
             "logo_b": "https://images.keovip88.net/images/teams/dynamo-dresden.jpg",
-            "time": "00:00:00",
-            "date": "02/12",
+            "time": "23:59:00",
+            "date": "01/12",
             "blv": "Ngọng",
             "is_live": false,
             "cate_type": "football"
@@ -1762,6 +1762,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-9b7a8b6e3c",
+          "name": "Vasas Nữ vs Vero Volley Nữ | 00:30 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9b7a8b6e3c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9b7a8b6e3c",
+                  "name": "Vasas Nữ vs Vero Volley Nữ",
+                  "streams": [
+                    {
+                      "id": "st-9b7a8b6e3c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fc34c2c0be",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796141460_hd/1796141460_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Champions League Nữ ",
+            "team_a": "Vasas Nữ",
+            "team_b": "Vero Volley Nữ",
+            "logo_a": "https://cdn.footystats.org/img/teams/finland-vasa-ifk-women.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png",
+            "time": "00:30:00",
+            "date": "02/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vvqac3bycr2t_5c050b7c_20261201.png?v=5c050b7c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-54b83275f2",
           "name": "Expressway Co Nữ vs Daejeon JKJ Nữ | 17:00 02/12",
