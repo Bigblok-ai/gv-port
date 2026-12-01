@@ -2189,83 +2189,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7819c3030f",
-          "name": "Hungkuk Nữ vs Hyundai E&C Hillstate Nữ | 17:00 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7819c3030f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7819c3030f",
-                  "name": "Hungkuk Nữ vs Hyundai E&C Hillstate Nữ",
-                  "streams": [
-                    {
-                      "id": "st-7819c3030f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-48c6089bbc",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796098021_hd/1796098021_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Hungkuk Nữ",
-            "team_b": "Hyundai E&C Hillstate Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
-            "time": "17:00:00",
-            "date": "01/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/l86gv0paf4b2_c9e93103_20261201.png?v=c9e93103",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-54b83275f2",
           "name": "Expressway Co Nữ vs Daejeon JKJ Nữ | 17:00 02/12",
