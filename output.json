@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-189adb4d13",
-          "name": "Australia U17 vs Senegal U17 | 19:30 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-189adb4d13",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-189adb4d13",
-                  "name": "Australia U17 vs Senegal U17",
-                  "streams": [
-                    {
-                      "id": "st-189adb4d13",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-25b61b1210",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795975639_hd/1795975639_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Australia U17",
-            "team_b": "Senegal U17",
-            "logo_a": "https://images.keovip88.net/images/teams/australia-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/senegal-u17.png",
-            "time": "19:30:00",
-            "date": "01/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf06407f_1f817e39_20261201.png?v=1f817e39",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-3e7c355e44",
           "name": "Mali U17 vs Dominican Republic U17 | 19:30 01/12",
