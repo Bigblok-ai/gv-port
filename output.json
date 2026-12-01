@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -233,6 +233,78 @@
           }
         },
         {
+          "id": "gv-f113cdc487",
+          "name": "Pohang Steelers vs Shanghai Port | 17:00 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f113cdc487",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f113cdc487",
+                  "name": "Pohang Steelers vs Shanghai Port",
+                  "streams": [
+                    {
+                      "id": "st-f113cdc487",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cbc0df917d",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796097716_hd/1796097716_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League",
+            "team_a": "Pohang Steelers",
+            "team_b": "Shanghai Port",
+            "logo_a": "https://images.keovip88.net/images/teams/pohang-steelers.png",
+            "logo_b": "https://images.keovip88.net/images/teams/shanghai-port.png",
+            "time": "17:00:00",
+            "date": "01/12",
+            "blv": "Mason",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8795fce207814bf00bf3a7_3372369d_20261201.png?v=3372369d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-f9c84f11ef",
           "name": "Vissel Kobe vs Newcastle Jets FC | 17:00 01/12",
           "type": "single",
@@ -300,78 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8b8a6f4d3de1ad3e0d952e_f1cccbb3_20261201.png?v=f1cccbb3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-f113cdc487",
-          "name": "Pohang Steelers vs Shanghai Port | 17:00 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f113cdc487",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f113cdc487",
-                  "name": "Pohang Steelers vs Shanghai Port",
-                  "streams": [
-                    {
-                      "id": "st-f113cdc487",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cbc0df917d",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796097716_hd/1796097716_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League",
-            "team_a": "Pohang Steelers",
-            "team_b": "Shanghai Port",
-            "logo_a": "https://images.keovip88.net/images/teams/pohang-steelers.png",
-            "logo_b": "https://images.keovip88.net/images/teams/shanghai-port.png",
-            "time": "17:00:00",
-            "date": "01/12",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8795fce207814bf00bf3a7_3372369d_20261201.png?v=3372369d",
             "width": 1600,
             "height": 1200
           }
