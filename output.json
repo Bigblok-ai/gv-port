@@ -89,6 +89,78 @@
           }
         },
         {
+          "id": "gv-0f4d18e57a",
+          "name": "Khánh Hòa vs TP Hồ Chí Minh | 17:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0f4d18e57a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0f4d18e57a",
+                  "name": "Khánh Hòa vs TP Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-0f4d18e57a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e9c8489b2f",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796192974_hd/1796192974_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng Nhất Việt Nam",
+            "team_a": "Khánh Hòa",
+            "team_b": "TP Hồ Chí Minh",
+            "logo_a": "https://images.keovip88.net/images/teams/khatoco-khanh-hoa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ho-chi-minh-city.png",
+            "time": "17:00:00",
+            "date": "02/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b06254124d46db87014449c_7c79b15b_20261202.png?v=7c79b15b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-c5ec51eed5",
           "name": "FC Seoul vs Melbourne Victory FC | 17:00 02/12",
           "type": "single",
