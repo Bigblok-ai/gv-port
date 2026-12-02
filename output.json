@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c5ec51eed5",
-          "name": "FC Seoul vs Melbourne Victory FC | 17:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c5ec51eed5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c5ec51eed5",
-                  "name": "FC Seoul vs Melbourne Victory FC",
-                  "streams": [
-                    {
-                      "id": "st-c5ec51eed5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e536e0726d",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795976310_hd/1795976310_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Cup",
-            "team_a": "FC Seoul",
-            "team_b": "Melbourne Victory FC",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-seoul.png",
-            "logo_b": "https://images.keovip88.net/images/teams/melbourne-victory.png",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8a38e5eb269e70040bbd92_0085760c_20261202.png?v=0085760c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-81c4cbb606",
-          "name": "Jeonbuk Hyundai Motors vs Gamba Osaka | 17:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-81c4cbb606",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-81c4cbb606",
-                  "name": "Jeonbuk Hyundai Motors vs Gamba Osaka",
-                  "streams": [
-                    {
-                      "id": "st-81c4cbb606",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0a6f9e5e36",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796193011_hd/1796193011_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League",
-            "team_a": "Jeonbuk Hyundai Motors",
-            "team_b": "Gamba Osaka",
-            "logo_a": "https://images.keovip88.net/images/teams/jeonbuk-hyundai-motors.png",
-            "logo_b": "https://images.keovip88.net/images/teams/gamba-osaka.png",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7865d02aeccba00526f_1b16694d_20261202.png?v=1b16694d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4f646ed42a",
           "name": "Bình Định vs Becamex Bình Dương | 18:00 02/12",
@@ -240,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +148,7 @@
             "time": "19:15:00",
             "date": "02/12",
             "blv": "Súp",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1325,83 +1181,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-54b83275f2",
-          "name": "Expressway Co Nữ vs Daejeon JKJ Nữ | 17:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-54b83275f2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-54b83275f2",
-                  "name": "Expressway Co Nữ vs Daejeon JKJ Nữ",
-                  "streams": [
-                    {
-                      "id": "st-54b83275f2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bba642ff93",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795976683_hd/1795976683_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Expressway Co Nữ",
-            "team_b": "Daejeon JKJ Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/2wkn81yB-WnWXnBkk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/u570w45306gz_c47d3147_20261202.png?v=c47d3147",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f9d34c06f4",
           "name": "Eczacibasi Nữ vs Tovuz Nữ | 23:30 02/12",
