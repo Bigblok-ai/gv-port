@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a868dfefbf",
-          "name": "Barcelona vs Atletico Madrid | 03:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a868dfefbf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a868dfefbf",
-                  "name": "Barcelona vs Atletico Madrid",
-                  "streams": [
-                    {
-                      "id": "st-a868dfefbf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-98238d3173",
-                          "name": "Đầu cầu Bà Xã: Mason + Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796224029_hd/1796224029_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Barcelona",
-            "team_b": "Atletico Madrid",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-barcelona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
-            "time": "03:30:00",
-            "date": "03/12",
-            "blv": "Đầu cầu Bà Xã: Mason + Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e5bde5e6975d550f0768_f74c9958_20261203.png?v=f74c9958",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1bda92c4f5",
           "name": "Atletico Paranaense vs Sao Paulo | 07:30 03/12",
