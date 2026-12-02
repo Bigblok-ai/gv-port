@@ -1977,6 +1977,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-f9d34c06f4",
+          "name": "Eczacibasi Nữ vs Tovuz Nữ | 23:30 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f9d34c06f4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f9d34c06f4",
+                  "name": "Eczacibasi Nữ vs Tovuz Nữ",
+                  "streams": [
+                    {
+                      "id": "st-f9d34c06f4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-38f7092ac7",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796175273_hd/1796175273_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Champions League Nữ ",
+            "team_a": "Eczacibasi Nữ",
+            "team_b": "Tovuz Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/llCPbKEa-bRHIy8Ml.png",
+            "time": "23:30:00",
+            "date": "02/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/2e3hoacw3idj_7b9d0da2_20261202.png?v=7b9d0da2",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
