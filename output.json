@@ -1311,6 +1311,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-6bf2f39291",
+          "name": "CD Atletico Paso vs Sevilla | 01:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6bf2f39291",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6bf2f39291",
+                  "name": "CD Atletico Paso vs Sevilla",
+                  "streams": [
+                    {
+                      "id": "st-6bf2f39291",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f5807025fa",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796193833_hd/1796193833_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "CD Atletico Paso",
+            "team_b": "Sevilla",
+            "logo_a": "https://images.keovip88.net/images/teams/cd-atletico-paso.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sevilla.png",
+            "time": "01:00:00",
+            "date": "04/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84124d46db870e1111c_acbffd03_20261203.png?v=acbffd03",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
