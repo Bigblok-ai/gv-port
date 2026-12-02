@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c453469e9c",
-          "name": "FC Kaiserslautern vs SC Freiburg | 00:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c453469e9c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c453469e9c",
-                  "name": "FC Kaiserslautern vs SC Freiburg",
-                  "streams": [
-                    {
-                      "id": "st-c453469e9c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7f08513eb9",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796006759_hd/1796006759_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp Quốc Gia Đức",
-            "team_a": "FC Kaiserslautern",
-            "team_b": "SC Freiburg",
-            "logo_a": "https://images.keovip88.net/images/teams/kaiserslautern.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sc-freiburg.png",
-            "time": "00:00:00",
-            "date": "03/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aebc8da342ab9f62f001167_74c6eced_20261203.png?v=74c6eced",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b6354a1b0e",
           "name": "Bayer Leverkusen vs RB Leipzig | 00:00 03/12",
