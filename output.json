@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-06ef81acb5",
-          "name": "Brazil U17 vs U17 Morocco | 22:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-06ef81acb5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-06ef81acb5",
-                  "name": "Brazil U17 vs U17 Morocco",
-                  "streams": [
-                    {
-                      "id": "st-06ef81acb5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e91959e45f",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278438_hd/1796278438_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Brazil U17",
-            "team_b": "U17 Morocco",
-            "logo_a": "https://images.keovip88.net/images/teams/brazil-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/morocco-u17.png",
-            "time": "22:00:00",
-            "date": "03/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0f5f8a24d46db87056b2e9_4e8c8a87_20261203.png?v=4e8c8a87",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c086fe4c46",
           "name": "Tây Ban Nha U17 vs Ireland U17 | 23:00 03/12",
