@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-5d0295aabd",
-          "name": "Al Hilal vs Al-Draih | 00:30 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5d0295aabd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5d0295aabd",
-                  "name": "Al Hilal vs Al-Draih",
-                  "streams": [
-                    {
-                      "id": "st-5d0295aabd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-febb7e37ec",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796193810_hd/1796193810_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al Hilal",
-            "team_b": "Al-Draih",
-            "logo_a": "https://images.keovip88.net/images/teams/al-hilal.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-draih.png",
-            "time": "00:30:00",
-            "date": "04/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6af6533c24d46db870e040a6_2d79656f_20261204.png?v=2d79656f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-57bbbe4a04",
           "name": "Real Avila CF vs Getafe | 01:00 04/12",
@@ -1397,6 +1325,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6af6533c24d46db870e040b2_4ed18bb8_20261204.png?v=4ed18bb8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-62259e143a",
+          "name": "Bayern Munich vs SC Paderborn 07 | 02:30 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-62259e143a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-62259e143a",
+                  "name": "Bayern Munich vs SC Paderborn 07",
+                  "streams": [
+                    {
+                      "id": "st-62259e143a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-30c2dd216e",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195485_hd/1796195485_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Bayern Munich",
+            "team_b": "SC Paderborn 07",
+            "logo_a": "https://images.keovip88.net/images/teams/bayern-munchen.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sc-paderborn-07.png",
+            "time": "02:30:00",
+            "date": "05/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e1152c_9eaf59b6_20261204.png?v=9eaf59b6",
             "width": 1600,
             "height": 1200
           }
