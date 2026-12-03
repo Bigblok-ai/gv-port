@@ -757,7 +757,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (8 LIVE)",
+      "name": "🏀 Bóng Rổ (9 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1195,6 +1195,78 @@
           }
         },
         {
+          "id": "gv-a6248432f5",
+          "name": "New Orleans Pelicans vs Los Angeles Lakers | 08:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a6248432f5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a6248432f5",
+                  "name": "New Orleans Pelicans vs Los Angeles Lakers",
+                  "streams": [
+                    {
+                      "id": "st-a6248432f5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1e2c0ab9d4",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796229436_hd/1796229436_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "New Orleans Pelicans",
+            "team_b": "Los Angeles Lakers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png",
+            "time": "08:00:00",
+            "date": "03/12",
+            "blv": "Cận",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24009272_b7792900_20261203.png?v=b7792900",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2ed9304f95",
           "name": "Milwaukee Bucks vs New York Knicks | 08:00 03/12",
           "type": "single",
@@ -1334,78 +1406,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29009277_471aecfb_20261203.png?v=471aecfb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-a6248432f5",
-          "name": "New Orleans Pelicans vs Los Angeles Lakers | 08:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a6248432f5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a6248432f5",
-                  "name": "New Orleans Pelicans vs Los Angeles Lakers",
-                  "streams": [
-                    {
-                      "id": "st-a6248432f5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1e2c0ab9d4",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796229436_hd/1796229436_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "New Orleans Pelicans",
-            "team_b": "Los Angeles Lakers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png",
-            "time": "08:00:00",
-            "date": "03/12",
-            "blv": "Cận",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24009272_b7792900_20261203.png?v=b7792900",
             "width": 1600,
             "height": 1200
           }
