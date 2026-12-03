@@ -757,7 +757,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -842,10 +842,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -862,11 +862,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-d1b90f2d1e",
-                          "name": "Điếc",
+                          "id": "lnk-9424f734e3",
+                          "name": "Súp",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796229263_hd/1796229263_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796256336_hd/1796256336_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -893,8 +893,8 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png",
             "time": "07:00:00",
             "date": "03/12",
-            "blv": "Điếc",
-            "is_live": false,
+            "blv": "Súp",
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
