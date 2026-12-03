@@ -1411,6 +1411,78 @@
           }
         },
         {
+          "id": "gv-a5a9d4a0e7",
+          "name": "Phoenix Suns vs Sacramento Kings | 09:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a5a9d4a0e7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a5a9d4a0e7",
+                  "name": "Phoenix Suns vs Sacramento Kings",
+                  "streams": [
+                    {
+                      "id": "st-a5a9d4a0e7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ac63fb575e",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796262449_hd/1796262449_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Phoenix Suns",
+            "team_b": "Sacramento Kings",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png",
+            "time": "09:00:00",
+            "date": "03/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/27009275_045b4dca_20261203.png?v=045b4dca",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-916db14462",
           "name": "Los Angeles Clippers vs Minnesota Timberwolves | 10:30 03/12",
           "type": "single",
