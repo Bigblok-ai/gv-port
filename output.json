@@ -1400,6 +1400,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-e51c9ddbba",
+          "name": "Alaves vs Espanyol | 03:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e51c9ddbba",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e51c9ddbba",
+                  "name": "Alaves vs Espanyol",
+                  "streams": [
+                    {
+                      "id": "st-e51c9ddbba",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f8a954ca39",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195546_hd/1796195546_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Alaves",
+            "team_b": "Espanyol",
+            "logo_a": "https://images.keovip88.net/images/teams/alaves.png",
+            "logo_b": "https://images.keovip88.net/images/teams/rcd-espanyol.png",
+            "time": "03:00:00",
+            "date": "05/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11589_3cd318c2_20261204.png?v=3cd318c2",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
