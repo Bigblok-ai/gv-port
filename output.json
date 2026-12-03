@@ -2647,83 +2647,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-3d6307ca13",
-          "name": "PGL Major Stage 3 vs Swiss Round 2-Stream B | 11:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3d6307ca13",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3d6307ca13",
-                  "name": "PGL Major Stage 3 vs Swiss Round 2-Stream B",
-                  "streams": [
-                    {
-                      "id": "st-3d6307ca13",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8f79570347",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796230381_hd/1796230381_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PGL Major Singapore 2026",
-            "team_a": "PGL Major Stage 3",
-            "team_b": "Swiss Round 2-Stream B",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaHZNdOwvIhT7HUflJeW9vcNqgQtpWq2K-ibx6QSUVtQ&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaHZNdOwvIhT7HUflJeW9vcNqgQtpWq2K-ibx6QSUVtQ&s=10",
-            "time": "11:00:00",
-            "date": "03/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/aa68bkvz5z5o_0f11c148_20261203.png?v=0f11c148",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-5a00be396f",
           "name": "Utah Mammoth vs Las Vegas Golden Knights | 10:00 04/12",
