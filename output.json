@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-49af6e3d99",
-          "name": "Croatia U17 vs Argentina U17 | 21:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-49af6e3d99",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-49af6e3d99",
-                  "name": "Croatia U17 vs Argentina U17",
-                  "streams": [
-                    {
-                      "id": "st-49af6e3d99",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c74159c670",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278351_hd/1796278351_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Croatia U17",
-            "team_b": "Argentina U17",
-            "logo_a": "https://images.keovip88.net/images/teams/croatia-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/argentina-u17.png",
-            "time": "21:00:00",
-            "date": "03/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0f5f8924d46db87056b1c6_48e0d166_20261203.png?v=48e0d166",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-293f73828f",
           "name": "Al-Shabab vs Al-Ettifaq | 21:40 03/12",
@@ -1397,6 +1325,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6af6533c24d46db870e0409a_70490466_20261203.png?v=70490466",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-102dc00dda",
+          "name": "Nhật Bản U17 vs Colombia U17 | 23:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-102dc00dda",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-102dc00dda",
+                  "name": "Nhật Bản U17 vs Colombia U17",
+                  "streams": [
+                    {
+                      "id": "st-102dc00dda",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7080593334",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195331_hd/1796195331_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "World Cup U17",
+            "team_a": "Nhật Bản U17",
+            "team_b": "Colombia U17",
+            "logo_a": "https://images.keovip88.net/images/teams/japan-u17.png",
+            "logo_b": "https://images.keovip88.net/images/teams/colombia-u17.png",
+            "time": "23:00:00",
+            "date": "04/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0f5f8e24d46db87056c484_5ab63334_20261203.png?v=5ab63334",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8235b597ef",
+          "name": "MAS vs Al Hilal | 23:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8235b597ef",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8235b597ef",
+                  "name": "MAS vs Al Hilal",
+                  "streams": [
+                    {
+                      "id": "st-8235b597ef",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-742f851997",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796194139_hd/1796194139_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CAF Champion League ",
+            "team_a": "MAS",
+            "team_b": "Al Hilal",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-8T93ga0t2A4BxIV2FKjMA_9RnpI6K95FTnOyZrVow&s",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/en/8/83/Al-Hilal_Club_%28Omdurman%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "time": "23:00:00",
+            "date": "04/12",
+            "blv": "Hứa",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hljggk5wn8ai_3ce7f667_20261203.png?v=3ce7f667",
             "width": 1600,
             "height": 1200
           }
