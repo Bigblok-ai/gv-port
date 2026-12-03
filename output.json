@@ -1405,83 +1405,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-841e8014fd",
-          "name": "Efes Pilsen vs Pamesa Valencia | 00:30 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-841e8014fd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-841e8014fd",
-                  "name": "Efes Pilsen vs Pamesa Valencia",
-                  "streams": [
-                    {
-                      "id": "st-841e8014fd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-115fb3689c",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796299433_hd/1796299433_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Efes Pilsen",
-            "team_b": "Pamesa Valencia",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/39e14cf9edd095fe5daed21f75b67bd3.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
-            "time": "00:30:00",
-            "date": "04/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/28403274_c4630994_20261204.png?v=c4630994",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-6eb939342d",
           "name": "Real Madrid Teka vs FC Barcelona | 02:45 04/12",
