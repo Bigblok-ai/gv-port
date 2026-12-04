@@ -1172,83 +1172,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (4 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4f82114c32",
-          "name": "Busan KTF Magicwings vs Ulsan Hyundai Mobis Phoebus | 17:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4f82114c32",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4f82114c32",
-                  "name": "Busan KTF Magicwings vs Ulsan Hyundai Mobis Phoebus",
-                  "streams": [
-                    {
-                      "id": "st-4f82114c32",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c9ec51a529",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796297812_hd/1796297812_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Busan KTF Magicwings",
-            "team_b": "Ulsan Hyundai Mobis Phoebus",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/2cf065fbe1f93fb229c981c1d88d9618.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png",
-            "time": "17:00:00",
-            "date": "04/12",
-            "blv": "Cầy",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20560371_6a549afd_20261204.png?v=6a549afd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b9a3407060",
           "name": "Jeonju KCC Egis vs Seoul Samsung Thunders | 17:00 04/12",
