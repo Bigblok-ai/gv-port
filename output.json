@@ -4513,6 +4513,78 @@
           }
         },
         {
+          "id": "gv-c08fc5c68c",
+          "name": "MMA vs MMA | 14:30 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c08fc5c68c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c08fc5c68c",
+                  "name": "MMA vs MMA",
+                  "streams": [
+                    {
+                      "id": "st-c08fc5c68c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-37f2b18fed",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796400246_hd/1796400246_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "MMA Đại hội thể thao toàn quốc 2026 ngày 3",
+            "team_a": "MMA",
+            "team_b": "MMA",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqN-agol8JDk7jL6bZJ6is0-7Uo4pihbfZVYktNmhryg&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqN-agol8JDk7jL6bZJ6is0-7Uo4pihbfZVYktNmhryg&s=10",
+            "time": "14:30:00",
+            "date": "05/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "vothuat"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/f43mb6e7z1io_cee09c77_20261204.png?v=cee09c77",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-7eadf4c8f2",
           "name": "Israel Adesanya vs Roman Kopylov | 22:00 05/12",
           "type": "single",
@@ -4661,6 +4733,159 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hedzkxco6dvw_786758b6_20261204.png?v=786758b6",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-5cb4c7690c",
+          "name": "Utah Utes vs Texas Tech Red Raiders | 08:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5cb4c7690c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5cb4c7690c",
+                  "name": "Utah Utes vs Texas Tech Red Raiders",
+                  "streams": [
+                    {
+                      "id": "st-5cb4c7690c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d560e7431f",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796400340_hd/1796400340_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NCAA",
+            "team_a": "Utah Utes",
+            "team_b": "Texas Tech Red Raiders",
+            "logo_a": "https://static.flashscore.com/res/image/data/GIpJFpBr-Eq1Xwp9n.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/SKbf5Hhl-zslSsMIs.png",
+            "time": "08:00:00",
+            "date": "05/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/2kpyupzjj2qh_d9801a69_20261204.png?v=d9801a69",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-49bccc80df",
+          "name": "Indiana Hoosiers vs UCLA | 08:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-49bccc80df",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-49bccc80df",
+                  "name": "Indiana Hoosiers vs UCLA",
+                  "streams": [
+                    {
+                      "id": "st-49bccc80df",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3071601924",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796400448_hd/1796400448_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NCAA",
+            "team_a": "Indiana Hoosiers",
+            "team_b": "UCLA",
+            "logo_a": "https://static.flashscore.com/res/image/data/rsjnNEZA-88T8XgEn.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Usv04ByB-bBw0uSa1.png",
+            "time": "08:00:00",
+            "date": "06/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/1d4wrpv5zk6y_d9f613e4_20261204.png?v=d9f613e4",
             "width": 1600,
             "height": 1200
           }
