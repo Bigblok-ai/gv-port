@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-9fe8ce4b2c",
-          "name": "Mali U17 vs U17 Venezuela | 20:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9fe8ce4b2c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9fe8ce4b2c",
-                  "name": "Mali U17 vs U17 Venezuela",
-                  "streams": [
-                    {
-                      "id": "st-9fe8ce4b2c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-232cc99737",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796297672_hd/1796297672_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Mali U17",
-            "team_b": "U17 Venezuela",
-            "logo_a": "https://images.keovip88.net/images/teams/mali-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/venezuela-u17.png",
-            "time": "20:00:00",
-            "date": "04/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0f5f8e24d46db87056c48c_977a47cf_20261204.png?v=977a47cf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7ee7e92c19",
           "name": "Greece U17 vs Senegal U17 | 21:00 04/12",
@@ -1846,6 +1774,328 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6af6533c24d46db870e040ba_3426f024_20261204.png?v=3426f024",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-39de11fe09",
+          "name": "Manchester United vs Coventry | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-39de11fe09",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-39de11fe09",
+                  "name": "Manchester United vs Coventry",
+                  "streams": [
+                    {
+                      "id": "st-39de11fe09",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-19717f724f",
+                          "name": "Off Fan MU: Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796388465_hd/1796388465_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-210bdea9d0",
+                          "name": "Anti MU: Chồn",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796388470_hd/1796388470_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-de65c8f382",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796388474_hd/1796388474_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Manchester United",
+            "team_b": "Coventry",
+            "logo_a": "https://images.keovip88.net/images/teams/manchester-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/coventry-city.png",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "Off Fan MU: Hấu, Anti MU: Chồn, Vịt",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f071e_2367afa5_20261204.png?v=2367afa5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3cc82d8ec9",
+          "name": "Leeds United vs Ipswich | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3cc82d8ec9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3cc82d8ec9",
+                  "name": "Leeds United vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-3cc82d8ec9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-784ed507d6",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389230_hd/1796389230_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Leeds United",
+            "team_b": "Ipswich",
+            "logo_a": "https://images.keovip88.net/images/teams/leeds-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ipswich-town.png",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f071d_7c2597c5_20261204.png?v=7c2597c5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-64d49224ab",
+          "name": "AFC Bournemouth vs Hull City | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-64d49224ab",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-64d49224ab",
+                  "name": "AFC Bournemouth vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-64d49224ab",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9b3486c0ac",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389265_hd/1796389265_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "AFC Bournemouth",
+            "team_b": "Hull City",
+            "logo_a": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
+            "logo_b": "https://images.keovip88.net/images/teams/hull-city.png",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f071a_04af6555_20261204.png?v=04af6555",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0c167c7df3",
+          "name": "Aston Villa vs Crystal Palace | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0c167c7df3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0c167c7df3",
+                  "name": "Aston Villa vs Crystal Palace",
+                  "streams": [
+                    {
+                      "id": "st-0c167c7df3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-81f3b246d2",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389356_hd/1796389356_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Aston Villa",
+            "team_b": "Crystal Palace",
+            "logo_a": "https://images.keovip88.net/images/teams/aston-villa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/crystal-palace.png",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f071b_1f5585ee_20261204.png?v=1f5585ee",
             "width": 1600,
             "height": 1200
           }
