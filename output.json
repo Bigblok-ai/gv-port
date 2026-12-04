@@ -1782,83 +1782,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-3cb4baf8b8",
-          "name": "Ningbo Rockets vs NanJing Monkey Kings | 18:35 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3cb4baf8b8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3cb4baf8b8",
-                  "name": "Ningbo Rockets vs NanJing Monkey Kings",
-                  "streams": [
-                    {
-                      "id": "st-3cb4baf8b8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-122ce8902b",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796297874_hd/1796297874_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Ningbo Rockets",
-            "team_b": "NanJing Monkey Kings",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png",
-            "time": "18:35:00",
-            "date": "04/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22073473_70d108e7_20261204.png?v=70d108e7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9699284e3e",
           "name": "Besiktas Cola Turka vs Panathinaikos | 23:59 04/12",
