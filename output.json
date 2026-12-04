@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "02:45:00",
             "date": "05/12",
             "blv": "Tèo",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -240,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +292,7 @@
             "time": "02:45:00",
             "date": "05/12",
             "blv": "Ngọng",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -4210,83 +4210,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-d320280e14",
-          "name": "DreamLeague Season 30-Group Stage R3 vs DreamLeague Season 30-Group Stage R3 | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d320280e14",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d320280e14",
-                  "name": "DreamLeague Season 30-Group Stage R3 vs DreamLeague Season 30-Group Stage R3",
-                  "streams": [
-                    {
-                      "id": "st-d320280e14",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-21185fee33",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796315071_hd/1796315071_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "DreamLeague Season 30",
-            "team_a": "DreamLeague Season 30-Group Stage R3",
-            "team_b": "DreamLeague Season 30-Group Stage R3",
-            "logo_a": "https://i.ytimg.com/vi/bPhKPa2KmMA/hq720.jpg?v=6b0cac9d&sqp=-oaymwEXCK4FEIIDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLALcPxy1Sf_8YwTF7UkyPjV91x3uA",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQHmoGOOyWrpx-6aN18eNEv8x84HouKm9gt29hpqQR9TmfwTl9HaxCksl7&s=10",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "Cú",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cnfmpb9iqyxn_eeb73dd3_20261205.png?v=eeb73dd3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-af0d57cdea",
           "name": "San Jose Sharks vs New York Islanders | 07:00 05/12",
@@ -4651,83 +4579,11 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "name": "🥊 Võ Thuật",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-583bea9a4b",
-          "name": "ONE Friday Fights 181 & The Inner Circle 41 vs ONE Friday Fights 181 & The Inner Circle 41 | 18:30 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-583bea9a4b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-583bea9a4b",
-                  "name": "ONE Friday Fights 181 & The Inner Circle 41 vs ONE Friday Fights 181 & The Inner Circle 41",
-                  "streams": [
-                    {
-                      "id": "st-583bea9a4b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3df8de2aba",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796298035_hd/1796298035_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ONE Friday Fights 181 & The Inner Circle 41",
-            "team_a": "ONE Friday Fights 181 & The Inner Circle 41",
-            "team_b": "ONE Friday Fights 181 & The Inner Circle 41",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEno64qMvtc1SiHuGDimzRZL3EprG4fjD2EyKR7o8Owg&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEno64qMvtc1SiHuGDimzRZL3EprG4fjD2EyKR7o8Owg&s=10",
-            "time": "18:30:00",
-            "date": "04/12",
-            "blv": "Điếc",
-            "is_live": true,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5657hq2ox6rb_9180556e_20261205.png?v=9180556e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c08fc5c68c",
           "name": "MMA vs MMA | 14:30 05/12",
