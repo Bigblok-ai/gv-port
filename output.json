@@ -1167,12 +1167,84 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-8d09908655",
+          "name": "Sporting CP vs Maritimo | 03:15 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d09908655",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8d09908655",
+                  "name": "Sporting CP vs Maritimo",
+                  "streams": [
+                    {
+                      "id": "st-8d09908655",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-af49cc4b5b",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796350232_hd/1796350232_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "Sporting CP",
+            "team_b": "Maritimo",
+            "logo_a": "https://images.keovip88.net/images/teams/sporting-cp.png",
+            "logo_b": "https://images.keovip88.net/images/teams/maritimo.png",
+            "time": "03:15:00",
+            "date": "05/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11595_3bc2ac26_20261204.png?v=3bc2ac26",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1329,10 +1401,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1381,7 +1453,7 @@
             "time": "10:00:00",
             "date": "04/12",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
