@@ -1541,83 +1541,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-33cd777b4d",
-          "name": "SOOP SOOPers Nữ vs Hungkuk Nữ | 17:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-33cd777b4d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-33cd777b4d",
-                  "name": "SOOP SOOPers Nữ vs Hungkuk Nữ",
-                  "streams": [
-                    {
-                      "id": "st-33cd777b4d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3265b2bee1",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796297971_hd/1796297971_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "SOOP SOOPers Nữ",
-            "team_b": "Hungkuk Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/zaBfVVfM-jZFjtRuk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
-            "time": "17:00:00",
-            "date": "04/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/y5fy1mqxb0v1_2aee22bf_20261204.png?v=2aee22bf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-74c92a5498",
           "name": "Lublin vs ChKS Chelm | 23:30 04/12",
@@ -2000,83 +1928,11 @@
     },
     {
       "id": "cate_duaxe",
-      "name": "🏎️ Đua Xe (1 LIVE)",
+      "name": "🏎️ Đua Xe",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-24a912901c",
-          "name": "F1 vs F1 | 16:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-24a912901c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-24a912901c",
-                  "name": "F1 vs F1",
-                  "streams": [
-                    {
-                      "id": "st-24a912901c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1d6df93e3b",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796298091_hd/1796298091_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AbuDhabi Grand Prix",
-            "team_a": "F1",
-            "team_b": "F1",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVOp9Qb4H-edtY5FvWYgkWbiwy2Z5J9o3AKDO9BASTw&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVOp9Qb4H-edtY5FvWYgkWbiwy2Z5J9o3AKDO9BASTw&s=10",
-            "time": "16:00:00",
-            "date": "04/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "duaxe"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ksb6qi6lcbrx_f0ee5c78_20261204.png?v=f0ee5c78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-3d676afc5d",
           "name": "F1 vs F1 | 20:00 04/12",
