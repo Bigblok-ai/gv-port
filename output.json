@@ -2265,83 +2265,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-dee61b5587",
-          "name": "Fujian Xunxing Sturgeons vs Shanxi Loongs Fenjiu | 18:35 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dee61b5587",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-dee61b5587",
-                  "name": "Fujian Xunxing Sturgeons vs Shanxi Loongs Fenjiu",
-                  "streams": [
-                    {
-                      "id": "st-dee61b5587",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5673002da6",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389583_hd/1796389583_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Fujian Xunxing Sturgeons",
-            "team_b": "Shanxi Loongs Fenjiu",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/513a673e2abf3080d21b0dc4d0b0dad8.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2b1276c6b68b581bd3023f5f11bb6f44.png",
-            "time": "18:35:00",
-            "date": "05/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39073470_97cea9d0_20261205.png?v=97cea9d0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a4d294ee0f",
           "name": "Detroit Pistons vs Boston Celtics | 07:30 06/12",
