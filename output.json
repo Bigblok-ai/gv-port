@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -44,11 +44,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-e02d9e806d",
+                          "id": "lnk-973b15f338",
                           "name": "Ngọng",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389032_hd/1796389032_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389032_hd/1796389032_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -116,11 +116,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-9250e88837",
+                          "id": "lnk-82d356be9d",
                           "name": "Hứa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389091_hd/1796389091_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389091_hd/1796389091_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -188,11 +188,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-050258bfa0",
+                          "id": "lnk-022c41f994",
                           "name": "Fin",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389152_hd/1796389152_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389152_hd/1796389152_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -260,11 +260,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-1bfefdebd6",
+                          "id": "lnk-f87f581e9c",
                           "name": "Trĩ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389192_hd/1796389192_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389192_hd/1796389192_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -510,11 +510,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-81f3b246d2",
+                          "id": "lnk-0d0fb9905f",
                           "name": "Mù",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389356_hd/1796389356_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389356_hd/1796389356_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -550,6 +550,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f071b_1f5585ee_20261205.png?v=1f5585ee",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3cc82d8ec9",
+          "name": "Leeds United vs Ipswich | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3cc82d8ec9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3cc82d8ec9",
+                  "name": "Leeds United vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-3cc82d8ec9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a20d29f36b",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796484343_hd/1796484343_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Leeds United",
+            "team_b": "Ipswich",
+            "logo_a": "https://images.keovip88.net/images/teams/leeds-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ipswich-town.png",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f071d_7c2597c5_20261205.png?v=7c2597c5",
             "width": 1600,
             "height": 1200
           }
@@ -3155,11 +3227,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-136b3012e3",
+                          "id": "lnk-2558df825b",
                           "name": "Điếc",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389725_hd/1796389725_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389725_hd/1796389725_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3236,11 +3308,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-b24da7d082",
+                          "id": "lnk-26384b36f8",
                           "name": "Ngu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389854_hd/1796389854_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796389854_hd/1796389854_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
