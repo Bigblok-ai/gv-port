@@ -11,172 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2a2bf3696d",
-          "name": "Manchester United vs Coventry | 22:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2a2bf3696d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2a2bf3696d",
-                  "name": "Manchester United vs Coventry",
-                  "streams": [
-                    {
-                      "id": "st-2a2bf3696d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-057d7b84be",
-                          "name": "Off Fan MU: hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796484299_hd/1796484299_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-151bde36e5",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796484311_hd/1796484311_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Manchester United",
-            "team_b": "Coventry",
-            "logo_a": "https://images.keovip88.net/images/teams/manchester-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/coventry-city.png",
-            "time": "22:00:00",
-            "date": "05/12",
-            "blv": "Off Fan MU: hấu, Vịt",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4su11ecnna7g_2367afa5_20261206.png?v=2367afa5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-466a593b89",
-          "name": "Frosinone vs Inter Milan | 23:59 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-466a593b89",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-466a593b89",
-                  "name": "Frosinone vs Inter Milan",
-                  "streams": [
-                    {
-                      "id": "st-466a593b89",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0c0c220003",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796195642_hd/1796195642_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Frosinone",
-            "team_b": "Inter Milan",
-            "logo_a": "https://images.keovip88.net/images/teams/frosinone.png",
-            "logo_b": "https://images.keovip88.net/images/teams/inter-milan.png",
-            "time": "23:59:00",
-            "date": "05/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2b24d46db870c66d81_555e95de_20261206.png?v=555e95de",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f46d91a3de",
           "name": "Nottingham Forest vs Brighton   Hove Albion | 00:30 06/12",
@@ -2727,6 +2566,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3724d46db870c6790e_9a432fed_20261206.png?v=9a432fed",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-04c1215653",
+          "name": "Gremio (RS) vs Palmeiras | 02:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-04c1215653",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-04c1215653",
+                  "name": "Gremio (RS) vs Palmeiras",
+                  "streams": [
+                    {
+                      "id": "st-04c1215653",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0736636019",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796467903_hd/1796467903_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp Brazil",
+            "team_a": "Gremio (RS)",
+            "team_b": "Palmeiras",
+            "logo_a": "https://images.keovip88.net/images/teams/gremio-rs.png",
+            "logo_b": "https://images.keovip88.net/images/teams/palmeiras.png",
+            "time": "02:00:00",
+            "date": "07/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b04d444968b88d8d902ab32_ff5d0a3c_20261206.png?v=ff5d0a3c",
             "width": 1600,
             "height": 1200
           }
