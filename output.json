@@ -2769,7 +2769,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2847,6 +2847,78 @@
           }
         },
         {
+          "id": "gv-c6f45c2f39",
+          "name": "Wonju Dongbu Promy vs Seoul SK Knights | 14:30 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c6f45c2f39",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c6f45c2f39",
+                  "name": "Wonju Dongbu Promy vs Seoul SK Knights",
+                  "streams": [
+                    {
+                      "id": "st-c6f45c2f39",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e637a10e29",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796440460_hd/1796440460_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Wonju Dongbu Promy",
+            "team_b": "Seoul SK Knights",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad13a8e4c726a65f277f7da7a19a4126.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
+            "time": "14:30:00",
+            "date": "05/12",
+            "blv": "Ben",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23560374_b62364ec_20261205.png?v=b62364ec",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-d54ecc5619",
           "name": "Goyang Orions vs Anyang Jung Kwan Jang Red Boosters | 12:00 05/12",
           "type": "single",
@@ -2914,78 +2986,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21560372_737692ba_20261205.png?v=737692ba",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c6f45c2f39",
-          "name": "Wonju Dongbu Promy vs Seoul SK Knights | 14:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c6f45c2f39",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c6f45c2f39",
-                  "name": "Wonju Dongbu Promy vs Seoul SK Knights",
-                  "streams": [
-                    {
-                      "id": "st-c6f45c2f39",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e637a10e29",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796440460_hd/1796440460_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Wonju Dongbu Promy",
-            "team_b": "Seoul SK Knights",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad13a8e4c726a65f277f7da7a19a4126.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
-            "time": "14:30:00",
-            "date": "05/12",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23560374_b62364ec_20261205.png?v=b62364ec",
             "width": 1600,
             "height": 1200
           }
@@ -4092,7 +4092,7 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật",
+      "name": "🥊 Võ Thuật (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4105,10 +4105,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4157,7 +4157,7 @@
             "time": "14:30:00",
             "date": "05/12",
             "blv": "Fin",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
