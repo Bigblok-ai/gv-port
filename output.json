@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,150 @@
           }
         },
         {
+          "id": "gv-d4d24bf5e3",
+          "name": "Tokyo Verdy vs Kyoto Sanga | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d4d24bf5e3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d4d24bf5e3",
+                  "name": "Tokyo Verdy vs Kyoto Sanga",
+                  "streams": [
+                    {
+                      "id": "st-d4d24bf5e3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a108fb00b1",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398735_hd/1796398735_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Tokyo Verdy",
+            "team_b": "Kyoto Sanga",
+            "logo_a": "https://images.keovip88.net/images/teams/tokyo-verdy.png",
+            "logo_b": "https://images.keovip88.net/images/teams/kyoto-sanga.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115c4_bef55258_20261205.png?v=bef55258",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a1cc0cfc07",
+          "name": "FC Anyang vs Gwangju FC | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a1cc0cfc07",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a1cc0cfc07",
+                  "name": "FC Anyang vs Gwangju FC",
+                  "streams": [
+                    {
+                      "id": "st-a1cc0cfc07",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-23c7a33a78",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398770_hd/1796398770_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "K-League Hàn Quốc",
+            "team_a": "FC Anyang",
+            "team_b": "Gwangju FC",
+            "logo_a": "https://images.keovip88.net/images/teams/fc-anyang.png",
+            "logo_b": "https://images.keovip88.net/images/teams/gwangju-football-club.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "Trĩ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115f9_765875b6_20261205.png?v=765875b6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-eb4bf2f4e8",
           "name": "Gimcheon Sangmu vs Pohang Steelers | 12:00 05/12",
           "type": "single",
@@ -228,150 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11601_80ac5abe_20261205.png?v=80ac5abe",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-d4d24bf5e3",
-          "name": "Tokyo Verdy vs Kyoto Sanga | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d4d24bf5e3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d4d24bf5e3",
-                  "name": "Tokyo Verdy vs Kyoto Sanga",
-                  "streams": [
-                    {
-                      "id": "st-d4d24bf5e3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a108fb00b1",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398735_hd/1796398735_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Tokyo Verdy",
-            "team_b": "Kyoto Sanga",
-            "logo_a": "https://images.keovip88.net/images/teams/tokyo-verdy.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kyoto-sanga.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115c4_bef55258_20261205.png?v=bef55258",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-a1cc0cfc07",
-          "name": "FC Anyang vs Gwangju FC | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a1cc0cfc07",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a1cc0cfc07",
-                  "name": "FC Anyang vs Gwangju FC",
-                  "streams": [
-                    {
-                      "id": "st-a1cc0cfc07",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-23c7a33a78",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398770_hd/1796398770_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "K-League Hàn Quốc",
-            "team_a": "FC Anyang",
-            "team_b": "Gwangju FC",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-anyang.png",
-            "logo_b": "https://images.keovip88.net/images/teams/gwangju-football-club.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Trĩ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115f9_765875b6_20261205.png?v=765875b6",
             "width": 1600,
             "height": 1200
           }
@@ -2625,7 +2625,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2703,6 +2703,78 @@
           }
         },
         {
+          "id": "gv-b896e47bf4",
+          "name": "Changwon LG Sakers vs Daegu KoGas Pegasus | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b896e47bf4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b896e47bf4",
+                  "name": "Changwon LG Sakers vs Daegu KoGas Pegasus",
+                  "streams": [
+                    {
+                      "id": "st-b896e47bf4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-23769d5256",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399294_hd/1796399294_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Changwon LG Sakers",
+            "team_b": "Daegu KoGas Pegasus",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ccac4cdb678cc18454c6aecd42e321d6.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "Cầy",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22560373_49fe4a60_20261205.png?v=49fe4a60",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-d54ecc5619",
           "name": "Goyang Orions vs Anyang Jung Kwan Jang Red Boosters | 12:00 05/12",
           "type": "single",
@@ -2770,78 +2842,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21560372_737692ba_20261205.png?v=737692ba",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b896e47bf4",
-          "name": "Changwon LG Sakers vs Daegu KoGas Pegasus | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b896e47bf4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b896e47bf4",
-                  "name": "Changwon LG Sakers vs Daegu KoGas Pegasus",
-                  "streams": [
-                    {
-                      "id": "st-b896e47bf4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-23769d5256",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399294_hd/1796399294_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Changwon LG Sakers",
-            "team_b": "Daegu KoGas Pegasus",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ccac4cdb678cc18454c6aecd42e321d6.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22560373_49fe4a60_20261205.png?v=49fe4a60",
             "width": 1600,
             "height": 1200
           }
