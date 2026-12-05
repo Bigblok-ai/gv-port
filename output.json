@@ -2658,6 +2658,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-96eebe84d8",
+          "name": "GD Estoril-Praia vs Vitoria Guimaraes | 01:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-96eebe84d8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-96eebe84d8",
+                  "name": "GD Estoril-Praia vs Vitoria Guimaraes",
+                  "streams": [
+                    {
+                      "id": "st-96eebe84d8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-eb3ddac1fb",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796467879_hd/1796467879_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "GD Estoril-Praia",
+            "team_b": "Vitoria Guimaraes",
+            "logo_a": "https://images.keovip88.net/images/teams/estoril.png",
+            "logo_b": "https://images.keovip88.net/images/teams/vitoria-guimaraes.png",
+            "time": "01:00:00",
+            "date": "07/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3724d46db870c6790e_9a432fed_20261206.png?v=9a432fed",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
