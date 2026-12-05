@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-7d5d289509",
-          "name": "Hoàng Anh Gia Lai vs Bình Phước | 17:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d5d289509",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7d5d289509",
-                  "name": "Hoàng Anh Gia Lai vs Bình Phước",
-                  "streams": [
-                    {
-                      "id": "st-7d5d289509",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6da4002c4b",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796388834_hd/1796388834_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Hoàng Anh Gia Lai",
-            "team_b": "Bình Phước",
-            "logo_a": "https://images.keovip88.net/images/teams/hoang-anh-gia-lai.png",
-            "logo_b": "https://images.keovip88.net/images/teams/truong-tuoi-dong-nai.png",
-            "time": "17:00:00",
-            "date": "05/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84624d46db870e116de_d1d7bf43_20261205.png?v=d1d7bf43",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-602cedc1e2",
           "name": "TDTT Bac Ninh vs Hồng Lĩnh Hà Tĩnh | 18:00 05/12",
           "type": "single",
@@ -312,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -398,7 +326,7 @@
             "time": "19:30:00",
             "date": "05/12",
             "blv": "Fan Chè xanh: Chồn, Đầu cầu Liver: Trĩ, Hấu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -3813,23 +3741,23 @@
     },
     {
       "id": "cate_duaxe",
-      "name": "🏎️ Đua Xe (1 LIVE)",
+      "name": "🏎️ Đua Xe",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
           "id": "gv-1ceb2276b3",
-          "name": "F1 vs F1 | 17:30 05/12",
+          "name": "F1 vs F1 | 21:00 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -3875,10 +3803,10 @@
             "team_b": "F1",
             "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROBaQY3lzVzBpE3PKda-dlpaHMQcnKQ9UD2vEaCCv_lQ&s=10",
             "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVxmkgaE-VU_l84a0fZtFLf_dP9KDaV9Xs5GZtDVe3Qw&s",
-            "time": "17:30:00",
+            "time": "21:00:00",
             "date": "05/12",
             "blv": "Ngu",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "duaxe"
           },
           "image": {
