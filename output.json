@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-5a37af5ff2",
-          "name": "Santa Clara vs FC Porto | 01:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5a37af5ff2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5a37af5ff2",
-                  "name": "Santa Clara vs FC Porto",
-                  "streams": [
-                    {
-                      "id": "st-5a37af5ff2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-beb8964fbe",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796195749_hd/1796195749_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "Santa Clara",
-            "team_b": "FC Porto",
-            "logo_a": "https://images.keovip88.net/images/teams/santa-clara.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-porto.png",
-            "time": "01:00:00",
-            "date": "06/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2c24d46db870c66e69_5535850d_20261206.png?v=5535850d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-19847615eb",
           "name": "Strasbourg vs Lorient | 02:45 06/12",
