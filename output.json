@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f0fed99a30",
-          "name": "Barcelona vs Celta Vigo | 03:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f0fed99a30",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f0fed99a30",
-                  "name": "Barcelona vs Celta Vigo",
-                  "streams": [
-                    {
-                      "id": "st-f0fed99a30",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-93764f2fe6",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796195917_hd/1796195917_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Barcelona",
-            "team_b": "Celta Vigo",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-barcelona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/celta-vigo.png",
-            "time": "03:00:00",
-            "date": "06/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2d24d46db870c66f05_9d687e8d_20261206.png?v=9d687e8d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bbd73cf298",
           "name": "Lille OSC vs Auxerre | 23:15 05/12",
