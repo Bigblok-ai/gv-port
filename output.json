@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e8e3121d68",
-          "name": "Urawa Red Diamonds vs Nagoya Grampus Eight | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e8e3121d68",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e8e3121d68",
-                  "name": "Urawa Red Diamonds vs Nagoya Grampus Eight",
-                  "streams": [
-                    {
-                      "id": "st-e8e3121d68",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f7a4643e01",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398714_hd/1796398714_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Urawa Red Diamonds",
-            "team_b": "Nagoya Grampus Eight",
-            "logo_a": "https://images.keovip88.net/images/teams/urawa-red-diamonds.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nagoya-grampus.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115bc_dc9dd00a_20261205.png?v=dc9dd00a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-d4d24bf5e3",
-          "name": "Tokyo Verdy vs Kyoto Sanga | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d4d24bf5e3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d4d24bf5e3",
-                  "name": "Tokyo Verdy vs Kyoto Sanga",
-                  "streams": [
-                    {
-                      "id": "st-d4d24bf5e3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a108fb00b1",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398735_hd/1796398735_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Tokyo Verdy",
-            "team_b": "Kyoto Sanga",
-            "logo_a": "https://images.keovip88.net/images/teams/tokyo-verdy.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kyoto-sanga.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115c4_bef55258_20261205.png?v=bef55258",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a1cc0cfc07",
           "name": "FC Anyang vs Gwangju FC | 12:00 05/12",
@@ -228,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115f9_765875b6_20261205.png?v=765875b6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-eb4bf2f4e8",
-          "name": "Gimcheon Sangmu vs Pohang Steelers | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eb4bf2f4e8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-eb4bf2f4e8",
-                  "name": "Gimcheon Sangmu vs Pohang Steelers",
-                  "streams": [
-                    {
-                      "id": "st-eb4bf2f4e8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-87b40a36da",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398796_hd/1796398796_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "K-League Hàn Quốc",
-            "team_a": "Gimcheon Sangmu",
-            "team_b": "Pohang Steelers",
-            "logo_a": "https://images.keovip88.net/images/teams/gimcheon-sangmu-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/pohang-steelers.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11601_80ac5abe_20261205.png?v=80ac5abe",
             "width": 1600,
             "height": 1200
           }
@@ -2905,6 +2689,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66fec_ab318d0a_20261205.png?v=ab318d0a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2810888f69",
+          "name": "Kashiwa Reysol vs Avispa Fukuoka | 14:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2810888f69",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2810888f69",
+                  "name": "Kashiwa Reysol vs Avispa Fukuoka",
+                  "streams": [
+                    {
+                      "id": "st-2810888f69",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8c15071402",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399121_hd/1796399121_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Kashiwa Reysol",
+            "team_b": "Avispa Fukuoka",
+            "logo_a": "https://images.keovip88.net/images/teams/kashiwa-reysol.png",
+            "logo_b": "https://images.keovip88.net/images/teams/avispa-fukuoka.png",
+            "time": "14:00:00",
+            "date": "06/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66ff4_0a00ea4d_20261205.png?v=0a00ea4d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-60f624d19d",
+          "name": "FC Machida Zelvia vs Okayama FC | 14:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-60f624d19d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-60f624d19d",
+                  "name": "FC Machida Zelvia vs Okayama FC",
+                  "streams": [
+                    {
+                      "id": "st-60f624d19d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1de43a29f8",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399153_hd/1796399153_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "FC Machida Zelvia",
+            "team_b": "Okayama FC",
+            "logo_a": "https://images.keovip88.net/images/teams/machida-zelvia.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fagiano-okayama.png",
+            "time": "14:00:00",
+            "date": "06/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66ffb_2a7bb534_20261205.png?v=2a7bb534",
             "width": 1600,
             "height": 1200
           }
