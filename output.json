@@ -1310,7 +1310,7 @@
         },
         {
           "id": "gv-466a593b89",
-          "name": "Frosinone vs Inter Milan | 00:00 06/12",
+          "name": "Frosinone vs Inter Milan | 23:59 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1365,8 +1365,8 @@
             "team_b": "Inter Milan",
             "logo_a": "https://images.keovip88.net/images/teams/frosinone.png",
             "logo_b": "https://images.keovip88.net/images/teams/inter-milan.png",
-            "time": "00:00:00",
-            "date": "06/12",
+            "time": "23:59:00",
+            "date": "05/12",
             "blv": "Ngọng",
             "is_live": false,
             "cate_type": "football"
@@ -2994,83 +2994,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-30061fa20e",
-          "name": "Osaka Bluteon vs JTEKT | 16:05 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-30061fa20e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-30061fa20e",
-                  "name": "Osaka Bluteon vs JTEKT",
-                  "streams": [
-                    {
-                      "id": "st-30061fa20e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-999a50a6ea",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389641_hd/1796389641_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Osaka Bluteon",
-            "team_b": "JTEKT",
-            "logo_a": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/YJUzJYWg-E7DSrYY4.png",
-            "time": "16:05:00",
-            "date": "05/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/k371ioc3nub0_acd1af44_20261205.png?v=acd1af44",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a7e8c6e4d0",
           "name": "Gunma Greenwings Nữ vs Hisamitsu Springs Nữ | 11:05 06/12",
