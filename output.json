@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -394,6 +394,78 @@
           }
         },
         {
+          "id": "gv-5a37af5ff2",
+          "name": "Santa Clara vs FC Porto | 01:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5a37af5ff2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5a37af5ff2",
+                  "name": "Santa Clara vs FC Porto",
+                  "streams": [
+                    {
+                      "id": "st-5a37af5ff2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-beb8964fbe",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796195749_hd/1796195749_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "Santa Clara",
+            "team_b": "FC Porto",
+            "logo_a": "https://images.keovip88.net/images/teams/santa-clara.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-porto.png",
+            "time": "01:00:00",
+            "date": "06/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2c24d46db870c66e69_5535850d_20261206.png?v=5535850d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-bbd73cf298",
           "name": "Lille OSC vs Auxerre | 23:15 05/12",
           "type": "single",
@@ -461,78 +533,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84f24d46db870e123be_485f61a8_20261206.png?v=485f61a8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-5a37af5ff2",
-          "name": "Santa Clara vs FC Porto | 01:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5a37af5ff2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5a37af5ff2",
-                  "name": "Santa Clara vs FC Porto",
-                  "streams": [
-                    {
-                      "id": "st-5a37af5ff2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-beb8964fbe",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796195749_hd/1796195749_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "Santa Clara",
-            "team_b": "FC Porto",
-            "logo_a": "https://images.keovip88.net/images/teams/santa-clara.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-porto.png",
-            "time": "01:00:00",
-            "date": "06/12",
-            "blv": "Fin",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2c24d46db870c66e69_5535850d_20261206.png?v=5535850d",
             "width": 1600,
             "height": 1200
           }
@@ -4157,83 +4157,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a758e0da9b",
-          "name": "Wake Forrest vs Miami Hurricanes | 23:59 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a758e0da9b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a758e0da9b",
-                  "name": "Wake Forrest vs Miami Hurricanes",
-                  "streams": [
-                    {
-                      "id": "st-a758e0da9b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0d0f95baa0",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796468331_hd/1796468331_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NCAA - Chung Kết Liên Đoàn ACC",
-            "team_a": "Wake Forrest",
-            "team_b": "Miami Hurricanes",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGqOdVQAdXZAtsMfbUmP-1YnrTXXHP-KNWHTt-0HReMeJrIgQgF_RcGUL&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3i_X7pPCdVqaaOofq4iHWNy0K-3faxYBO5npHAyerbg&s=10",
-            "time": "23:59:00",
-            "date": "05/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/p71n9xvautf2_d3d117d4_20261206.png?v=d3d117d4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2104e35897",
           "name": "Texas Longhorns vs Georgia Bulldogs | 04:00 06/12",
