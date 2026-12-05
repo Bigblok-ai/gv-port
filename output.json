@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -89,6 +89,78 @@
           }
         },
         {
+          "id": "gv-e8e3121d68",
+          "name": "Urawa Red Diamonds vs Nagoya Grampus Eight | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e8e3121d68",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e8e3121d68",
+                  "name": "Urawa Red Diamonds vs Nagoya Grampus Eight",
+                  "streams": [
+                    {
+                      "id": "st-e8e3121d68",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f7a4643e01",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398714_hd/1796398714_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Urawa Red Diamonds",
+            "team_b": "Nagoya Grampus Eight",
+            "logo_a": "https://images.keovip88.net/images/teams/urawa-red-diamonds.png",
+            "logo_b": "https://images.keovip88.net/images/teams/nagoya-grampus.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "Mù",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115bc_dc9dd00a_20261205.png?v=dc9dd00a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-eb4bf2f4e8",
           "name": "Gimcheon Sangmu vs Pohang Steelers | 12:00 05/12",
           "type": "single",
@@ -156,78 +228,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11601_80ac5abe_20261205.png?v=80ac5abe",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-e8e3121d68",
-          "name": "Urawa Red Diamonds vs Nagoya Grampus Eight | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e8e3121d68",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e8e3121d68",
-                  "name": "Urawa Red Diamonds vs Nagoya Grampus Eight",
-                  "streams": [
-                    {
-                      "id": "st-e8e3121d68",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f7a4643e01",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398714_hd/1796398714_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Urawa Red Diamonds",
-            "team_b": "Nagoya Grampus Eight",
-            "logo_a": "https://images.keovip88.net/images/teams/urawa-red-diamonds.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nagoya-grampus.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Mù",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e115bc_dc9dd00a_20261205.png?v=dc9dd00a",
             "width": 1600,
             "height": 1200
           }
