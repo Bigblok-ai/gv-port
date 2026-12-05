@@ -2836,6 +2836,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-9c1e4ad0dc",
+          "name": "Sydney FC vs Melbourne Victory FC | 13:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9c1e4ad0dc",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9c1e4ad0dc",
+                  "name": "Sydney FC vs Melbourne Victory FC",
+                  "streams": [
+                    {
+                      "id": "st-9c1e4ad0dc",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-234232de4d",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399048_hd/1796399048_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Sydney FC",
+            "team_b": "Melbourne Victory FC",
+            "logo_a": "https://images.keovip88.net/images/teams/sydney-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/melbourne-victory.png",
+            "time": "13:00:00",
+            "date": "06/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66fe8_05ad628a_20261205.png?v=05ad628a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-b14a8fdb48",
+          "name": "Gamba Osaka vs Yokohama F Marinos | 13:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b14a8fdb48",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b14a8fdb48",
+                  "name": "Gamba Osaka vs Yokohama F Marinos",
+                  "streams": [
+                    {
+                      "id": "st-b14a8fdb48",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4294740499",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399080_hd/1796399080_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Gamba Osaka",
+            "team_b": "Yokohama F Marinos",
+            "logo_a": "https://images.keovip88.net/images/teams/gamba-osaka.png",
+            "logo_b": "https://images.keovip88.net/images/teams/yokohama-marinos.png",
+            "time": "13:00:00",
+            "date": "06/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66fec_ab318d0a_20261205.png?v=ab318d0a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -4083,83 +4227,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (3 LIVE)",
+      "name": "🎮 Esport (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a9acd6d236",
-          "name": "Seattle Kraken vs Anaheim Ducks | 10:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a9acd6d236",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a9acd6d236",
-                  "name": "Seattle Kraken vs Anaheim Ducks",
-                  "streams": [
-                    {
-                      "id": "st-a9acd6d236",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6b366cd3f0",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796400659_hd/1796400659_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Seattle Kraken",
-            "team_b": "Anaheim Ducks",
-            "logo_a": "https://static.flashscore.com/res/image/data/27xHQnjl-MwlAwpun.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/dGAnXtZg-QFG0DyKS.png",
-            "time": "10:00:00",
-            "date": "05/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ct7y9y626a82_f1f4fb12_20261205.png?v=f1f4fb12",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1a98b699a3",
           "name": "PGL Major Stage 3 vs Swiss Round 4-Stream A | 13:00 05/12",
