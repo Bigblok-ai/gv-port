@@ -2548,6 +2548,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-e53bc81de5",
+          "name": "Wellington Phoenix vs Adelaide United FC | 09:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e53bc81de5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e53bc81de5",
+                  "name": "Wellington Phoenix vs Adelaide United FC",
+                  "streams": [
+                    {
+                      "id": "st-e53bc81de5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7f75174a47",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398911_hd/1796398911_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Wellington Phoenix",
+            "team_b": "Adelaide United FC",
+            "logo_a": "https://images.keovip88.net/images/teams/wellington-phoenix.png",
+            "logo_b": "https://images.keovip88.net/images/teams/adelaide-united.png",
+            "time": "09:00:00",
+            "date": "06/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66f64_69a3c14c_20261205.png?v=69a3c14c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
