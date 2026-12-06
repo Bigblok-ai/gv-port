@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -384,10 +384,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -436,7 +436,7 @@
             "time": "20:00:00",
             "date": "06/12",
             "blv": "Hấu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -444,6 +444,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e5bce5e6975d550f0763_a0a56eac_20261206.png?v=a0a56eac",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-caf6a14081",
+          "name": "Besiktas JK vs Samsunspor | 20:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-caf6a14081",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-caf6a14081",
+                  "name": "Besiktas JK vs Samsunspor",
+                  "streams": [
+                    {
+                      "id": "st-caf6a14081",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2e55412d05",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796560612_hd/1796560612_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Thổ Nhĩ Kỳ",
+            "team_a": "Besiktas JK",
+            "team_b": "Samsunspor",
+            "logo_a": "https://images.keovip88.net/images/teams/besiktas-jk.png",
+            "logo_b": "https://images.keovip88.net/images/teams/samsunspor.png",
+            "time": "20:00:00",
+            "date": "06/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3024d46db870c67156_05d0130a_20261206.png?v=05d0130a",
             "width": 1600,
             "height": 1200
           }
