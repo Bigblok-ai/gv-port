@@ -1616,6 +1616,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-244a70972e",
+          "name": "SHB Đà Nẵng vs Thể Công Viettel | 18:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-244a70972e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-244a70972e",
+                  "name": "SHB Đà Nẵng vs Thể Công Viettel",
+                  "streams": [
+                    {
+                      "id": "st-244a70972e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c031ec685a",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796523803_hd/1796523803_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V-League",
+            "team_a": "SHB Đà Nẵng",
+            "team_b": "Thể Công Viettel",
+            "logo_a": "https://images.keovip88.net/images/teams/da-nang.png",
+            "logo_b": "https://images.keovip88.net/images/teams/viettel-fc.png",
+            "time": "18:00:00",
+            "date": "07/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3824d46db870c679a0_a5c716f5_20261206.png?v=a5c716f5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1626,150 +1698,6 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-224889bc57",
-          "name": "Liaoning Flying Leopards vs Guangdong Southern Tigers | 18:35 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-224889bc57",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-224889bc57",
-                  "name": "Liaoning Flying Leopards vs Guangdong Southern Tigers",
-                  "streams": [
-                    {
-                      "id": "st-224889bc57",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1784eaada8",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796486422_hd/1796486422_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Liaoning Flying Leopards",
-            "team_b": "Guangdong Southern Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
-            "time": "18:35:00",
-            "date": "06/12",
-            "blv": "Ngu",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24173476_7cf63176_20261206.png?v=7cf63176",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-28b8cd3d70",
-          "name": "Zhejiang Lions vs NanJing Monkey Kings | 18:35 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-28b8cd3d70",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-28b8cd3d70",
-                  "name": "Zhejiang Lions vs NanJing Monkey Kings",
-                  "streams": [
-                    {
-                      "id": "st-28b8cd3d70",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5ad1db806b",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796486472_hd/1796486472_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Zhejiang Lions",
-            "team_b": "NanJing Monkey Kings",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/17bf3755eecad867cf5fcc08b83104af.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png",
-            "time": "18:35:00",
-            "date": "06/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22173474_e33a2f9a_20261206.png?v=e33a2f9a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-39834527ef",
           "name": "Houston Rockets vs Phoenix Suns | 03:30 07/12",
@@ -2926,83 +2854,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-038713b860",
-          "name": "Osaka Bluteon vs JTEKT | 13:05 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-038713b860",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-038713b860",
-                  "name": "Osaka Bluteon vs JTEKT",
-                  "streams": [
-                    {
-                      "id": "st-038713b860",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9abf8cf619",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796399866_hd/1796399866_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Osaka Bluteon",
-            "team_b": "JTEKT",
-            "logo_a": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/YJUzJYWg-E7DSrYY4.png",
-            "time": "13:05:00",
-            "date": "06/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3r2w3w3xd3qp_acd1af44_20261206.png?v=acd1af44",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-22c0d493ed",
           "name": "Expressway Co Nữ vs GS Caltex Nữ | 14:00 06/12",
