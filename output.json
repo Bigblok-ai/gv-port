@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-35eb56094b",
-          "name": "Juventus vs Udinese | 23:59 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-35eb56094b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-35eb56094b",
-                  "name": "Juventus vs Udinese",
-                  "streams": [
-                    {
-                      "id": "st-35eb56094b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-25989e6a8e",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796467814_hd/1796467814_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Juventus",
-            "team_b": "Udinese",
-            "logo_a": "https://images.keovip88.net/images/teams/juventus.png",
-            "logo_b": "https://images.keovip88.net/images/teams/udinese.png",
-            "time": "23:59:00",
-            "date": "06/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3524d46db870c676d2_fa84fd4b_20261207.png?v=fa84fd4b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1412add949",
           "name": "Getafe vs Valencia | 00:30 07/12",
