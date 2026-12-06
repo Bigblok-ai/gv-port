@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b47c2f3816",
-          "name": "Atletico Madrid vs Real Betis | 03:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b47c2f3816",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b47c2f3816",
-                  "name": "Atletico Madrid vs Real Betis",
-                  "streams": [
-                    {
-                      "id": "st-b47c2f3816",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2d15cf4926",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796468025_hd/1796468025_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Atletico Madrid",
-            "team_b": "Real Betis",
-            "logo_a": "https://images.keovip88.net/images/teams/atletico-madrid.png",
-            "logo_b": "https://images.keovip88.net/images/teams/real-betis.png",
-            "time": "03:00:00",
-            "date": "07/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3824d46db870c67942_b8169beb_20261207.png?v=b8169beb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f62217e4dd",
           "name": "FC Famalicao vs Academico Viseu | 03:30 07/12",
@@ -2072,7 +2000,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2157,10 +2085,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -2209,7 +2137,7 @@
             "time": "04:25:00",
             "date": "07/12",
             "blv": "Cận",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "rugby"
           },
           "image": {
