@@ -596,7 +596,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (4 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -753,10 +753,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -805,7 +805,7 @@
             "time": "06:00:00",
             "date": "07/12",
             "blv": "Riko",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "basketball"
           },
           "image": {
@@ -825,10 +825,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -877,7 +877,7 @@
             "time": "06:00:00",
             "date": "07/12",
             "blv": "Vịt",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "basketball"
           },
           "image": {
@@ -2000,83 +2000,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-dc11465d57",
-          "name": "New York Giants vs San Francisco 49ers | 00:05 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dc11465d57",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-dc11465d57",
-                  "name": "New York Giants vs San Francisco 49ers",
-                  "streams": [
-                    {
-                      "id": "st-dc11465d57",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-532976aa58",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796524587_hd/1796524587_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL - Selection Show NCAA Playoffs",
-            "team_a": "New York Giants",
-            "team_b": "San Francisco 49ers",
-            "logo_a": "https://static.flashscore.com/res/image/data/rek8GixS-OpJ5uAOg.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png",
-            "time": "00:05:00",
-            "date": "07/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qgim3i8p92sn_d55dfb4c_20261207.png?v=d55dfb4c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-487010d067",
           "name": "Buffalo Bills vs New England Patriots | 04:25 07/12",
