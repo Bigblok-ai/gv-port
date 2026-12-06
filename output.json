@@ -17,95 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-692d239b22",
-          "name": "Tottenham Hotspur vs Arsenal | 23:30 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-692d239b22",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-692d239b22",
-                  "name": "Tottenham Hotspur vs Arsenal",
-                  "streams": [
-                    {
-                      "id": "st-692d239b22",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-07f6243efe",
-                          "name": "Trung lập: Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796564497_hd/1796564497_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-0b9144985e",
-                          "name": "Fan Arsenal: Ngọng + Cận",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796467769_hd/1796467769_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Tottenham Hotspur",
-            "team_b": "Arsenal",
-            "logo_a": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
-            "logo_b": "https://images.keovip88.net/images/teams/arsenal.png",
-            "time": "23:30:00",
-            "date": "06/12",
-            "blv": "Trung lập: Chồn, Fan Arsenal: Ngọng + Cận",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0720_48aa71d0_20261207.png?v=48aa71d0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-39413e3fe4",
           "name": "SV Elversberg vs VfB Stuttgart | 23:30 06/12",
           "type": "single",
@@ -401,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -453,7 +364,7 @@
             "time": "02:00:00",
             "date": "07/12",
             "blv": "Ngọng",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
