@@ -2935,83 +2935,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-06ceda05d9",
-          "name": "PGL Major Stage 3 vs Swiss Round 5-Stream A | 18:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-06ceda05d9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-06ceda05d9",
-                  "name": "PGL Major Stage 3 vs Swiss Round 5-Stream A",
-                  "streams": [
-                    {
-                      "id": "st-06ceda05d9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-47555b06c2",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796400166_hd/1796400166_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PGL Major Singapore 2026 Stage 3",
-            "team_a": "PGL Major Stage 3",
-            "team_b": "Swiss Round 5-Stream A",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNtpNPj5thjkRsjln1cLrkSbCm_3NUBM40R_Hw-yMiEg&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNtpNPj5thjkRsjln1cLrkSbCm_3NUBM40R_Hw-yMiEg&s=10",
-            "time": "18:00:00",
-            "date": "06/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/05zu3zv3iwe1_e62bf365_20261206.png?v=e62bf365",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-83f3bc5290",
           "name": "DreamLeague Season 30 vs Group Stage R6 | 18:00 07/12",
