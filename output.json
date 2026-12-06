@@ -1693,83 +1693,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-58d8bf5a9d",
-          "name": "Wonju Dongbu Promy vs Ulsan Hyundai Mobis Phoebus | 14:30 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-58d8bf5a9d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-58d8bf5a9d",
-                  "name": "Wonju Dongbu Promy vs Ulsan Hyundai Mobis Phoebus",
-                  "streams": [
-                    {
-                      "id": "st-58d8bf5a9d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1a4e02b54b",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796532630_hd/1796532630_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Wonju Dongbu Promy",
-            "team_b": "Ulsan Hyundai Mobis Phoebus",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad13a8e4c726a65f277f7da7a19a4126.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png",
-            "time": "14:30:00",
-            "date": "06/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26560377_79e170bc_20261206.png?v=79e170bc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-224889bc57",
           "name": "Liaoning Flying Leopards vs Guangdong Southern Tigers | 18:35 06/12",
