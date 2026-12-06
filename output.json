@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-60f624d19d",
-          "name": "FC Machida Zelvia vs Okayama FC | 14:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-60f624d19d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-60f624d19d",
-                  "name": "FC Machida Zelvia vs Okayama FC",
-                  "streams": [
-                    {
-                      "id": "st-60f624d19d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2d192eac0c",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796399153_hd/1796399153_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "FC Machida Zelvia",
-            "team_b": "Okayama FC",
-            "logo_a": "https://images.keovip88.net/images/teams/machida-zelvia.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fagiano-okayama.png",
-            "time": "14:00:00",
-            "date": "06/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66ffb_2a7bb534_20261206.png?v=2a7bb534",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-547e878ca8",
           "name": "Sông Lam Nghệ An vs Thanh Hóa | 18:00 06/12",
