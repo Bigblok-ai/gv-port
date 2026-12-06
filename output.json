@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f8e5a8c1e4",
-          "name": "Marseille vs Nice | 02:45 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f8e5a8c1e4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f8e5a8c1e4",
-                  "name": "Marseille vs Nice",
-                  "streams": [
-                    {
-                      "id": "st-f8e5a8c1e4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-285a53e4e5",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796467988_hd/1796467988_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Marseille",
-            "team_b": "Nice",
-            "logo_a": "https://images.keovip88.net/images/teams/marseille.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nice.png",
-            "time": "02:45:00",
-            "date": "07/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3824d46db870c6793d_d826193d_20261207.png?v=d826193d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b47c2f3816",
           "name": "Atletico Madrid vs Real Betis | 03:00 07/12",
