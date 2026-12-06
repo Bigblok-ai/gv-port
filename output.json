@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-39413e3fe4",
-          "name": "SV Elversberg vs VfB Stuttgart | 23:30 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-39413e3fe4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-39413e3fe4",
-                  "name": "SV Elversberg vs VfB Stuttgart",
-                  "streams": [
-                    {
-                      "id": "st-39413e3fe4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-817a190703",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796467793_hd/1796467793_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "SV Elversberg",
-            "team_b": "VfB Stuttgart",
-            "logo_a": "https://images.keovip88.net/images/teams/sv-elversberg.png",
-            "logo_b": "https://images.keovip88.net/images/teams/vfb-stuttgart.png",
-            "time": "23:30:00",
-            "date": "06/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3424d46db870c676ab_e21a3e2d_20261207.png?v=e21a3e2d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-35eb56094b",
           "name": "Juventus vs Udinese | 23:59 06/12",
