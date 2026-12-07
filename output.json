@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-6611684715",
-          "name": "Mali U17 vs Senegal U17 | 22:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6611684715",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6611684715",
-                  "name": "Mali U17 vs Senegal U17",
-                  "streams": [
-                    {
-                      "id": "st-6611684715",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4dd5caa60c",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796568973_hd/1796568973_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Mali U17",
-            "team_b": "Senegal U17",
-            "logo_a": "https://images.keovip88.net/images/teams/mali-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/senegal-u17.png",
-            "time": "22:00:00",
-            "date": "07/12",
-            "blv": "Hứa",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a58865527268f9e98250_b3fde18b_20261208.png?v=b3fde18b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f55a1b9949",
           "name": "Spain U17 vs Argentina U17 | 23:00 07/12",
