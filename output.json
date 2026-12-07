@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c708eb3436",
-          "name": "Nhật Bản U17 vs Pháp U17 | 20:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c708eb3436",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c708eb3436",
-                  "name": "Nhật Bản U17 vs Pháp U17",
-                  "streams": [
-                    {
-                      "id": "st-c708eb3436",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-78f7f13bf7",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796568919_hd/1796568919_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Nhật Bản U17",
-            "team_b": "Pháp U17",
-            "logo_a": "https://images.keovip88.net/images/teams/japan-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/france-u17.png",
-            "time": "20:00:00",
-            "date": "07/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a58765527268f9e97fea_e9c1cb61_20261207.png?v=e9c1cb61",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-700426d12f",
           "name": "Abha vs Al Kholood | 20:40 07/12",
@@ -444,6 +372,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13541b24d46db8700164c9_7dae0b4f_20261207.png?v=7dae0b4f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8d9a90ec6e",
+          "name": "Tala'ea EI-Gaish vs Wadi Degla SC | 22:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d9a90ec6e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8d9a90ec6e",
+                  "name": "Tala'ea EI-Gaish vs Wadi Degla SC",
+                  "streams": [
+                    {
+                      "id": "st-8d9a90ec6e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c09c8bf4f3",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796617769_hd/1796617769_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Ai Cập",
+            "team_a": "Tala'ea EI-Gaish",
+            "team_b": "Wadi Degla SC",
+            "logo_a": "https://images.keovip88.net/images/teams/talaea-ei-gaish.png",
+            "logo_b": "https://images.keovip88.net/images/teams/wadi-degla-sc.png",
+            "time": "22:00:00",
+            "date": "08/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0e0e3924d46db8708b55ac_0fe9c959_20261207.png?v=0fe9c959",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-4d5ee0ea8d",
+          "name": "NBE SC vs El Gounah | 22:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4d5ee0ea8d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4d5ee0ea8d",
+                  "name": "NBE SC vs El Gounah",
+                  "streams": [
+                    {
+                      "id": "st-4d5ee0ea8d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8e82abb5bc",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796617802_hd/1796617802_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Ai Cập",
+            "team_a": "NBE SC",
+            "team_b": "El Gounah",
+            "logo_a": "https://images.keovip88.net/images/teams/nbe-sc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/el-gouna-fc.png",
+            "time": "22:00:00",
+            "date": "08/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0e0e3924d46db8708b55b0_348d0805_20261207.png?v=348d0805",
             "width": 1600,
             "height": 1200
           }
