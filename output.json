@@ -452,83 +452,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-18192c758c",
-          "name": "Shanxi Loongs Fenjiu vs Beijing Shougang Ducks | 18:35 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-18192c758c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-18192c758c",
-                  "name": "Shanxi Loongs Fenjiu vs Beijing Shougang Ducks",
-                  "streams": [
-                    {
-                      "id": "st-18192c758c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d95143a0f7",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796524176_hd/1796524176_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Shanxi Loongs Fenjiu",
-            "team_b": "Beijing Shougang Ducks",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/2b1276c6b68b581bd3023f5f11bb6f44.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png",
-            "time": "18:35:00",
-            "date": "07/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25173477_a06f2457_20261207.png?v=a06f2457",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-37506dce73",
           "name": "Xinjiang Flying Tigers vs QingDao Eagles | 19:00 07/12",
