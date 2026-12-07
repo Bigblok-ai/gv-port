@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "gv-f55a1b9949",
+          "name": "Spain U17 vs Argentina U17 | 23:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f55a1b9949",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f55a1b9949",
+                  "name": "Spain U17 vs Argentina U17",
+                  "streams": [
+                    {
+                      "id": "st-f55a1b9949",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-defcfd105d",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796523982_hd/1796523982_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "World Cup U17",
+            "team_a": "Spain U17",
+            "team_b": "Argentina U17",
+            "logo_a": "https://images.keovip88.net/images/teams/spain-u17.png",
+            "logo_b": "https://images.keovip88.net/images/teams/argentina-u17.png",
+            "time": "23:00:00",
+            "date": "07/12",
+            "blv": "Mason",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13541b24d46db8700164c9_7dae0b4f_20261207.png?v=7dae0b4f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-bc43de1677",
           "name": "Al-Qadasiya vs Al-Shamal | 23:00 07/12",
           "type": "single",
@@ -300,78 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8b8a6f4d3de1ad3e0d9547_9483841b_20261207.png?v=9483841b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-f55a1b9949",
-          "name": "Spain U17 vs Argentina U17 | 23:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f55a1b9949",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f55a1b9949",
-                  "name": "Spain U17 vs Argentina U17",
-                  "streams": [
-                    {
-                      "id": "st-f55a1b9949",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-defcfd105d",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796523982_hd/1796523982_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Spain U17",
-            "team_b": "Argentina U17",
-            "logo_a": "https://images.keovip88.net/images/teams/spain-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/argentina-u17.png",
-            "time": "23:00:00",
-            "date": "07/12",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13541b24d46db8700164c9_7dae0b4f_20261207.png?v=7dae0b4f",
             "width": 1600,
             "height": 1200
           }
@@ -2117,95 +2117,23 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-eae8e8a99f",
-          "name": "Aras Kargo Nữ vs Besiktas Nữ | 20:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eae8e8a99f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-eae8e8a99f",
-                  "name": "Aras Kargo Nữ vs Besiktas Nữ",
-                  "streams": [
-                    {
-                      "id": "st-eae8e8a99f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b8e88a2820",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796524232_hd/1796524232_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkey Sultanlar Ligi Nữ ",
-            "team_a": "Aras Kargo Nữ",
-            "team_b": "Besiktas Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png",
-            "time": "20:00:00",
-            "date": "07/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/41ou85ai2j48_b3eb0880_20261207.png?v=b3eb0880",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-1171d1750f",
-          "name": "Budowlani Lodz Nữ vs Chemik Police Nữ | 23:00 07/12",
+          "name": "svwehyx6u2t4 vs Budowlani Lodz Nữ | 23:30 07/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -2215,7 +2143,7 @@
               "contents": [
                 {
                   "id": "ct-1171d1750f",
-                  "name": "Budowlani Lodz Nữ vs Chemik Police Nữ",
+                  "name": "svwehyx6u2t4 vs Budowlani Lodz Nữ",
                   "streams": [
                     {
                       "id": "st-1171d1750f",
@@ -2247,14 +2175,14 @@
           ],
           "org_metadata": {
             "league": "Poland Tauron Liga Nữ",
-            "team_a": "Budowlani Lodz Nữ",
-            "team_b": "Chemik Police Nữ",
+            "team_a": "svwehyx6u2t4",
+            "team_b": "Budowlani Lodz Nữ",
             "logo_a": "https://static.flashscore.com/res/image/data/4vQqIbAr-tUcO2oH4.png",
             "logo_b": "https://static.flashscore.com/res/image/data/GSXW7be5-xv42cr1n.png",
-            "time": "23:00:00",
+            "time": "23:30:00",
             "date": "07/12",
             "blv": "Sún",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "bongchuyen"
           },
           "image": {
