@@ -524,83 +524,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (3 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-cac40d63c4",
-          "name": "New York Knicks vs Washington Wizards | 06:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cac40d63c4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-cac40d63c4",
-                  "name": "New York Knicks vs Washington Wizards",
-                  "streams": [
-                    {
-                      "id": "st-cac40d63c4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-186e0e46d4",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796468157_hd/1796468157_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "New York Knicks",
-            "team_b": "Washington Wizards",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
-            "time": "06:00:00",
-            "date": "07/12",
-            "blv": "Vịt",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36807573_041139de_20261207.png?v=041139de",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c50586e36c",
           "name": "Minnesota Timberwolves vs Los Angeles Clippers | 07:00 07/12",
