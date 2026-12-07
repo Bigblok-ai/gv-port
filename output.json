@@ -3167,6 +3167,159 @@
           }
         }
       ]
+    },
+    {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-5593bb223b",
+          "name": "Dallas Cowboys vs Seattle Seahawks | 08:15 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5593bb223b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5593bb223b",
+                  "name": "Dallas Cowboys vs Seattle Seahawks",
+                  "streams": [
+                    {
+                      "id": "st-5593bb223b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5d4f4c823f",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796660154_hd/1796660154_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Dallas Cowboys",
+            "team_b": "Seattle Seahawks",
+            "logo_a": "https://static.flashscore.com/res/image/data/2DROi6Wg-IqxwDINa.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png",
+            "time": "08:15:00",
+            "date": "08/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/19byh1jcubs5_100dde6f_20261207.png?v=100dde6f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2e23552ccf",
+          "name": "Washington Capitals vs Vancouver Canucks | 09:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2e23552ccf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2e23552ccf",
+                  "name": "Washington Capitals vs Vancouver Canucks",
+                  "streams": [
+                    {
+                      "id": "st-2e23552ccf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-949d8cbed9",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796660213_hd/1796660213_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "Washington Capitals",
+            "team_b": "Vancouver Canucks",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWWuvVgGhIxpUqXdPV9H69Yr_DbQ7xVpQrfbReakaouQ&s",
+            "logo_b": "https://static.flashscore.com/res/image/data/dAqcJsxS-lKtjafx1.png",
+            "time": "09:00:00",
+            "date": "08/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kghj2a0h9yyq_fe0f9b60_20261207.png?v=fe0f9b60",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
     }
   ]
 }
