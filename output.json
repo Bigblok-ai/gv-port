@@ -2931,83 +2931,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b435a79752",
-          "name": "DreamLeague Season 30 vs Group Stage R6 | 18:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b435a79752",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b435a79752",
-                  "name": "DreamLeague Season 30 vs Group Stage R6",
-                  "streams": [
-                    {
-                      "id": "st-b435a79752",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f1fb797532",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796612094_hd/1796612094_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "DreamLeague Season 30",
-            "team_a": "DreamLeague Season 30",
-            "team_b": "Group Stage R6",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPZdGHmyWQXZCj8Fw1mYReLatiMvg2j9pMxwh3T1ZyjuSB5V5wYI7TXPe_&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPZdGHmyWQXZCj8Fw1mYReLatiMvg2j9pMxwh3T1ZyjuSB5V5wYI7TXPe_&s=10",
-            "time": "18:00:00",
-            "date": "07/12",
-            "blv": "Cú",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/a0loz78mummm_79c068ac_20261208.png?v=79c068ac",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0f974388f0",
           "name": "DreamLeague Season 30 vs Playoffs | 18:00 09/12",
