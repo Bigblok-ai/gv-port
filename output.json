@@ -1702,45 +1702,45 @@
       ]
     },
     {
-      "id": "cate_bongchay",
-      "name": "⚾ Bóng Chày",
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-00ec82d250",
-          "name": "Việt Nam vs Hong Kong | 08:00 07/12",
+          "id": "gv-f95aaecb8e",
+          "name": "Pittsburgh Steelers vs Houston Texans | 08:20 07/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-00ec82d250",
+              "id": "src-f95aaecb8e",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-00ec82d250",
-                  "name": "Việt Nam vs Hong Kong",
+                  "id": "ct-f95aaecb8e",
+                  "name": "Pittsburgh Steelers vs Houston Texans",
                   "streams": [
                     {
-                      "id": "st-00ec82d250",
+                      "id": "st-f95aaecb8e",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-644cae4411",
+                          "id": "lnk-da2ffc49c8",
                           "name": "Cận",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796524508_hd/1796524508_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796605345_hd/1796605345_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1760,35 +1760,26 @@
             }
           ],
           "org_metadata": {
-            "league": "East Asia Cup",
-            "team_a": "Việt Nam",
-            "team_b": "Hong Kong",
-            "logo_a": "https://static.flashscore.com/res/image/data/rZCKbaFa-QHeKqeWC.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/tOHPSkXg-48fOrFoJ.png",
-            "time": "08:00:00",
+            "league": "NFL",
+            "team_a": "Pittsburgh Steelers",
+            "team_b": "Houston Texans",
+            "logo_a": "https://static.flashscore.com/res/image/data/4YD54NCr-z5QECN77.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/t0j6ujYA-rRBknBpC.png",
+            "time": "08:20:00",
             "date": "07/12",
             "blv": "Cận",
-            "is_live": false,
-            "cate_type": "bongchay"
+            "is_live": true,
+            "cate_type": "rugby"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/2j469qzrur8n_1b308972_20261207.png?v=1b308972",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lmkzet077tet_0a196862_20261207.png?v=0a196862",
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
           "id": "gv-487010d067",
           "name": "Buffalo Bills vs New England Patriots | 04:25 07/12",
@@ -1857,78 +1848,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/226u0bggq1v8_62a33494_20261207.png?v=62a33494",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-f95aaecb8e",
-          "name": "Pittsburgh Steelers vs Houston Texans | 08:20 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f95aaecb8e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f95aaecb8e",
-                  "name": "Pittsburgh Steelers vs Houston Texans",
-                  "streams": [
-                    {
-                      "id": "st-f95aaecb8e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8b3f7b701",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796573668_hd/1796573668_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Pittsburgh Steelers",
-            "team_b": "Houston Texans",
-            "logo_a": "https://static.flashscore.com/res/image/data/4YD54NCr-z5QECN77.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/t0j6ujYA-rRBknBpC.png",
-            "time": "08:20:00",
-            "date": "07/12",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lmkzet077tet_0a196862_20261207.png?v=0a196862",
             "width": 1600,
             "height": 1200
           }
