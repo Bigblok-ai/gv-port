@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-244a70972e",
-          "name": "SHB Đà Nẵng vs Thể Công Viettel | 18:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-244a70972e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-244a70972e",
-                  "name": "SHB Đà Nẵng vs Thể Công Viettel",
-                  "streams": [
-                    {
-                      "id": "st-244a70972e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c031ec685a",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796523803_hd/1796523803_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "SHB Đà Nẵng",
-            "team_b": "Thể Công Viettel",
-            "logo_a": "https://images.keovip88.net/images/teams/da-nang.png",
-            "logo_b": "https://images.keovip88.net/images/teams/viettel-fc.png",
-            "time": "18:00:00",
-            "date": "07/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b3824d46db870c679a0_a5c716f5_20261207.png?v=a5c716f5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c708eb3436",
           "name": "Nhật Bản U17 vs Pháp U17 | 20:00 07/12",
