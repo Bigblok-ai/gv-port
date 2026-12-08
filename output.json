@@ -1401,83 +1401,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-798e3f80cf",
-          "name": "Shandong Hi-Speed Kirin vs Zhejiang Lions | 18:35 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-798e3f80cf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-798e3f80cf",
-                  "name": "Shandong Hi-Speed Kirin vs Zhejiang Lions",
-                  "streams": [
-                    {
-                      "id": "st-798e3f80cf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-11c55e395b",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796618168_hd/1796618168_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Shandong Hi-Speed Kirin",
-            "team_b": "Zhejiang Lions",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/17bf3755eecad867cf5fcc08b83104af.png",
-            "time": "18:35:00",
-            "date": "08/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20273473_00883249_20261208.png?v=00883249",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-e59965c7ad",
           "name": "Saski Baskonia vs Obradoiro CAB | 18:00 08/12",
