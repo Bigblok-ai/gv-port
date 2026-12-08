@@ -17,6 +17,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-057df7be35",
+          "name": "PSM Makassar vs Persik Kediri | 15:30 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-057df7be35",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-057df7be35",
+                  "name": "PSM Makassar vs Persik Kediri",
+                  "streams": [
+                    {
+                      "id": "st-057df7be35",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8c8f88a581",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796714980_hd/1796714980_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "PSM Makassar",
+            "team_b": "Persik Kediri",
+            "logo_a": "https://images.keovip88.net/images/teams/psm-makassar.png",
+            "logo_b": "https://images.keovip88.net/images/teams/persik-kediri.png",
+            "time": "15:30:00",
+            "date": "08/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0e0e3824d46db8708b545c_0d92aae0_20261208.png?v=0d92aae0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-8d9a90ec6e",
           "name": "Tala'ea EI-Gaish vs Wadi Degla SC | 22:00 08/12",
           "type": "single",
