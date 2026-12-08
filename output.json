@@ -3134,6 +3134,87 @@
           }
         }
       ]
+    },
+    {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-6a0e7dfcee",
+          "name": "Seattle Kraken vs San Jose Sharks | 10:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6a0e7dfcee",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6a0e7dfcee",
+                  "name": "Seattle Kraken vs San Jose Sharks",
+                  "streams": [
+                    {
+                      "id": "st-6a0e7dfcee",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-47b12af2ef",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796748313_hd/1796748313_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "Seattle Kraken",
+            "team_b": "San Jose Sharks",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJSTF94nBiQUrPi_9J30rNNe0zoR6NHja1u_aEhD3xfA&s",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZjlP50dkV8lE8lKfKS-iEOWcPw878bBTQxDva_ro9wQ&s=10",
+            "time": "10:00:00",
+            "date": "09/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lptpw27v4wik_88f224ba_20261208.png?v=88f224ba",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
     }
   ]
 }
