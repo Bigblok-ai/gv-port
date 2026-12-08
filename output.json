@@ -1324,49 +1324,40 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-e1e4e22c90",
-          "name": "FC Barcelona vs Ciutat i provincia Lleida | 18:00 08/12",
+          "id": "gv-8d15a570bb",
+          "name": "Kuching City vs Borneo | 20:00 09/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-e1e4e22c90",
+              "id": "src-8d15a570bb",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-e1e4e22c90",
-                  "name": "FC Barcelona vs Ciutat i provincia Lleida",
+                  "id": "ct-8d15a570bb",
+                  "name": "Kuching City vs Borneo",
                   "streams": [
                     {
-                      "id": "st-e1e4e22c90",
+                      "id": "st-8d15a570bb",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-168d67e2cc",
-                          "name": "Ngu",
+                          "id": "lnk-800c397665",
+                          "name": "Hấu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796723810_hd/1796723810_hd@720p.m3u8",
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796618000_hd/1796618000_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1386,26 +1377,35 @@
             }
           ],
           "org_metadata": {
-            "league": "Asociación de Clubes de Baloncesto",
-            "team_a": "FC Barcelona",
-            "team_b": "Ciutat i provincia Lleida",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c98a3d8df4a10628be76ab5e38a4d65c.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/8f16966e45ff8792a0b08dfa70a2bd46.png",
-            "time": "18:00:00",
-            "date": "08/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "basketball"
+            "league": "Asia - ASEAN Club Championship",
+            "team_a": "Kuching City",
+            "team_b": "Borneo",
+            "logo_a": "https://static.flashscore.com/res/image/data/6BusbOBr-vX1Rxbwd.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/WtXOUJEG-SKnIGW8l.png",
+            "time": "20:00:00",
+            "date": "09/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34369271_3e0dcbd0_20261208.png?v=3e0dcbd0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/czg0gwomj0hk_b3ae529a_20261208.png?v=b3ae529a",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_basketball",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-798e3f80cf",
           "name": "Shandong Hi-Speed Kirin vs Zhejiang Lions | 18:35 08/12",
