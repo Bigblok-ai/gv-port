@@ -1941,6 +1941,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-f85445357d",
+          "name": "NEC Red Rockets Nữ vs Alianza Lima Nữ | 23:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f85445357d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f85445357d",
+                  "name": "NEC Red Rockets Nữ vs Alianza Lima Nữ",
+                  "streams": [
+                    {
+                      "id": "st-f85445357d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9e95161990",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796797005_hd/1796797005_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Club World Championship Women",
+            "team_a": "NEC Red Rockets Nữ",
+            "team_b": "Alianza Lima Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/2yQrOAhl-AccabXmc.png",
+            "time": "23:30:00",
+            "date": "09/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/13y2lxih0mpd_dc145902_20261209.png?v=dc145902",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-4351af22d7",
           "name": "Ziraat Bankasi vs Montpellier | 23:00 10/12",
           "type": "single",
@@ -2773,87 +2845,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/rkajiamaju6o_8cd847f9_20261209.png?v=8cd847f9",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-6a0e7dfcee",
-          "name": "Seattle Kraken vs San Jose Sharks | 10:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6a0e7dfcee",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6a0e7dfcee",
-                  "name": "Seattle Kraken vs San Jose Sharks",
-                  "streams": [
-                    {
-                      "id": "st-6a0e7dfcee",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ba6d9bde03",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796748313_hd/1796748313_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Seattle Kraken",
-            "team_b": "San Jose Sharks",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJSTF94nBiQUrPi_9J30rNNe0zoR6NHja1u_aEhD3xfA&s",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZjlP50dkV8lE8lKfKS-iEOWcPw878bBTQxDva_ro9wQ&s=10",
-            "time": "10:00:00",
-            "date": "09/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lptpw27v4wik_88f224ba_20261209.png?v=88f224ba",
             "width": 1600,
             "height": 1200
           }
