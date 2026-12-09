@@ -89,6 +89,78 @@
           }
         },
         {
+          "id": "gv-8d15a570bb",
+          "name": "Kuching City vs Borneo | 18:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d15a570bb",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8d15a570bb",
+                  "name": "Kuching City vs Borneo",
+                  "streams": [
+                    {
+                      "id": "st-8d15a570bb",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e82d2c1472",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796618000_hd/1796618000_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Asia - ASEAN Club Championship",
+            "team_a": "Kuching City",
+            "team_b": "Borneo",
+            "logo_a": "https://static.flashscore.com/res/image/data/6BusbOBr-vX1Rxbwd.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/WtXOUJEG-SKnIGW8l.png",
+            "time": "18:30:00",
+            "date": "09/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/czg0gwomj0hk_b3ae529a_20261209.png?v=b3ae529a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-dd4648aa53",
           "name": "Ratchaburi vs Manila Digger | 19:00 09/12",
           "type": "single",
@@ -156,78 +228,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6925jwh45vqr_c4a48e26_20261209.png?v=c4a48e26",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-8d15a570bb",
-          "name": "Kuching City vs Borneo | 20:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8d15a570bb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-8d15a570bb",
-                  "name": "Kuching City vs Borneo",
-                  "streams": [
-                    {
-                      "id": "st-8d15a570bb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e82d2c1472",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796618000_hd/1796618000_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asia - ASEAN Club Championship",
-            "team_a": "Kuching City",
-            "team_b": "Borneo",
-            "logo_a": "https://static.flashscore.com/res/image/data/6BusbOBr-vX1Rxbwd.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/WtXOUJEG-SKnIGW8l.png",
-            "time": "20:00:00",
-            "date": "09/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/czg0gwomj0hk_b3ae529a_20261209.png?v=b3ae529a",
             "width": 1600,
             "height": 1200
           }
