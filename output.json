@@ -188,11 +188,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-d92ec66c64",
+                          "id": "lnk-0e9529ca0a",
                           "name": "Fan Real: Mason + Hấu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796795977_hd/1796795977_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796795977_hd/1796795977_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -205,11 +205,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-e755e77104",
+                          "id": "lnk-eae73dafb0",
                           "name": "Fan Arsenal: Ngọng + Cận",
                           "type": "hls",
                           "default": false,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796795982_hd/1796795982_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796795982_hd/1796795982_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -222,11 +222,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-36720cb3e4",
+                          "id": "lnk-c5d18d8813",
                           "name": "Trung lập: Súp",
                           "type": "hls",
                           "default": false,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796796007_hd/1796796007_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796007_hd/1796796007_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1206,7 +1206,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1291,10 +1291,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1311,11 +1311,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-9e81478f03",
+                          "id": "lnk-7186278af9",
                           "name": "Chồn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796796779_hd/1796796779_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796779_hd/1796796779_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1343,7 +1343,7 @@
             "time": "02:00:00",
             "date": "10/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1863,83 +1863,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f85445357d",
-          "name": "NEC Red Rockets Nữ vs Alianza Lima Nữ | 23:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f85445357d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f85445357d",
-                  "name": "NEC Red Rockets Nữ vs Alianza Lima Nữ",
-                  "streams": [
-                    {
-                      "id": "st-f85445357d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-75d9287959",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796797005_hd/1796797005_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club World Championship Women",
-            "team_a": "NEC Red Rockets Nữ",
-            "team_b": "Alianza Lima Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/2yQrOAhl-AccabXmc.png",
-            "time": "23:30:00",
-            "date": "09/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/13y2lxih0mpd_dc145902_20261210.png?v=dc145902",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-12f160a3e5",
           "name": "GS Caltex Nữ vs Hyundai E&C Hillstate Nữ | 17:00 10/12",
