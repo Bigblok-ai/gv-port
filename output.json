@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "gv-a625cbb7f2",
+          "name": "Borussia Dortmund vs Inter Milan | 03:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a625cbb7f2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a625cbb7f2",
+                  "name": "Borussia Dortmund vs Inter Milan",
+                  "streams": [
+                    {
+                      "id": "st-a625cbb7f2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8a9068eeaf",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796161_hd/1796796161_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "C1",
+            "team_a": "Borussia Dortmund",
+            "team_b": "Inter Milan",
+            "logo_a": "https://images.keovip88.net/images/teams/borussia-dortmund.png",
+            "logo_b": "https://images.keovip88.net/images/teams/inter-milan.png",
+            "time": "03:00:00",
+            "date": "10/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a93737afccd5ecc44060e54_7df78492_20261210.png?v=7df78492",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-3482c70aa6",
           "name": "Lens vs Bodo Glimt | 03:00 10/12",
           "type": "single",
@@ -228,6 +300,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a93737afccd5ecc44060e2d_d04328ae_20261210.png?v=d04328ae",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-92aa6ac51e",
+          "name": "Liverpool vs FC Porto | 03:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-92aa6ac51e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-92aa6ac51e",
+                  "name": "Liverpool vs FC Porto",
+                  "streams": [
+                    {
+                      "id": "st-92aa6ac51e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6fdd7d10f0",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796352_hd/1796796352_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "C1",
+            "team_a": "Liverpool",
+            "team_b": "FC Porto",
+            "logo_a": "https://images.keovip88.net/images/teams/liverpool.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-porto.png",
+            "time": "03:00:00",
+            "date": "10/12",
+            "blv": "Hứa",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4cd164566b7f70b4351_3ad64127_20261210.png?v=3ad64127",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f1a854ac83",
+          "name": "PSV Eindhoven vs Atletico Madrid | 03:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f1a854ac83",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f1a854ac83",
+                  "name": "PSV Eindhoven vs Atletico Madrid",
+                  "streams": [
+                    {
+                      "id": "st-f1a854ac83",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-77447a6b34",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796374_hd/1796796374_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "C1",
+            "team_a": "PSV Eindhoven",
+            "team_b": "Atletico Madrid",
+            "logo_a": "https://images.keovip88.net/images/teams/psv-eindhoven.png",
+            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
+            "time": "03:00:00",
+            "date": "10/12",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a92220607a55a68f709da93_7999b9a1_20261210.png?v=7999b9a1",
             "width": 1600,
             "height": 1200
           }
@@ -406,222 +622,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a93737afccd5ecc44060e59_e0d32008_20261210.png?v=e0d32008",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-a625cbb7f2",
-          "name": "Borussia Dortmund vs Inter Milan | 03:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a625cbb7f2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a625cbb7f2",
-                  "name": "Borussia Dortmund vs Inter Milan",
-                  "streams": [
-                    {
-                      "id": "st-a625cbb7f2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8a9068eeaf",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796161_hd/1796796161_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Borussia Dortmund",
-            "team_b": "Inter Milan",
-            "logo_a": "https://images.keovip88.net/images/teams/borussia-dortmund.png",
-            "logo_b": "https://images.keovip88.net/images/teams/inter-milan.png",
-            "time": "03:00:00",
-            "date": "10/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a93737afccd5ecc44060e54_7df78492_20261210.png?v=7df78492",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-92aa6ac51e",
-          "name": "Liverpool vs FC Porto | 03:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-92aa6ac51e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-92aa6ac51e",
-                  "name": "Liverpool vs FC Porto",
-                  "streams": [
-                    {
-                      "id": "st-92aa6ac51e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6fdd7d10f0",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796352_hd/1796796352_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Liverpool",
-            "team_b": "FC Porto",
-            "logo_a": "https://images.keovip88.net/images/teams/liverpool.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-porto.png",
-            "time": "03:00:00",
-            "date": "10/12",
-            "blv": "Hứa",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4cd164566b7f70b4351_3ad64127_20261210.png?v=3ad64127",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-f1a854ac83",
-          "name": "PSV Eindhoven vs Atletico Madrid | 03:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f1a854ac83",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f1a854ac83",
-                  "name": "PSV Eindhoven vs Atletico Madrid",
-                  "streams": [
-                    {
-                      "id": "st-f1a854ac83",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-77447a6b34",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796374_hd/1796796374_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "PSV Eindhoven",
-            "team_b": "Atletico Madrid",
-            "logo_a": "https://images.keovip88.net/images/teams/psv-eindhoven.png",
-            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
-            "time": "03:00:00",
-            "date": "10/12",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a92220607a55a68f709da93_7999b9a1_20261210.png?v=7999b9a1",
             "width": 1600,
             "height": 1200
           }
