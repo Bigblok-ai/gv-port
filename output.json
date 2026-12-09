@@ -1206,83 +1206,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0acf4e3d41",
-          "name": "Lietkabelis vs BC Roma SPQR | 00:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0acf4e3d41",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0acf4e3d41",
-                  "name": "Lietkabelis vs BC Roma SPQR",
-                  "streams": [
-                    {
-                      "id": "st-0acf4e3d41",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1c7aaf6cdb",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796796565_hd/1796796565_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroCup",
-            "team_a": "Lietkabelis",
-            "team_b": "BC Roma SPQR",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/97203d8bd073fe09f3986f5fc90fe361.png",
-            "logo_b": "",
-            "time": "00:00:00",
-            "date": "10/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/14102478_b8a9ba6f_20261210.png?v=b8a9ba6f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-447f650b7a",
           "name": "MoraBanc Andorra vs Basket Zaragoza | 02:00 10/12",
