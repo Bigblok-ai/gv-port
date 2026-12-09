@@ -1158,6 +1158,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-16c681832f",
+          "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF | 08:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-16c681832f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-16c681832f",
+                  "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF",
+                  "streams": [
+                    {
+                      "id": "st-16c681832f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-36126f3920",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796777548_hd/1796777548_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Court 1 Cầu Lông",
+            "team_a": "HSBC BWF World Tour Finals 2026",
+            "team_b": "HSBC BWF",
+            "logo_a": "https://i.ytimg.com/vi/X7QTOmqYRWM/sddefault.jpg",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/en/1/19/BWF_World_Tour_Finals.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "time": "08:30:00",
+            "date": "09/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "caulong"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/15gtfgopz3yg_1e19c2b8_20261209.png?v=1e19c2b8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-24542b33c1",
           "name": "HSBC BWF World Tour Finals 2026 vs Court 1 | 16:00 09/12",
           "type": "single",
