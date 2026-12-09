@@ -11,11 +11,83 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-151dd4091a",
+          "name": "Al Khaldiya vs Al Kuwait SC | 23:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-151dd4091a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-151dd4091a",
+                  "name": "Al Khaldiya vs Al Kuwait SC",
+                  "streams": [
+                    {
+                      "id": "st-151dd4091a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0d4fff321c",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796793242_hd/1796793242_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Cup",
+            "team_a": "Al Khaldiya",
+            "team_b": "Al Kuwait SC",
+            "logo_a": "https://images.keovip88.net/images/teams/al-khaldiya.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-kuwait-sc.png",
+            "time": "23:00:00",
+            "date": "09/12",
+            "blv": "Mason",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8b8a724d3de1ad3e0d9556_2bc5ee7c_20261209.png?v=2bc5ee7c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-caccff9bce",
           "name": "AL-Nahda vs Al-Faisaly | 23:00 09/12",
@@ -89,6 +161,78 @@
           }
         },
         {
+          "id": "gv-411fc11ed4",
+          "name": "Al Rayyan vs Al-Taawon | 23:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-411fc11ed4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-411fc11ed4",
+                  "name": "Al Rayyan vs Al-Taawon",
+                  "streams": [
+                    {
+                      "id": "st-411fc11ed4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c87f7cf43",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796793472_hd/1796793472_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Cup",
+            "team_a": "Al Rayyan",
+            "team_b": "Al-Taawon",
+            "logo_a": "https://images.keovip88.net/images/teams/al-rayyan.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-taawoun.png",
+            "time": "23:00:00",
+            "date": "09/12",
+            "blv": "Hứa",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba005296_72188ce4_20261209.png?v=72188ce4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-0e631ed056",
           "name": "Al Wahda vs Nasaf Qarshi | 23:00 09/12",
           "type": "single",
@@ -156,150 +300,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba005290_52896e3d_20261209.png?v=52896e3d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-151dd4091a",
-          "name": "Al Khaldiya vs Al Kuwait SC | 23:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-151dd4091a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-151dd4091a",
-                  "name": "Al Khaldiya vs Al Kuwait SC",
-                  "streams": [
-                    {
-                      "id": "st-151dd4091a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6424ee5f0a",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796793242_hd/1796793242_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Cup",
-            "team_a": "Al Khaldiya",
-            "team_b": "Al Kuwait SC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-khaldiya.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-kuwait-sc.png",
-            "time": "23:00:00",
-            "date": "09/12",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8b8a724d3de1ad3e0d9556_2bc5ee7c_20261209.png?v=2bc5ee7c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-411fc11ed4",
-          "name": "Al Rayyan vs Al-Taawon | 23:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-411fc11ed4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-411fc11ed4",
-                  "name": "Al Rayyan vs Al-Taawon",
-                  "streams": [
-                    {
-                      "id": "st-411fc11ed4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5594d828cb",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796793472_hd/1796793472_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Cup",
-            "team_a": "Al Rayyan",
-            "team_b": "Al-Taawon",
-            "logo_a": "https://images.keovip88.net/images/teams/al-rayyan.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-taawoun.png",
-            "time": "23:00:00",
-            "date": "09/12",
-            "blv": "Hứa",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba005296_72188ce4_20261209.png?v=72188ce4",
             "width": 1600,
             "height": 1200
           }
@@ -2265,11 +2265,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-9e95161990",
+                          "id": "lnk-75d9287959",
                           "name": "Sún",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796797005_hd/1796797005_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796797005_hd/1796797005_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2377,78 +2377,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/i31cp1qjxmj2_f5b56b34_20261209.png?v=f5b56b34",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4351af22d7",
-          "name": "Ziraat Bankasi vs Montpellier | 23:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4351af22d7",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4351af22d7",
-                  "name": "Ziraat Bankasi vs Montpellier",
-                  "streams": [
-                    {
-                      "id": "st-4351af22d7",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-75f6489667",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796796835_hd/1796796835_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Champions League ",
-            "team_a": "Ziraat Bankasi",
-            "team_b": "Montpellier",
-            "logo_a": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/AVYo0HeM-8S5tIvWC.png",
-            "time": "23:00:00",
-            "date": "10/12",
-            "blv": "Điếc",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8e4f0sgpescr_e3276ba5_20261209.png?v=e3276ba5",
             "width": 1600,
             "height": 1200
           }
@@ -3124,6 +3052,159 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fnf6r1z1inuu_e6f671e3_20261209.png?v=e6f671e3",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_bongban",
+      "name": "🏓 Bóng Bàn",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-6ab75fc288",
+          "name": "Day 2 Session 04 vs Day 2 Session 04 | 17:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6ab75fc288",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6ab75fc288",
+                  "name": "Day 2 Session 04 vs Day 2 Session 04",
+                  "streams": [
+                    {
+                      "id": "st-6ab75fc288",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c1260563f9",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830847_hd/1796830847_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "WTT Finals 2026",
+            "team_a": "Day 2 Session 04",
+            "team_b": "Day 2 Session 04",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
+            "time": "17:00:00",
+            "date": "10/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "bongban"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/u4pillxmbg67_43676de6_20261209.png?v=43676de6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2fabe56f67",
+          "name": "Day 3 Session 06 vs Day 3 Session 06 | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2fabe56f67",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2fabe56f67",
+                  "name": "Day 3 Session 06 vs Day 3 Session 06",
+                  "streams": [
+                    {
+                      "id": "st-2fabe56f67",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c2c65d55a6",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830990_hd/1796830990_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "WTT Finals 2026",
+            "team_a": "Day 3 Session 06",
+            "team_b": "Day 3 Session 06",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "bongban"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dnzgv5v342ul_43676de6_20261209.png?v=43676de6",
             "width": 1600,
             "height": 1200
           }
