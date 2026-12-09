@@ -1858,6 +1858,159 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-447f650b7a",
+          "name": "MoraBanc Andorra vs Basket Zaragoza | 02:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-447f650b7a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-447f650b7a",
+                  "name": "MoraBanc Andorra vs Basket Zaragoza",
+                  "streams": [
+                    {
+                      "id": "st-447f650b7a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9e81478f03",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796796779_hd/1796796779_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ACB",
+            "team_a": "MoraBanc Andorra",
+            "team_b": "Basket Zaragoza",
+            "logo_a": "https://static.flashscore.com/res/image/data/jwKr3NcM-WKLijyRo.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/QLeBxygl-lOzorRoq.png",
+            "time": "02:00:00",
+            "date": "10/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5jvj9cdsoiqd_837664e5_20261209.png?v=837664e5",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-4351af22d7",
+          "name": "Ziraat Bankasi vs Montpellier | 23:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4351af22d7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4351af22d7",
+                  "name": "Ziraat Bankasi vs Montpellier",
+                  "streams": [
+                    {
+                      "id": "st-4351af22d7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-75f6489667",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796796835_hd/1796796835_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Champions League ",
+            "team_a": "Ziraat Bankasi",
+            "team_b": "Montpellier",
+            "logo_a": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/AVYo0HeM-8S5tIvWC.png",
+            "time": "23:00:00",
+            "date": "10/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8e4f0sgpescr_e3276ba5_20261209.png?v=e3276ba5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1944,83 +2097,11 @@
     },
     {
       "id": "cate_caulong",
-      "name": "🏸 Cầu Lông (2 LIVE)",
+      "name": "🏸 Cầu Lông (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-16c681832f",
-          "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF | 08:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-16c681832f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-16c681832f",
-                  "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF",
-                  "streams": [
-                    {
-                      "id": "st-16c681832f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-36126f3920",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796777548_hd/1796777548_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Court 1 Cầu Lông",
-            "team_a": "HSBC BWF World Tour Finals 2026",
-            "team_b": "HSBC BWF",
-            "logo_a": "https://i.ytimg.com/vi/X7QTOmqYRWM/sddefault.jpg",
-            "logo_b": "https://upload.wikimedia.org/wikipedia/en/1/19/BWF_World_Tour_Finals.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-            "time": "08:30:00",
-            "date": "09/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "caulong"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/15gtfgopz3yg_1e19c2b8_20261209.png?v=1e19c2b8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-97318ce538",
           "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF | 08:30 09/12",
