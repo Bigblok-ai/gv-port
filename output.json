@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,150 @@
           }
         },
         {
+          "id": "gv-caccff9bce",
+          "name": "AL-Nahda vs Al-Faisaly | 23:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-caccff9bce",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-caccff9bce",
+                  "name": "AL-Nahda vs Al-Faisaly",
+                  "streams": [
+                    {
+                      "id": "st-caccff9bce",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8073d2d0f9",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796793288_hd/1796793288_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Cup",
+            "team_a": "AL-Nahda",
+            "team_b": "Al-Faisaly",
+            "logo_a": "https://images.keovip88.net/images/teams/al-nahda-muscat.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-faisaly-amman.png",
+            "time": "23:00:00",
+            "date": "09/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a87960ee207814bf00bf3b2_42f1ace0_20261209.png?v=42f1ace0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0e631ed056",
+          "name": "Al Wahda vs Nasaf Qarshi | 23:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0e631ed056",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0e631ed056",
+                  "name": "Al Wahda vs Nasaf Qarshi",
+                  "streams": [
+                    {
+                      "id": "st-0e631ed056",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ad8e2168f",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796793622_hd/1796793622_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Cup",
+            "team_a": "Al Wahda",
+            "team_b": "Nasaf Qarshi",
+            "logo_a": "https://images.keovip88.net/images/teams/al-wahdauae.png",
+            "logo_b": "https://images.keovip88.net/images/teams/nasaf-qarshi.png",
+            "time": "23:00:00",
+            "date": "09/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba005290_52896e3d_20261209.png?v=52896e3d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-151dd4091a",
           "name": "Al Khaldiya vs Al Kuwait SC | 23:00 09/12",
           "type": "single",
@@ -233,78 +377,6 @@
           }
         },
         {
-          "id": "gv-caccff9bce",
-          "name": "AL-Nahda vs Al-Faisaly | 23:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-caccff9bce",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-caccff9bce",
-                  "name": "AL-Nahda vs Al-Faisaly",
-                  "streams": [
-                    {
-                      "id": "st-caccff9bce",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-669d5e0eb7",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796793288_hd/1796793288_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Cup",
-            "team_a": "AL-Nahda",
-            "team_b": "Al-Faisaly",
-            "logo_a": "https://images.keovip88.net/images/teams/al-nahda-muscat.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-faisaly-amman.png",
-            "time": "23:00:00",
-            "date": "09/12",
-            "blv": "Fin",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a87960ee207814bf00bf3b2_42f1ace0_20261209.png?v=42f1ace0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-411fc11ed4",
           "name": "Al Rayyan vs Al-Taawon | 23:00 09/12",
           "type": "single",
@@ -372,78 +444,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba005296_72188ce4_20261209.png?v=72188ce4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-0e631ed056",
-          "name": "Al Wahda vs Nasaf Qarshi | 23:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0e631ed056",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0e631ed056",
-                  "name": "Al Wahda vs Nasaf Qarshi",
-                  "streams": [
-                    {
-                      "id": "st-0e631ed056",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b6cf57a5a9",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796793622_hd/1796793622_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Cup",
-            "team_a": "Al Wahda",
-            "team_b": "Nasaf Qarshi",
-            "logo_a": "https://images.keovip88.net/images/teams/al-wahdauae.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nasaf-qarshi.png",
-            "time": "23:00:00",
-            "date": "09/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba005290_52896e3d_20261209.png?v=52896e3d",
             "width": 1600,
             "height": 1200
           }
@@ -1786,6 +1786,366 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-f48f564928",
+          "name": "Illawarra Hawks vs Tasmania JackJumpers | 15:30 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f48f564928",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f48f564928",
+                  "name": "Illawarra Hawks vs Tasmania JackJumpers",
+                  "streams": [
+                    {
+                      "id": "st-f48f564928",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9185761074",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830240_hd/1796830240_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "Illawarra Hawks",
+            "team_b": "Tasmania JackJumpers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e97aa6ff62044e05b1dc126043568a18.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/b4775c62432e01185c4fd9669952b258.png",
+            "time": "15:30:00",
+            "date": "10/12",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26922278_bd8726fe_20261209.png?v=bd8726fe",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0fb2ceff67",
+          "name": "KOGAS vs Wonju DB Promy | 17:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0fb2ceff67",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0fb2ceff67",
+                  "name": "KOGAS vs Wonju DB Promy",
+                  "streams": [
+                    {
+                      "id": "st-0fb2ceff67",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d4e20d56be",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830276_hd/1796830276_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "South Korean KBL Cup",
+            "team_a": "KOGAS",
+            "team_b": "Wonju DB Promy",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/en/9/90/Daegu_KOGAS_Pegasus.svg",
+            "logo_b": "https://static.flashscore.com/res/image/data/ELYOWIAr-xtco8W2d.png",
+            "time": "17:00:00",
+            "date": "10/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vlrz71pjvjot_46383a44_20261209.png?v=46383a44",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0cc1a89092",
+          "name": "Beijing Shougang Ducks vs Jilin Northeast Tigers | 18:35 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0cc1a89092",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0cc1a89092",
+                  "name": "Beijing Shougang Ducks vs Jilin Northeast Tigers",
+                  "streams": [
+                    {
+                      "id": "st-0cc1a89092",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2a3c2db254",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830365_hd/1796830365_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Beijing Shougang Ducks",
+            "team_b": "Jilin Northeast Tigers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/9b1edb3adebae8211e057008d8352b03.png",
+            "time": "18:35:00",
+            "date": "10/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38273471_e2520a05_20261209.png?v=e2520a05",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-b1e6f17082",
+          "name": "Tianjin Pioneers vs Liaoning Flying Leopards | 18:35 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b1e6f17082",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b1e6f17082",
+                  "name": "Tianjin Pioneers vs Liaoning Flying Leopards",
+                  "streams": [
+                    {
+                      "id": "st-b1e6f17082",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5877b40316",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830397_hd/1796830397_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Tianjin Pioneers",
+            "team_b": "Liaoning Flying Leopards",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
+            "time": "18:35:00",
+            "date": "10/12",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39273472_de07161d_20261209.png?v=de07161d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-fae2c0566b",
+          "name": "SK Knights vs KCC Egis | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fae2c0566b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-fae2c0566b",
+                  "name": "SK Knights vs KCC Egis",
+                  "streams": [
+                    {
+                      "id": "st-fae2c0566b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-322906ac34",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796830461_hd/1796830461_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "South Korean KBL Cup",
+            "team_a": "SK Knights",
+            "team_b": "KCC Egis",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_pHAJp1Yomh-vWnGgMcjg_ui0gKjuJ882dRmgRBD3CQ&s=10",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cokftwhj843f_cbeea724_20261209.png?v=cbeea724",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1872,83 +2232,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-861a811d22",
-          "name": "Vakifbank Nữ vs Al Ahly Nữ | 20:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-861a811d22",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-861a811d22",
-                  "name": "Vakifbank Nữ vs Al Ahly Nữ",
-                  "streams": [
-                    {
-                      "id": "st-861a811d22",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0eb4eef40a",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796798450_hd/1796798450_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club World Championship Women",
-            "team_a": "Vakifbank Nữ",
-            "team_b": "Al Ahly Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/t6mMqfXg-WlsdGN3i.png",
-            "time": "20:00:00",
-            "date": "09/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39625iqn5olg_68e2b738_20261209.png?v=68e2b738",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f85445357d",
           "name": "NEC Red Rockets Nữ vs Alianza Lima Nữ | 23:30 09/12",
@@ -2322,83 +2610,11 @@
     },
     {
       "id": "cate_caulong",
-      "name": "🏸 Cầu Lông (1 LIVE)",
+      "name": "🏸 Cầu Lông",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a1491c38d0",
-          "name": "HSBC BWF World Tour Finals 2026 vs Court 2 | 16:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a1491c38d0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a1491c38d0",
-                  "name": "HSBC BWF World Tour Finals 2026 vs Court 2",
-                  "streams": [
-                    {
-                      "id": "st-a1491c38d0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d7177f982c",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796798676_hd/1796798676_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "HSBC BWF World Tour Finals 2026",
-            "team_a": "HSBC BWF World Tour Finals 2026",
-            "team_b": "Court 2",
-            "logo_a": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE.png",
-            "logo_b": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE.png",
-            "time": "16:00:00",
-            "date": "09/12",
-            "blv": "Điếc",
-            "is_live": true,
-            "cate_type": "caulong"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pahwfe5lz6ve_31359d78_20261209.png?v=31359d78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9043acdbe6",
           "name": "HSBC BWF World Tour Finals 2026 vs Court 1 | 08:30 10/12",
