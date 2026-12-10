@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (10 LIVE)",
+      "name": "⚽ Bóng Đá (9 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4849bf8b09",
-          "name": "Al-Draih vs Al-Feiha | 00:30 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4849bf8b09",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4849bf8b09",
-                  "name": "Al-Draih vs Al-Feiha",
-                  "streams": [
-                    {
-                      "id": "st-4849bf8b09",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-716cd29d65",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796907484_hd/1796907484_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al-Draih",
-            "team_b": "Al-Feiha",
-            "logo_a": "https://images.keovip88.net/images/teams/al-draih.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-feiha.png",
-            "time": "00:30:00",
-            "date": "11/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077ce93_15d6c3ea_20261211.png?v=15d6c3ea",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f11cd04702",
           "name": "Stade Rennais FC vs Dinamo Zagreb | 00:45 11/12",
