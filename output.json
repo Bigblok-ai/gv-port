@@ -2180,83 +2180,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0cc1a89092",
-          "name": "Beijing Shougang Ducks vs Jilin Northeast Tigers | 18:35 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0cc1a89092",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0cc1a89092",
-                  "name": "Beijing Shougang Ducks vs Jilin Northeast Tigers",
-                  "streams": [
-                    {
-                      "id": "st-0cc1a89092",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9949820e54",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830365_hd/1796830365_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Beijing Shougang Ducks",
-            "team_b": "Jilin Northeast Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/9b1edb3adebae8211e057008d8352b03.png",
-            "time": "18:35:00",
-            "date": "10/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38273471_e2520a05_20261210.png?v=e2520a05",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b1e6f17082",
           "name": "Tianjin Pioneers vs Liaoning Flying Leopards | 18:35 10/12",
@@ -2699,6 +2627,78 @@
           }
         },
         {
+          "id": "gv-bce79ee5a4",
+          "name": "Martin Landaluce vs Darwin Blanch | 02:40 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bce79ee5a4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-bce79ee5a4",
+                  "name": "Martin Landaluce vs Darwin Blanch",
+                  "streams": [
+                    {
+                      "id": "st-bce79ee5a4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-632cada670",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796908812_hd/1796908812_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ATP Next Gen Finals",
+            "team_a": "Martin Landaluce",
+            "team_b": "Darwin Blanch",
+            "logo_a": "https://static.flashscore.com/res/image/data/h643yEf5-lUgfnnam.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/MiDWcNil-lCGltNVE.png",
+            "time": "02:40:00",
+            "date": "11/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/doe5cbadhry7_aa07a36f_20261210.png?v=aa07a36f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2621f75940",
           "name": "Federico Cina vs Joel Shwaerzler | 13:30 11/12",
           "type": "single",
@@ -2766,6 +2766,87 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/y5ocogslzxhe_929f39ec_20261210.png?v=929f39ec",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-0ac2bf8072",
+          "name": "Eczacibasi Nữ vs Alianza Lima Nữ | 23:30 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0ac2bf8072",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0ac2bf8072",
+                  "name": "Eczacibasi Nữ vs Alianza Lima Nữ",
+                  "streams": [
+                    {
+                      "id": "st-0ac2bf8072",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2a5bdb4052",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796908955_hd/1796908955_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Club World Championship Women",
+            "team_a": "Eczacibasi Nữ",
+            "team_b": "Alianza Lima Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/2yQrOAhl-AccabXmc.png",
+            "time": "23:30:00",
+            "date": "10/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/0xj7ajd6sbqh_db66e3ad_20261210.png?v=db66e3ad",
             "width": 1600,
             "height": 1200
           }
