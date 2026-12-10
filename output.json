@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (8 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f11cd04702",
-          "name": "Stade Rennais FC vs Dinamo Zagreb | 00:45 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f11cd04702",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f11cd04702",
-                  "name": "Stade Rennais FC vs Dinamo Zagreb",
-                  "streams": [
-                    {
-                      "id": "st-f11cd04702",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-44543672d7",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796907561_hd/1796907561_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C2",
-            "team_a": "Stade Rennais FC",
-            "team_b": "Dinamo Zagreb",
-            "logo_a": "https://images.keovip88.net/images/teams/rennes.png",
-            "logo_b": "https://images.keovip88.net/images/teams/dinamo-zagreb.png",
-            "time": "00:45:00",
-            "date": "11/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d6164566b7f70b4392_af51fcab_20261211.png?v=af51fcab",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4ef4b1b216",
-          "name": "Jagiellonia Bialystok vs Crystal Palace | 00:45 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4ef4b1b216",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4ef4b1b216",
-                  "name": "Jagiellonia Bialystok vs Crystal Palace",
-                  "streams": [
-                    {
-                      "id": "st-4ef4b1b216",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-71b14bd1c1",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796907712_hd/1796907712_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C2",
-            "team_a": "Jagiellonia Bialystok",
-            "team_b": "Crystal Palace",
-            "logo_a": "https://images.keovip88.net/images/teams/jagiellonia-bialystok.png",
-            "logo_b": "https://images.keovip88.net/images/teams/crystal-palace.png",
-            "time": "00:45:00",
-            "date": "11/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d6164566b7f70b4393_b8424355_20261211.png?v=b8424355",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-214e650225",
           "name": "AFC Bournemouth vs FC Viktoria Plzen | 03:00 11/12",
@@ -1236,6 +1092,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163db1_593d539a_20261211.png?v=593d539a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-5249204d74",
+          "name": "Udinese vs Frosinone | 02:45 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5249204d74",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5249204d74",
+                  "name": "Udinese vs Frosinone",
+                  "streams": [
+                    {
+                      "id": "st-5249204d74",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f35d7aa0ca",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927229_hd/1796927229_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Udinese",
+            "team_b": "Frosinone",
+            "logo_a": "https://images.keovip88.net/images/teams/udinese.png",
+            "logo_b": "https://images.keovip88.net/images/teams/frosinone.png",
+            "time": "02:45:00",
+            "date": "12/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163dd8_0fb9ba61_20261211.png?v=0fb9ba61",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-242142d47f",
+          "name": "Auxerre vs Toulouse | 02:45 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-242142d47f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-242142d47f",
+                  "name": "Auxerre vs Toulouse",
+                  "streams": [
+                    {
+                      "id": "st-242142d47f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-82b89ad187",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927279_hd/1796927279_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Auxerre",
+            "team_b": "Toulouse",
+            "logo_a": "https://images.keovip88.net/images/teams/aj-auxerre.png",
+            "logo_b": "https://images.keovip88.net/images/teams/toulouse.png",
+            "time": "02:45:00",
+            "date": "12/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163de1_a1c52e06_20261211.png?v=a1c52e06",
             "width": 1600,
             "height": 1200
           }
