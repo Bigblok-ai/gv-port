@@ -2189,83 +2189,11 @@
     },
     {
       "id": "cate_tennis",
-      "name": "🎾 Tennis (1 LIVE)",
+      "name": "🎾 Tennis",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-bce79ee5a4",
-          "name": "Martin Landaluce vs Darwin Blanch | 02:40 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bce79ee5a4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bce79ee5a4",
-                  "name": "Martin Landaluce vs Darwin Blanch",
-                  "streams": [
-                    {
-                      "id": "st-bce79ee5a4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-632cada670",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796908812_hd/1796908812_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ATP Next Gen Finals",
-            "team_a": "Martin Landaluce",
-            "team_b": "Darwin Blanch",
-            "logo_a": "https://static.flashscore.com/res/image/data/h643yEf5-lUgfnnam.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/MiDWcNil-lCGltNVE.png",
-            "time": "02:40:00",
-            "date": "11/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "tennis"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/doe5cbadhry7_aa07a36f_20261211.png?v=aa07a36f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-63dc93189b",
           "name": "Martin Landaluce vs Federico Cina | 01:30 12/12",
