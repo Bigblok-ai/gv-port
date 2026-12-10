@@ -2697,49 +2697,40 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-28b4948ee8",
-          "name": "DreamLeague Season 30-Playoffs vs DreamLeague Season 30-Playoffs | 18:00 10/12",
+          "id": "gv-2621f75940",
+          "name": "Federico Cina vs Joel Shwaerzler | 13:30 11/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-28b4948ee8",
+              "id": "src-2621f75940",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-28b4948ee8",
-                  "name": "DreamLeague Season 30-Playoffs vs DreamLeague Season 30-Playoffs",
+                  "id": "ct-2621f75940",
+                  "name": "Federico Cina vs Joel Shwaerzler",
                   "streams": [
                     {
-                      "id": "st-28b4948ee8",
+                      "id": "st-2621f75940",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-dc94c99abd",
-                          "name": "Cú",
+                          "id": "lnk-53a86c11d3",
+                          "name": "Mù",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796831248_hd/1796831248_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796908658_hd/1796908658_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2759,26 +2750,35 @@
             }
           ],
           "org_metadata": {
-            "league": "DreamLeague Season 30",
-            "team_a": "DreamLeague Season 30-Playoffs",
-            "team_b": "DreamLeague Season 30-Playoffs",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb65v6W7wzw7kHWM3pfGc88eEWPCAu9_2fDI2U9uvGA&s",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb65v6W7wzw7kHWM3pfGc88eEWPCAu9_2fDI2U9uvGA&s",
-            "time": "18:00:00",
-            "date": "10/12",
-            "blv": "Cú",
-            "is_live": true,
-            "cate_type": "esport"
+            "league": "ATP Next Gen Finals",
+            "team_a": "Federico Cina",
+            "team_b": "Joel Shwaerzler",
+            "logo_a": "https://static.flashscore.com/res/image/data/xCT6QmyS-hhmFux0E.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/j3cynPEa-vciTvVR7.png",
+            "time": "13:30:00",
+            "date": "11/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "tennis"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/grpdu9yjj0gv_3bcc6f40_20261210.png?v=3bcc6f40",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/y5ocogslzxhe_929f39ec_20261210.png?v=929f39ec",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_esport",
+      "name": "🎮 Esport (1 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-7827375421",
           "name": "FUT Esports vs NAVI | 19:00 10/12",
