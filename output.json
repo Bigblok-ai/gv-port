@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "gv-0064837f0e",
+          "name": "Công An Hà Nội vs Svay Rieng FC | 19:30 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0064837f0e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0064837f0e",
+                  "name": "Công An Hà Nội vs Svay Rieng FC",
+                  "streams": [
+                    {
+                      "id": "st-0064837f0e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-62a73ccf4d",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796829545_hd/1796829545_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Công An Hà Nội",
+            "team_b": "Svay Rieng FC",
+            "logo_a": "https://images.keovip88.net/images/teams/cong-an-ha-noi.png",
+            "logo_b": "https://images.keovip88.net/images/teams/svay-rieng-fc.png",
+            "time": "19:30:00",
+            "date": "10/12",
+            "blv": "Hấu",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477b_0c453d8c_20261210.png?v=0c453d8c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-a682fe1d28",
           "name": "Abha vs Al-Riyadh | 19:30 10/12",
           "type": "single",
@@ -228,78 +300,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077ce8a_a0b5b1ed_20261210.png?v=a0b5b1ed",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-0064837f0e",
-          "name": "Công An Hà Nội vs Svay Rieng FC | 19:30 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0064837f0e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0064837f0e",
-                  "name": "Công An Hà Nội vs Svay Rieng FC",
-                  "streams": [
-                    {
-                      "id": "st-0064837f0e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-62a73ccf4d",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796829545_hd/1796829545_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ASEAN Club Championship",
-            "team_a": "Công An Hà Nội",
-            "team_b": "Svay Rieng FC",
-            "logo_a": "https://images.keovip88.net/images/teams/cong-an-ha-noi.png",
-            "logo_b": "https://images.keovip88.net/images/teams/svay-rieng-fc.png",
-            "time": "19:30:00",
-            "date": "10/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477b_0c453d8c_20261210.png?v=0c453d8c",
             "width": 1600,
             "height": 1200
           }
@@ -948,6 +948,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077cecb_74936c67_20261210.png?v=74936c67",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-479e8506b9",
+          "name": "Thể Công Viettel vs Hà Nội | 19:15 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-479e8506b9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-479e8506b9",
+                  "name": "Thể Công Viettel vs Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-479e8506b9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-81486f552f",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830049_hd/1796830049_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V-League",
+            "team_a": "Thể Công Viettel",
+            "team_b": "Hà Nội",
+            "logo_a": "https://images.keovip88.net/images/teams/viettel-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/hanoi-fc.png",
+            "time": "19:15:00",
+            "date": "11/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b10b13d24d46db870360a00_8edaebd7_20261210.png?v=8edaebd7",
             "width": 1600,
             "height": 1200
           }
