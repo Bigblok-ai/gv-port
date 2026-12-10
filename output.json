@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "22:00:00",
             "date": "10/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -4395,6 +4395,87 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dnzgv5v342ul_43676de6_20261210.png?v=43676de6",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-7960e9a73e",
+          "name": "Minnesota Vikings vs New England Patriots | 08:15 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7960e9a73e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7960e9a73e",
+                  "name": "Minnesota Vikings vs New England Patriots",
+                  "streams": [
+                    {
+                      "id": "st-7960e9a73e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-519b1d0f39",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796914313_hd/1796914313_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Minnesota Vikings",
+            "team_b": "New England Patriots",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/8yqZoGy4qCMuPcf3DpMhWQ_96x96.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/6BZuUlhl-Yo1QgCpL.png",
+            "time": "08:15:00",
+            "date": "11/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hq9dqzit56s4_9a8a02e3_20261210.png?v=9a8a02e3",
             "width": 1600,
             "height": 1200
           }
