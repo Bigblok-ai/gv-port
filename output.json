@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-33b07c531e",
-          "name": "Bayer Leverkusen vs Besiktas JK | 03:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-33b07c531e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-33b07c531e",
-                  "name": "Bayer Leverkusen vs Besiktas JK",
-                  "streams": [
-                    {
-                      "id": "st-33b07c531e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4864d1a19f",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796908136_hd/1796908136_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C2",
-            "team_a": "Bayer Leverkusen",
-            "team_b": "Besiktas JK",
-            "logo_a": "https://images.keovip88.net/images/teams/bayer-leverkusen.png",
-            "logo_b": "https://images.keovip88.net/images/teams/besiktas-jk.png",
-            "time": "03:00:00",
-            "date": "11/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d6164566b7f70b4398_bc6d750f_20261211.png?v=bc6d750f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d020733fb9",
           "name": "Adelaide United FC vs FC Macarthur | 15:40 11/12",
