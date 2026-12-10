@@ -2108,83 +2108,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b1e6f17082",
-          "name": "Tianjin Pioneers vs Liaoning Flying Leopards | 18:35 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b1e6f17082",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b1e6f17082",
-                  "name": "Tianjin Pioneers vs Liaoning Flying Leopards",
-                  "streams": [
-                    {
-                      "id": "st-b1e6f17082",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9828b067e9",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830397_hd/1796830397_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Tianjin Pioneers",
-            "team_b": "Liaoning Flying Leopards",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
-            "time": "18:35:00",
-            "date": "10/12",
-            "blv": "Vịt",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39273472_de07161d_20261210.png?v=de07161d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-326cf284d2",
           "name": "Fenerbahce Ulker vs Efes Pilsen | 00:45 11/12",
