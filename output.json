@@ -1788,6 +1788,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-500f24dd20",
+          "name": "Court 2 vs Court 2 | 16:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-500f24dd20",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-500f24dd20",
+                  "name": "Court 2 vs Court 2",
+                  "streams": [
+                    {
+                      "id": "st-500f24dd20",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c7e9012856",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796891466_hd/1796891466_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "HSBC BWF World Tour Finals 2026",
+            "team_a": "Court 2",
+            "team_b": "Court 2",
+            "logo_a": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE.png",
+            "logo_b": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE.png",
+            "time": "16:00:00",
+            "date": "10/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "caulong"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dpv2yegvhijo_31359d78_20261210.png?v=31359d78",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
