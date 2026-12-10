@@ -1271,83 +1271,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c83751d575",
-          "name": "San Jose Sharks vs Los Angeles Kings | 09:30 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c83751d575",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c83751d575",
-                  "name": "San Jose Sharks vs Los Angeles Kings",
-                  "streams": [
-                    {
-                      "id": "st-c83751d575",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0c2eed515f",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796808119_hd/1796808119_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "San Jose Sharks",
-            "team_b": "Los Angeles Kings",
-            "logo_a": "https://static.flashscore.com/res/image/data/G6vR82Br-pbMiEVKA.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Kl6wcHYA-Iih2qL9f.png",
-            "time": "09:30:00",
-            "date": "10/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gpv3ujxriqv3_6638ca02_20261210.png?v=6638ca02",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a1ea3a4c35",
           "name": "G2 vs Ninjas in Pyjamas | 16:00 10/12",
