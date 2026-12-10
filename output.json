@@ -3386,11 +3386,83 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-34a5230b79",
+          "name": "Detroit Red Wings vs New Jersey Devils | 07:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-34a5230b79",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-34a5230b79",
+                  "name": "Detroit Red Wings vs New Jersey Devils",
+                  "streams": [
+                    {
+                      "id": "st-34a5230b79",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b42403c04d",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796946283_hd/1796946283_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Detroit Red Wings",
+            "team_b": "New Jersey Devils",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUqSCsqvcqJyg7mUdIkCHvianUyQ0NC5dkxywwdgrb-Q&s",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9f/New_Jersey_Devils_logo.svg/1280px-New_Jersey_Devils_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+            "time": "07:00:00",
+            "date": "11/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/j2z4y5jnziqw_550347a2_20261211.png?v=550347a2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-7960e9a73e",
           "name": "Minnesota Vikings vs New England Patriots | 08:15 11/12",
