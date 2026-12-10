@@ -663,6 +663,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-078ab25424",
+          "name": "Van Hien University vs Than Quảng Ninh | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-078ab25424",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-078ab25424",
+                  "name": "Van Hien University vs Than Quảng Ninh",
+                  "streams": [
+                    {
+                      "id": "st-078ab25424",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-21621cde22",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796829919_hd/1796829919_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng Nhất Việt Nam",
+            "team_a": "Van Hien University",
+            "team_b": "Than Quảng Ninh",
+            "logo_a": "https://images.keovip88.net/images/teams/van-hien-university.png",
+            "logo_b": "https://images.keovip88.net/images/teams/than-quang-ninh.gif",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b10b13d24d46db8703609cf_c03f276e_20261210.png?v=c03f276e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
