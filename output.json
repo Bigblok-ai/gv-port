@@ -1100,83 +1100,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7d75bc4d6a",
-          "name": "Guangdong Southern Tigers vs Xinjiang Flying Tigers | 19:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d75bc4d6a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7d75bc4d6a",
-                  "name": "Guangdong Southern Tigers vs Xinjiang Flying Tigers",
-                  "streams": [
-                    {
-                      "id": "st-7d75bc4d6a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8542a8d0b6",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796963937_hd/1796963937_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Guangdong Southern Tigers",
-            "team_b": "Xinjiang Flying Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
-            "time": "19:00:00",
-            "date": "11/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36373470_05071b3d_20261211.png?v=05071b3d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1fae2df937",
           "name": "Melbourne United vs Tasmania JackJumpers | 15:30 12/12",
@@ -1902,6 +1830,159 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/1ev49apa9h32_a0141f3c_20261211.png?v=a0141f3c",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-0b3babce41",
+          "name": "Kuzey Boru Genclik Nữ vs Fenerbahce Nữ | 17:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0b3babce41",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0b3babce41",
+                  "name": "Kuzey Boru Genclik Nữ vs Fenerbahce Nữ",
+                  "streams": [
+                    {
+                      "id": "st-0b3babce41",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5bd35588ca",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996641_hd/1796996641_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkey Sultanlar Ligi Nữ",
+            "team_a": "Kuzey Boru Genclik Nữ",
+            "team_b": "Fenerbahce Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/lKSlNof5-GdX8fNqC.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/2NnRTQjl-llnQ8REs.png",
+            "time": "17:00:00",
+            "date": "13/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jfx5q2uzk2cf_8d7d2543_20261211.png?v=8d7d2543",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0739e3c2c8",
+          "name": "Verona vs Padova | 22:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0739e3c2c8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0739e3c2c8",
+                  "name": "Verona vs Padova",
+                  "streams": [
+                    {
+                      "id": "st-0739e3c2c8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a6748b174",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996753_hd/1796996753_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italy SuperLega",
+            "team_a": "Verona",
+            "team_b": "Padova",
+            "logo_a": "https://static.flashscore.com/res/image/data/4M9cIGh5-dnJZkoij.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/QRjZtVeM-0lwy4Ij1.png",
+            "time": "22:00:00",
+            "date": "13/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pmlo37347lyt_b8d2bcd6_20261211.png?v=b8d2bcd6",
             "width": 1600,
             "height": 1200
           }
