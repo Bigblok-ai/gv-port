@@ -1100,83 +1100,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-fae2c0566b",
-          "name": "SK Knights vs KCC Egis | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fae2c0566b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fae2c0566b",
-                  "name": "SK Knights vs KCC Egis",
-                  "streams": [
-                    {
-                      "id": "st-fae2c0566b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8a5c5a1a1e",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830461_hd/1796830461_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "South Korean KBL Cup",
-            "team_a": "SK Knights",
-            "team_b": "KCC Egis",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_pHAJp1Yomh-vWnGgMcjg_ui0gKjuJ882dRmgRBD3CQ&s=10",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cokftwhj843f_cbeea724_20261211.png?v=cbeea724",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7d75bc4d6a",
           "name": "Guangdong Southern Tigers vs Xinjiang Flying Tigers | 19:00 11/12",
@@ -1533,6 +1461,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21109270_d31aa5ee_20261211.png?v=d31aa5ee",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-d5bdc96f87",
+          "name": "Ningbo Rockets vs Shandong Hi-Speed Kirin | 18:35 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d5bdc96f87",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d5bdc96f87",
+                  "name": "Ningbo Rockets vs Shandong Hi-Speed Kirin",
+                  "streams": [
+                    {
+                      "id": "st-d5bdc96f87",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2e8dda1711",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996444_hd/1796996444_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Ningbo Rockets",
+            "team_b": "Shandong Hi-Speed Kirin",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png",
+            "time": "18:35:00",
+            "date": "13/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23473478_17d2f556_20261211.png?v=17d2f556",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-b9a7580374",
+          "name": "NanJing Monkey Kings vs Shanghai Jiushi Sharks | 18:35 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b9a7580374",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b9a7580374",
+                  "name": "NanJing Monkey Kings vs Shanghai Jiushi Sharks",
+                  "streams": [
+                    {
+                      "id": "st-b9a7580374",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1d8126579a",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996486_hd/1796996486_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "NanJing Monkey Kings",
+            "team_b": "Shanghai Jiushi Sharks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d67cd54e91fe7a46a2f9bdd646544989.png",
+            "time": "18:35:00",
+            "date": "13/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21473476_4185a42d_20261211.png?v=4185a42d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-840ac832fd",
+          "name": "Shenzhen Leopards vs Xinjiang Flying Tigers | 18:35 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-840ac832fd",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-840ac832fd",
+                  "name": "Shenzhen Leopards vs Xinjiang Flying Tigers",
+                  "streams": [
+                    {
+                      "id": "st-840ac832fd",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-67eef084a0",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996555_hd/1796996555_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Shenzhen Leopards",
+            "team_b": "Xinjiang Flying Tigers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/4d9ec843176ad902c32b3b317118e543.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
+            "time": "18:35:00",
+            "date": "13/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22473477_86c6b802_20261211.png?v=86c6b802",
             "width": 1600,
             "height": 1200
           }
@@ -2577,87 +2721,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/os06jmwfa8kz_6766d1a9_20261211.png?v=6766d1a9",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_bongban",
-      "name": "🏓 Bóng Bàn (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-2fabe56f67",
-          "name": "Day 3 Session 06 vs Day 3 Session 06 | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2fabe56f67",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2fabe56f67",
-                  "name": "Day 3 Session 06 vs Day 3 Session 06",
-                  "streams": [
-                    {
-                      "id": "st-2fabe56f67",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2fe9cb82ce",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830990_hd/1796830990_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "WTT Finals 2026",
-            "team_a": "Day 3 Session 06",
-            "team_b": "Day 3 Session 06",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "bongban"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dnzgv5v342ul_43676de6_20261211.png?v=43676de6",
             "width": 1600,
             "height": 1200
           }
