@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -89,6 +89,150 @@
           }
         },
         {
+          "id": "gv-6535b3feb7",
+          "name": "Hamburger vs Schalke 04 | 02:30 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6535b3feb7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6535b3feb7",
+                  "name": "Hamburger vs Schalke 04",
+                  "streams": [
+                    {
+                      "id": "st-6535b3feb7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0522efa459",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927200_hd/1796927200_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Hamburger",
+            "team_b": "Schalke 04",
+            "logo_a": "https://images.keovip88.net/images/teams/hamburger-sv.png",
+            "logo_b": "https://images.keovip88.net/images/teams/schalke-04.png",
+            "time": "02:30:00",
+            "date": "12/12",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163db1_593d539a_20261212.png?v=593d539a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-242142d47f",
+          "name": "Auxerre vs Toulouse | 02:45 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-242142d47f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-242142d47f",
+                  "name": "Auxerre vs Toulouse",
+                  "streams": [
+                    {
+                      "id": "st-242142d47f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-82b89ad187",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927279_hd/1796927279_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Auxerre",
+            "team_b": "Toulouse",
+            "logo_a": "https://images.keovip88.net/images/teams/aj-auxerre.png",
+            "logo_b": "https://images.keovip88.net/images/teams/toulouse.png",
+            "time": "02:45:00",
+            "date": "12/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163de1_a1c52e06_20261212.png?v=a1c52e06",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-5249204d74",
           "name": "Udinese vs Frosinone | 02:45 12/12",
           "type": "single",
@@ -161,150 +305,6 @@
           }
         },
         {
-          "id": "gv-6535b3feb7",
-          "name": "Hamburger vs Schalke 04 | 02:30 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6535b3feb7",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6535b3feb7",
-                  "name": "Hamburger vs Schalke 04",
-                  "streams": [
-                    {
-                      "id": "st-6535b3feb7",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0522efa459",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927200_hd/1796927200_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Hamburger",
-            "team_b": "Schalke 04",
-            "logo_a": "https://images.keovip88.net/images/teams/hamburger-sv.png",
-            "logo_b": "https://images.keovip88.net/images/teams/schalke-04.png",
-            "time": "02:30:00",
-            "date": "12/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163db1_593d539a_20261212.png?v=593d539a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-242142d47f",
-          "name": "Auxerre vs Toulouse | 02:45 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-242142d47f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-242142d47f",
-                  "name": "Auxerre vs Toulouse",
-                  "streams": [
-                    {
-                      "id": "st-242142d47f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-82b89ad187",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927279_hd/1796927279_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Auxerre",
-            "team_b": "Toulouse",
-            "logo_a": "https://images.keovip88.net/images/teams/aj-auxerre.png",
-            "logo_b": "https://images.keovip88.net/images/teams/toulouse.png",
-            "time": "02:45:00",
-            "date": "12/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202bf24d46db870163de1_a1c52e06_20261212.png?v=a1c52e06",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-14942145a4",
           "name": "Elche vs Sevilla | 03:00 12/12",
           "type": "single",
@@ -312,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +364,7 @@
             "time": "03:00:00",
             "date": "12/12",
             "blv": "Bee",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -3104,7 +3104,7 @@
     },
     {
       "id": "cate_tennis",
-      "name": "🎾 Tennis (1 LIVE)",
+      "name": "🎾 Tennis (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3189,10 +3189,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3241,7 +3241,7 @@
             "time": "02:40:00",
             "date": "12/12",
             "blv": "Mù",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
@@ -3860,7 +3860,7 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật",
+      "name": "🥊 Võ Thuật (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3873,10 +3873,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3925,7 +3925,7 @@
             "time": "03:00:00",
             "date": "12/12",
             "blv": "Riko + Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
