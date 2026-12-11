@@ -2353,6 +2353,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-48f693243a",
+          "name": "Real Betis vs Racing Santander | 03:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-48f693243a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-48f693243a",
+                  "name": "Real Betis vs Racing Santander",
+                  "streams": [
+                    {
+                      "id": "st-48f693243a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-239cf72d22",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796928542_hd/1796928542_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Real Betis",
+            "team_b": "Racing Santander",
+            "logo_a": "https://images.keovip88.net/images/teams/real-betis.png",
+            "logo_b": "https://images.keovip88.net/images/teams/racing-santander.png",
+            "time": "03:00:00",
+            "date": "13/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017fa7_e31797ed_20261212.png?v=e31797ed",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
