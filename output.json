@@ -3530,7 +3530,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3675,6 +3675,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hq9dqzit56s4_9a8a02e3_20261211.png?v=9a8a02e3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2eff256094",
+          "name": "Washington Capitals vs Seattle Kraken | 09:30 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2eff256094",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2eff256094",
+                  "name": "Washington Capitals vs Seattle Kraken",
+                  "streams": [
+                    {
+                      "id": "st-2eff256094",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8f968b09ee",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796954574_hd/1796954574_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "Washington Capitals",
+            "team_b": "Seattle Kraken",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWWuvVgGhIxpUqXdPV9H69Yr_DbQ7xVpQrfbReakaouQ&s",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJSTF94nBiQUrPi_9J30rNNe0zoR6NHja1u_aEhD3xfA&s",
+            "time": "09:30:00",
+            "date": "11/12",
+            "blv": "Ngu",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gqkb3kuma4oc_6ce400a0_20261211.png?v=6ce400a0",
             "width": 1600,
             "height": 1200
           }
