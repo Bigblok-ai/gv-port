@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-284cb44dff",
-          "name": "Al-Qadasiya vs Al-Fateh SC | 18:40 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-284cb44dff",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-284cb44dff",
-                  "name": "Al-Qadasiya vs Al-Fateh SC",
-                  "streams": [
-                    {
-                      "id": "st-284cb44dff",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3fad49f10c",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830017_hd/1796830017_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al-Qadasiya",
-            "team_b": "Al-Fateh SC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-qadsiah.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-fateh.png",
-            "time": "18:40:00",
-            "date": "11/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077cecb_74936c67_20261211.png?v=74936c67",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-479e8506b9",
           "name": "Thể Công Viettel vs Hà Nội | 19:15 11/12",
@@ -1172,7 +1100,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (3 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1250,78 +1178,6 @@
           }
         },
         {
-          "id": "gv-7bd6dc6f90",
-          "name": "Shandong Hi-Speed Kirin vs Shanghai Jiushi Sharks | 18:35 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7bd6dc6f90",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7bd6dc6f90",
-                  "name": "Shandong Hi-Speed Kirin vs Shanghai Jiushi Sharks",
-                  "streams": [
-                    {
-                      "id": "st-7bd6dc6f90",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1adcfd3430",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796830569_hd/1796830569_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Shandong Hi-Speed Kirin",
-            "team_b": "Shanghai Jiushi Sharks",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d67cd54e91fe7a46a2f9bdd646544989.png",
-            "time": "18:35:00",
-            "date": "11/12",
-            "blv": "Cầy",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24373478_a4349454_20261211.png?v=a4349454",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-7d75bc4d6a",
           "name": "Guangdong Southern Tigers vs Xinjiang Flying Tigers | 19:00 11/12",
           "type": "single",
@@ -1389,6 +1245,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36373470_05071b3d_20261211.png?v=05071b3d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1fae2df937",
+          "name": "Melbourne United vs Tasmania JackJumpers | 15:30 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1fae2df937",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1fae2df937",
+                  "name": "Melbourne United vs Tasmania JackJumpers",
+                  "streams": [
+                    {
+                      "id": "st-1fae2df937",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-04a4c3b0f2",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996331_hd/1796996331_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "Melbourne United",
+            "team_b": "Tasmania JackJumpers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/21d2a46a9599ab792dc3a7884839072f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/b4775c62432e01185c4fd9669952b258.png",
+            "time": "15:30:00",
+            "date": "12/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39922271_3f256ba6_20261211.png?v=3f256ba6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-bacd6c3b49",
+          "name": "Zhejiang Golden Bulls vs Liaoning Flying Leopards | 18:35 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bacd6c3b49",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-bacd6c3b49",
+                  "name": "Zhejiang Golden Bulls vs Liaoning Flying Leopards",
+                  "streams": [
+                    {
+                      "id": "st-bacd6c3b49",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-367977a73e",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996368_hd/1796996368_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Zhejiang Golden Bulls",
+            "team_b": "Liaoning Flying Leopards",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
+            "time": "18:35:00",
+            "date": "12/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38373472_8eca204b_20261211.png?v=8eca204b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f96f1c4650",
+          "name": "Beijing Shougang Ducks vs Tianjin Pioneers | 18:35 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f96f1c4650",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f96f1c4650",
+                  "name": "Beijing Shougang Ducks vs Tianjin Pioneers",
+                  "streams": [
+                    {
+                      "id": "st-f96f1c4650",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e811d4b6c8",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996403_hd/1796996403_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Beijing Shougang Ducks",
+            "team_b": "Tianjin Pioneers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
+            "time": "18:35:00",
+            "date": "12/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39373473_d859f14c_20261211.png?v=d859f14c",
             "width": 1600,
             "height": 1200
           }
