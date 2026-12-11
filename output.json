@@ -1406,83 +1406,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b8414483cc",
-          "name": "Team Vitality vs 1win | 16:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b8414483cc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b8414483cc",
-                  "name": "Team Vitality vs 1win",
-                  "streams": [
-                    {
-                      "id": "st-b8414483cc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a34ea844fb",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796831324_hd/1796831324_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PGL Major Singapore 2026 ",
-            "team_a": "Team Vitality",
-            "team_b": "1win",
-            "logo_a": "https://static.flashscore.com/res/image/data/C8zF3GEG-lG2kTCDf.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/fBlVXJAr-jgIAIbfS.png",
-            "time": "16:00:00",
-            "date": "11/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/xp16esbb4kjg_80e33452_20261211.png?v=80e33452",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0a3c964c45",
           "name": "DreamLeague Season 30-Playoffs vs DreamLeague Season 30-Playoffs | 18:00 11/12",
