@@ -1538,6 +1538,78 @@
           }
         },
         {
+          "id": "gv-7d75bc4d6a",
+          "name": "Guangdong Southern Tigers vs Xinjiang Flying Tigers | 19:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7d75bc4d6a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7d75bc4d6a",
+                  "name": "Guangdong Southern Tigers vs Xinjiang Flying Tigers",
+                  "streams": [
+                    {
+                      "id": "st-7d75bc4d6a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8542a8d0b6",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796963937_hd/1796963937_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Guangdong Southern Tigers",
+            "team_b": "Xinjiang Flying Tigers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
+            "time": "19:00:00",
+            "date": "11/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36373470_05071b3d_20261211.png?v=05071b3d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-6102b1ca69",
           "name": "Memphis Grizzlies vs Milwaukee Bucks | 05:00 13/12",
           "type": "single",
