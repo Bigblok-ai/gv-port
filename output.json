@@ -3410,83 +3410,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0a3c964c45",
-          "name": "DreamLeague Season 30-Playoffs vs DreamLeague Season 30-Playoffs | 18:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0a3c964c45",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0a3c964c45",
-                  "name": "DreamLeague Season 30-Playoffs vs DreamLeague Season 30-Playoffs",
-                  "streams": [
-                    {
-                      "id": "st-0a3c964c45",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b667859d94",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796831524_hd/1796831524_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "DreamLeague Season 30",
-            "team_a": "DreamLeague Season 30-Playoffs",
-            "team_b": "DreamLeague Season 30-Playoffs",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb65v6W7wzw7kHWM3pfGc88eEWPCAu9_2fDI2U9uvGA&s",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb65v6W7wzw7kHWM3pfGc88eEWPCAu9_2fDI2U9uvGA&s",
-            "time": "18:00:00",
-            "date": "11/12",
-            "blv": "Cú",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ct6l9vk5rlwu_3bcc6f40_20261212.png?v=3bcc6f40",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7e48a05d2e",
           "name": "Semi-Final vs Semi-Final | 16:00 12/12",
