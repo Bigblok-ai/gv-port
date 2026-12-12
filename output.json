@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7c084f7726",
-          "name": "Cerezo Osaka vs FC Machida Zelvia | 12:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7c084f7726",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7c084f7726",
-                  "name": "Cerezo Osaka vs FC Machida Zelvia",
-                  "streams": [
-                    {
-                      "id": "st-7c084f7726",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3a1a688501",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797006996_hd/1797006996_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Cerezo Osaka",
-            "team_b": "FC Machida Zelvia",
-            "logo_a": "https://images.keovip88.net/images/teams/cerezo-osaka.png",
-            "logo_b": "https://images.keovip88.net/images/teams/machida-zelvia.png",
-            "time": "12:00:00",
-            "date": "12/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c024d46db870163e72_975e4c17_20261212.png?v=975e4c17",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c9ef565c52",
-          "name": "Shimizu S-Pulse vs Vissel Kobe | 12:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c9ef565c52",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c9ef565c52",
-                  "name": "Shimizu S-Pulse vs Vissel Kobe",
-                  "streams": [
-                    {
-                      "id": "st-c9ef565c52",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3a3af97448",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007041_hd/1797007041_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Shimizu S-Pulse",
-            "team_b": "Vissel Kobe",
-            "logo_a": "https://images.keovip88.net/images/teams/shimizu-s-pulse.png",
-            "logo_b": "https://images.keovip88.net/images/teams/vissel-kobe.png",
-            "time": "12:00:00",
-            "date": "12/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c024d46db870163e76_26798f65_20261212.png?v=26798f65",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1a83fb9baf",
           "name": "Central Coast Mariners FC vs Brisbane Roar FC | 13:00 12/12",
@@ -2094,11 +1950,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-239cf72d22",
-                          "name": "Ben",
+                          "id": "lnk-ff32912d36",
+                          "name": "Mù",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796928542_hd/1796928542_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797058788_hd/1797058788_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2125,7 +1981,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/racing-santander.png",
             "time": "03:00:00",
             "date": "13/12",
-            "blv": "Ben",
+            "blv": "Mù",
             "is_live": false,
             "cate_type": "football"
           },
@@ -2942,6 +2798,159 @@
       ]
     },
     {
+      "id": "cate_tennis",
+      "name": "🎾 Tennis",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-9fa3e1db89",
+          "name": "Martin Landaluce vs Rei Sakamoto | 01:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9fa3e1db89",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9fa3e1db89",
+                  "name": "Martin Landaluce vs Rei Sakamoto",
+                  "streams": [
+                    {
+                      "id": "st-9fa3e1db89",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b3f0be629d",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797058660_hd/1797058660_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ATP Next Gen Finals",
+            "team_a": "Martin Landaluce",
+            "team_b": "Rei Sakamoto",
+            "logo_a": "https://static.flashscore.com/res/image/data/h643yEf5-lUgfnnam.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/4MN2eTcM-4xlJS4SS.png",
+            "time": "01:00:00",
+            "date": "13/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/xs04bmqb9crq_bc939885_20261212.png?v=bc939885",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-122182b745",
+          "name": "Jan Kumstat vs Darwin Blanch | 02:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-122182b745",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-122182b745",
+                  "name": "Jan Kumstat vs Darwin Blanch",
+                  "streams": [
+                    {
+                      "id": "st-122182b745",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b08ea81287",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797058756_hd/1797058756_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ATP Next Gen Finals",
+            "team_a": "Jan Kumstat",
+            "team_b": "Darwin Blanch",
+            "logo_a": "https://static.flashscore.com/res/image/data/r5UbQZAr-4UqDS6pm.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/MiDWcNil-lCGltNVE.png",
+            "time": "02:30:00",
+            "date": "13/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/od6hf1e3xe4h_0a15fa29_20261212.png?v=0a15fa29",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_bongchuyen",
       "name": "🏐 Bóng Chuyền",
       "display": "vertical",
@@ -3551,78 +3560,6 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e9dac372b3",
-          "name": "BKFC 97: Henry vs Collard vs BKFC 97: Henry vs Collard | 08:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e9dac372b3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e9dac372b3",
-                  "name": "BKFC 97: Henry vs Collard vs BKFC 97: Henry vs Collard",
-                  "streams": [
-                    {
-                      "id": "st-e9dac372b3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0fcaca06b9",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1797036907_hd/1797036907_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "BKFC 97",
-            "team_a": "BKFC 97: Henry vs Collard",
-            "team_b": "BKFC 97: Henry vs Collard",
-            "logo_a": "https://i.ytimg.com/vi/vdqL-OeEh5w/hq720.jpg?v=6b18393f&sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDL_PGVgre2FgqDCu0o_w1SNBdvlg",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9weUFS1f2XdTonaJMY3lsbfY97VRbpK-mJawIb90hnDYcPKQ-Qr7lYtDY&s=10",
-            "time": "08:00:00",
-            "date": "12/12",
-            "blv": "Cú",
-            "is_live": false,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/isgf5ssj4iv1_f271ff7c_20261212.png?v=f271ff7c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-ca3a6d015e",
           "name": "Dmitry Bivol vs Callum Smith | 00:00 13/12",
