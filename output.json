@@ -188,10 +188,27 @@
                       "name": "GV",
                       "stream_links": [
                         {
+                          "id": "lnk-5e77c8c510",
+                          "name": "Trung lập: Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797080814_hd/1797080814_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
                           "id": "lnk-859b1823f0",
                           "name": "Fan chè xanh: Chồn",
                           "type": "hls",
-                          "default": true,
+                          "default": false,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1797080836_hd/1797080836_hd@720p.m3u8",
                           "request_headers": [
                             {
@@ -220,23 +237,6 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        },
-                        {
-                          "id": "lnk-5e77c8c510",
-                          "name": "Trung lập: Hấu",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797080814_hd/1797080814_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
                         }
                       ]
                     }
@@ -253,7 +253,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/chelsea.png",
             "time": "00:30:00",
             "date": "13/12",
-            "blv": "Fan chè xanh: Chồn, Fan MC: Ben, Trung lập: Hấu",
+            "blv": "Trung lập: Hấu, Fan chè xanh: Chồn, Fan MC: Ben",
             "is_live": true,
             "cate_type": "football"
           },
@@ -982,6 +982,294 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017fc0_1b361d2e_20261213.png?v=1b361d2e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0058d9c3f4",
+          "name": "Yokohama F Marinos vs V-Varen Nagasaki | 11:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0058d9c3f4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0058d9c3f4",
+                  "name": "Yokohama F Marinos vs V-Varen Nagasaki",
+                  "streams": [
+                    {
+                      "id": "st-0058d9c3f4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5f03d7b00c",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1797096518_hd/1797096518_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Yokohama F Marinos",
+            "team_b": "V-Varen Nagasaki",
+            "logo_a": "https://images.keovip88.net/images/teams/yokohama-marinos.png",
+            "logo_b": "https://images.keovip88.net/images/teams/v-varen-nagasaki.png",
+            "time": "11:00:00",
+            "date": "13/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543624d46db870017fe6_ff7686c6_20261213.png?v=ff7686c6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f75e9b5194",
+          "name": "Kyoto Sanga vs JEF United Ichihara | 12:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f75e9b5194",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f75e9b5194",
+                  "name": "Kyoto Sanga vs JEF United Ichihara",
+                  "streams": [
+                    {
+                      "id": "st-f75e9b5194",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ab0d532197",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1797096537_hd/1797096537_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Kyoto Sanga",
+            "team_b": "JEF United Ichihara",
+            "logo_a": "https://images.keovip88.net/images/teams/kyoto-sanga.png",
+            "logo_b": "https://images.keovip88.net/images/teams/jef-united-ichihara-chiba.png",
+            "time": "12:00:00",
+            "date": "13/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543624d46db870018013_19f82b22_20261213.png?v=19f82b22",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-18c7da4eee",
+          "name": "Sanfrecce Hiroshima vs Kashima Antlers | 12:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-18c7da4eee",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-18c7da4eee",
+                  "name": "Sanfrecce Hiroshima vs Kashima Antlers",
+                  "streams": [
+                    {
+                      "id": "st-18c7da4eee",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cc7015c949",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096576_hd/1797096576_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Sanfrecce Hiroshima",
+            "team_b": "Kashima Antlers",
+            "logo_a": "https://images.keovip88.net/images/teams/hiroshima-sanfrecce.png",
+            "logo_b": "https://images.keovip88.net/images/teams/kashima-antlers.png",
+            "time": "12:00:00",
+            "date": "13/12",
+            "blv": "Hứa",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543624d46db870018023_f5240274_20261213.png?v=f5240274",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1050b2abc6",
+          "name": "Avispa Fukuoka vs FC Tokyo | 13:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1050b2abc6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1050b2abc6",
+                  "name": "Avispa Fukuoka vs FC Tokyo",
+                  "streams": [
+                    {
+                      "id": "st-1050b2abc6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-21489f42cc",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1797096606_hd/1797096606_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Avispa Fukuoka",
+            "team_b": "FC Tokyo",
+            "logo_a": "https://images.keovip88.net/images/teams/avispa-fukuoka.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-tokyo.png",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a7e4_5b153bb8_20261213.png?v=5b153bb8",
             "width": 1600,
             "height": 1200
           }
