@@ -2497,6 +2497,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-69b23950ee",
+          "name": "Deportivo La Coruna vs Athletic Bilbao | 22:15 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-69b23950ee",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-69b23950ee",
+                  "name": "Deportivo La Coruna vs Athletic Bilbao",
+                  "streams": [
+                    {
+                      "id": "st-69b23950ee",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4cd78433cc",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996282_hd/1796996282_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Deportivo La Coruna",
+            "team_b": "Athletic Bilbao",
+            "logo_a": "https://images.keovip88.net/images/teams/deportivo-la-coruna.png",
+            "logo_b": "https://images.keovip88.net/images/teams/athletic-bilbao.png",
+            "time": "22:15:00",
+            "date": "13/12",
+            "blv": "Hứa",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5aa65527268f9e9ac0d_da705ec1_20261212.png?v=da705ec1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
