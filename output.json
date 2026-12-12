@@ -2214,83 +2214,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (3 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0bf5f67f6a",
-          "name": "Changwon LG Sakers vs Ulsan Hyundai Mobis Phoebus | 12:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0bf5f67f6a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0bf5f67f6a",
-                  "name": "Changwon LG Sakers vs Ulsan Hyundai Mobis Phoebus",
-                  "streams": [
-                    {
-                      "id": "st-0bf5f67f6a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ec321de691",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007214_hd/1797007214_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Changwon LG Sakers",
-            "team_b": "Ulsan Hyundai Mobis Phoebus",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ccac4cdb678cc18454c6aecd42e321d6.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png",
-            "time": "12:00:00",
-            "date": "12/12",
-            "blv": "Cầy",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23660375_84bb59b9_20261212.png?v=84bb59b9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f034163462",
           "name": "Anyang Jung Kwan Jang Red Boosters vs Goyang Orions | 12:00 12/12",
