@@ -2214,7 +2214,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2371,10 +2371,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2423,7 +2423,7 @@
             "time": "13:30:00",
             "date": "12/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -4509,83 +4509,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-3e94fdb9b4",
-          "name": "Los Angeles Kings vs San Jose Sharks | 10:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3e94fdb9b4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3e94fdb9b4",
-                  "name": "Los Angeles Kings vs San Jose Sharks",
-                  "streams": [
-                    {
-                      "id": "st-3e94fdb9b4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-34bd939365",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007644_hd/1797007644_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Los Angeles Kings",
-            "team_b": "San Jose Sharks",
-            "logo_a": "https://static.flashscore.com/res/image/data/Kl6wcHYA-Iih2qL9f.png",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZjlP50dkV8lE8lKfKS-iEOWcPw878bBTQxDva_ro9wQ&s=10",
-            "time": "10:00:00",
-            "date": "12/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vy1x44ml0gvi_e7265b21_20261212.png?v=e7265b21",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-145f25f54a",
           "name": "Navy vs Army | 03:00 13/12",
