@@ -2137,6 +2137,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-e33e0b4a29",
+          "name": "Công An Hà Nội vs Hoàng Anh Gia Lai | 19:15 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e33e0b4a29",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e33e0b4a29",
+                  "name": "Công An Hà Nội vs Hoàng Anh Gia Lai",
+                  "streams": [
+                    {
+                      "id": "st-e33e0b4a29",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ca3270ee1",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995917_hd/1796995917_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V-League",
+            "team_a": "Công An Hà Nội",
+            "team_b": "Hoàng Anh Gia Lai",
+            "logo_a": "https://images.keovip88.net/images/teams/cong-an-ha-noi.png",
+            "logo_b": "https://images.keovip88.net/images/teams/hoang-anh-gia-lai.png",
+            "time": "19:15:00",
+            "date": "13/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a945_ec69c665_20261212.png?v=ec69c665",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
