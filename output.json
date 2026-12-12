@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -562,10 +562,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -614,7 +614,7 @@
             "time": "01:00:00",
             "date": "13/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -3084,6 +3084,294 @@
           }
         },
         {
+          "id": "gv-4e8504db2b",
+          "name": "Adelaide 36ers vs Sydney Kings | 11:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4e8504db2b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4e8504db2b",
+                  "name": "Adelaide 36ers vs Sydney Kings",
+                  "streams": [
+                    {
+                      "id": "st-4e8504db2b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fce9c3635f",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096914_hd/1797096914_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "Adelaide 36ers",
+            "team_b": "Sydney Kings",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/6a6d3d4063e675d1ce3e701153e3f367.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/7e24a7272efcfecc7b45fa8c86605bd0.png",
+            "time": "11:00:00",
+            "date": "13/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/10032274_25ec00c8_20261213.png?v=25ec00c8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ec2bdcf4c0",
+          "name": "Seoul SK Knights vs Anyang Jung Kwan Jang Red Boosters | 12:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ec2bdcf4c0",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ec2bdcf4c0",
+                  "name": "Seoul SK Knights vs Anyang Jung Kwan Jang Red Boosters",
+                  "streams": [
+                    {
+                      "id": "st-ec2bdcf4c0",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-288eaaed58",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096948_hd/1797096948_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Seoul SK Knights",
+            "team_b": "Anyang Jung Kwan Jang Red Boosters",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a41dc05de91a396420f82f30bab19765.png",
+            "time": "12:00:00",
+            "date": "13/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26660378_4a84a754_20261213.png?v=4a84a754",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-012cc60a2c",
+          "name": "South East Melbourne Phoenix vs Perth Wildcats | 13:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-012cc60a2c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-012cc60a2c",
+                  "name": "South East Melbourne Phoenix vs Perth Wildcats",
+                  "streams": [
+                    {
+                      "id": "st-012cc60a2c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e4a1a6332f",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096983_hd/1797096983_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "South East Melbourne Phoenix",
+            "team_b": "Perth Wildcats",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e5c63f30ad74c5c5159f1e7695173ae5.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d6e217ac051f3258b82d74a932d11ada.png",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/11032275_4dca92ae_20261213.png?v=4dca92ae",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-09a46f56c2",
+          "name": "Jeonju KCC Egis vs Daegu KoGas Pegasus | 14:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-09a46f56c2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-09a46f56c2",
+                  "name": "Jeonju KCC Egis vs Daegu KoGas Pegasus",
+                  "streams": [
+                    {
+                      "id": "st-09a46f56c2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c45ce5eab3",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797097006_hd/1797097006_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Jeonju KCC Egis",
+            "team_b": "Daegu KoGas Pegasus",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/a2ba5e8d224376506856ad5dd34de831.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
+            "time": "14:30:00",
+            "date": "13/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/27660379_e65e05bb_20261213.png?v=e65e05bb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-d5bdc96f87",
           "name": "Ningbo Rockets vs Shandong Hi-Speed Kirin | 18:35 13/12",
           "type": "single",
@@ -3303,7 +3591,7 @@
     },
     {
       "id": "cate_tennis",
-      "name": "🎾 Tennis",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3316,10 +3604,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3368,7 +3656,7 @@
             "time": "01:00:00",
             "date": "13/12",
             "blv": "Mù",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
@@ -3754,6 +4042,87 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wowkzgb0dfjs_3bcc6f40_20261213.png?v=3bcc6f40",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_caulong",
+      "name": "🏸 Cầu Lông",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-b653d5debf",
+          "name": "HSBC BWF vs World Tour Finals 2026 | 13:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b653d5debf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b653d5debf",
+                  "name": "HSBC BWF vs World Tour Finals 2026",
+                  "streams": [
+                    {
+                      "id": "st-b653d5debf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-21957aa105",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797097144_hd/1797097144_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chung Kết Cầu lông",
+            "team_a": "HSBC BWF",
+            "team_b": "World Tour Finals 2026",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr7dEDZtHWHVJVEUdA3omPE-RzK2bHjtwllnvBZtICo2VRidr79PJ20oc&s=10",
+            "logo_b": "https://imgs.search.brave.com/bij-s5xUf4475Dvbo6UUopNc4YVPTFpscHseR9XDXPI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5zcG9ydG5ldC52/bi9id2YvdG10X2xv/Z28vQTdGNzlEMjMt/RDcwQi00MDYyLTk2/MjktRTBERDJCMUE5/NjhELnBuZw",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "caulong"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/upo50t46ruit_71a35421_20261213.png?v=71a35421",
             "width": 1600,
             "height": 1200
           }
@@ -4208,6 +4577,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-f6441a9005",
+          "name": "WTT Finals 2026 vs WTT Finals 2026 | 10:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f6441a9005",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f6441a9005",
+                  "name": "WTT Finals 2026 vs WTT Finals 2026",
+                  "streams": [
+                    {
+                      "id": "st-f6441a9005",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-795811bfea",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797097063_hd/1797097063_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "WTT Finals 2026 Bóng bàn",
+            "team_a": "WTT Finals 2026",
+            "team_b": "WTT Finals 2026",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNo_h9xOiW23E75l2FH7XQxlx1uwMpnNbjqWwjJSgE6g&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNo_h9xOiW23E75l2FH7XQxlx1uwMpnNbjqWwjJSgE6g&s=10",
+            "time": "10:00:00",
+            "date": "13/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "bongban"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/oef2mpo75f4u_2efb3c9b_20261213.png?v=2efb3c9b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-f0aea9d975",
           "name": "Day 5 Session 10 vs Day 5 Session 10 | 19:00 13/12",
