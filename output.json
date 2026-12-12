@@ -2004,78 +2004,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-14c70db250",
-          "name": "Cairns Taipans vs Brisbane Bullets | 13:30 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-14c70db250",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-14c70db250",
-                  "name": "Cairns Taipans vs Brisbane Bullets",
-                  "streams": [
-                    {
-                      "id": "st-14c70db250",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bc94efa426",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007284_hd/1797007284_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball League(Australia)",
-            "team_a": "Cairns Taipans",
-            "team_b": "Brisbane Bullets",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/690d69ad99fc8d3bd6fe4a7131521421.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/fd1ef26f7174d02a5a30dbe9e69b45f9.png",
-            "time": "13:30:00",
-            "date": "12/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38922270_0db47f7e_20261212.png?v=0db47f7e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-210f2e6865",
           "name": "Seoul Samsung Thunders vs Wonju Dongbu Promy | 14:30 12/12",
           "type": "single",
@@ -2155,10 +2083,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2207,7 +2135,7 @@
             "time": "15:30:00",
             "date": "12/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
