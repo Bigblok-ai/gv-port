@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0353cba0d9",
-          "name": "Hồng Lĩnh Hà Tĩnh vs SHB Đà Nẵng | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0353cba0d9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0353cba0d9",
-                  "name": "Hồng Lĩnh Hà Tĩnh vs SHB Đà Nẵng",
-                  "streams": [
-                    {
-                      "id": "st-0353cba0d9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f3d48ce0d8",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995094_hd/1796995094_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Hồng Lĩnh Hà Tĩnh",
-            "team_b": "SHB Đà Nẵng",
-            "logo_a": "https://images.keovip88.net/images/teams/hong-linh-ha-tinh.png",
-            "logo_b": "https://images.keovip88.net/images/teams/da-nang.png",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164011_20441887_20261212.png?v=20441887",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b1c72fe1e9",
           "name": "Al-Suqoor vs Al-Taawon | 19:40 12/12",
@@ -908,11 +836,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-72dd94335c",
-                          "name": "Hấu",
+                          "id": "lnk-859b1823f0",
+                          "name": "Fan chè xanh: Chồn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927967_hd/1796927967_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797080836_hd/1797080836_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -925,11 +853,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-6015e9c488",
-                          "name": "Chồn",
+                          "id": "lnk-126c159854",
+                          "name": "Fan MC: Ben",
                           "type": "hls",
                           "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927987_hd/1796927987_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797080844_hd/1797080844_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -942,11 +870,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-5601ee4bab",
-                          "name": "Ben",
+                          "id": "lnk-5e77c8c510",
+                          "name": "Trung lập: Hấu",
                           "type": "hls",
                           "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927989_hd/1796927989_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797080814_hd/1797080814_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -973,7 +901,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/chelsea.png",
             "time": "00:30:00",
             "date": "13/12",
-            "blv": "Hấu, Chồn, Ben",
+            "blv": "Fan chè xanh: Chồn, Fan MC: Ben, Trung lập: Hấu",
             "is_live": false,
             "cate_type": "football"
           },
