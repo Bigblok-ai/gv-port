@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-09a0f08153",
-          "name": "Angers SCO vs Strasbourg | 02:45 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-09a0f08153",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-09a0f08153",
-                  "name": "Angers SCO vs Strasbourg",
-                  "streams": [
-                    {
-                      "id": "st-09a0f08153",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c3cdc51446",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796928473_hd/1796928473_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Angers SCO",
-            "team_b": "Strasbourg",
-            "logo_a": "https://images.keovip88.net/images/teams/angers.png",
-            "logo_b": "https://images.keovip88.net/images/teams/strasbourg.png",
-            "time": "02:45:00",
-            "date": "13/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f86_51577528_20261213.png?v=51577528",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-48f693243a",
           "name": "Real Betis vs Racing Santander | 03:00 13/12",
@@ -1748,7 +1676,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1761,10 +1689,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1813,7 +1741,7 @@
             "time": "05:00:00",
             "date": "13/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2836,87 +2764,6 @@
       ]
     },
     {
-      "id": "cate_tennis",
-      "name": "🎾 Tennis (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-122182b745",
-          "name": "Jan Kumstat vs Darwin Blanch | 02:30 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-122182b745",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-122182b745",
-                  "name": "Jan Kumstat vs Darwin Blanch",
-                  "streams": [
-                    {
-                      "id": "st-122182b745",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b08ea81287",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797058756_hd/1797058756_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ATP Next Gen Finals",
-            "team_a": "Jan Kumstat",
-            "team_b": "Darwin Blanch",
-            "logo_a": "https://static.flashscore.com/res/image/data/r5UbQZAr-4UqDS6pm.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/MiDWcNil-lCGltNVE.png",
-            "time": "02:30:00",
-            "date": "13/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "tennis"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/od6hf1e3xe4h_0a15fa29_20261213.png?v=0a15fa29",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
       "id": "cate_bongchuyen",
       "name": "🏐 Bóng Chuyền",
       "display": "vertical",
@@ -3377,83 +3224,11 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật",
+      "name": "🥊 Võ Thuật (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-401b6f9bf0",
-          "name": "Oliveira vs Lopes | 05:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-401b6f9bf0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-401b6f9bf0",
-                  "name": "Oliveira vs Lopes",
-                  "streams": [
-                    {
-                      "id": "st-401b6f9bf0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-74807fa3f0",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796929155_hd/1796929155_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UFC 335",
-            "team_a": "Oliveira",
-            "team_b": "Lopes",
-            "logo_a": "https://static.flashscore.com/res/image/data/EyqZiTxS-M31eeLon.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/OzvlUphl-rHE55wB9.png",
-            "time": "05:00:00",
-            "date": "13/12",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/65e0w31nkay7_3b2009fa_20261213.png?v=3b2009fa",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-90bdefa950",
           "name": "UFC 335: Oliveira vs. Lopes vs UFC 335: Oliveira vs. Lopes | 05:00 13/12",
@@ -3462,10 +3237,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3514,7 +3289,7 @@
             "time": "05:00:00",
             "date": "13/12",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
@@ -3522,6 +3297,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kebvv04r5l38_5b67a68c_20261213.png?v=5b67a68c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-401b6f9bf0",
+          "name": "Oliveira vs Lopes | 05:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-401b6f9bf0",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-401b6f9bf0",
+                  "name": "Oliveira vs Lopes",
+                  "streams": [
+                    {
+                      "id": "st-401b6f9bf0",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-74807fa3f0",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796929155_hd/1796929155_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UFC 335",
+            "team_a": "Oliveira",
+            "team_b": "Lopes",
+            "logo_a": "https://static.flashscore.com/res/image/data/EyqZiTxS-M31eeLon.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/OzvlUphl-rHE55wB9.png",
+            "time": "05:00:00",
+            "date": "13/12",
+            "blv": "Cầy",
+            "is_live": true,
+            "cate_type": "vothuat"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/65e0w31nkay7_3b2009fa_20261213.png?v=3b2009fa",
             "width": 1600,
             "height": 1200
           }
