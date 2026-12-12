@@ -4203,83 +4203,11 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "name": "🥊 Võ Thuật",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-ca3a6d015e",
-          "name": "Dmitry Bivol vs Callum Smith | 00:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca3a6d015e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ca3a6d015e",
-                  "name": "Dmitry Bivol vs Callum Smith",
-                  "streams": [
-                    {
-                      "id": "st-ca3a6d015e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bd274f3e1f",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796928737_hd/1796928737_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Unified World Light Heavyweight Championship",
-            "team_a": "Dmitry Bivol",
-            "team_b": "Callum Smith",
-            "logo_a": "https://static.flashscore.com/res/image/data/SAPRQCDa-WUEcEaQJ.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/0OJhD0dM-ADPvQ3zb.png",
-            "time": "00:00:00",
-            "date": "13/12",
-            "blv": "Cú",
-            "is_live": true,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/oswek3hic9au_0c7d5269_20261213.png?v=0c7d5269",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-401b6f9bf0",
           "name": "Oliveira vs Lopes | 05:00 13/12",
