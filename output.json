@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (9 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -377,6 +377,150 @@
           }
         },
         {
+          "id": "gv-847a7d7a57",
+          "name": "Ipswich vs Newcastle United | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-847a7d7a57",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-847a7d7a57",
+                  "name": "Ipswich vs Newcastle United",
+                  "streams": [
+                    {
+                      "id": "st-847a7d7a57",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4f7a303dc2",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995497_hd/1796995497_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Ipswich",
+            "team_b": "Newcastle United",
+            "logo_a": "https://images.keovip88.net/images/teams/ipswich-town.png",
+            "logo_b": "https://images.keovip88.net/images/teams/newcastle-united.png",
+            "time": "22:00:00",
+            "date": "12/12",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c424d46db870164486_32061d52_20261212.png?v=32061d52",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-662b5d1662",
+          "name": "Fulham vs Brentford | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-662b5d1662",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-662b5d1662",
+                  "name": "Fulham vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-662b5d1662",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b8ffee7b6e",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995522_hd/1796995522_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Fulham",
+            "team_b": "Brentford",
+            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
+            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
+            "time": "22:00:00",
+            "date": "12/12",
+            "blv": "Hấu",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c424d46db87016447c_27bb31aa_20261212.png?v=27bb31aa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-7a59faafeb",
           "name": "Liverpool vs Leeds United | 22:00 12/12",
           "type": "single",
@@ -516,150 +660,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c624d46db8701647c4_9720dae2_20261212.png?v=9720dae2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-847a7d7a57",
-          "name": "Ipswich vs Newcastle United | 22:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-847a7d7a57",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-847a7d7a57",
-                  "name": "Ipswich vs Newcastle United",
-                  "streams": [
-                    {
-                      "id": "st-847a7d7a57",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4f7a303dc2",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995497_hd/1796995497_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Ipswich",
-            "team_b": "Newcastle United",
-            "logo_a": "https://images.keovip88.net/images/teams/ipswich-town.png",
-            "logo_b": "https://images.keovip88.net/images/teams/newcastle-united.png",
-            "time": "22:00:00",
-            "date": "12/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c424d46db870164486_32061d52_20261212.png?v=32061d52",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-662b5d1662",
-          "name": "Fulham vs Brentford | 22:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-662b5d1662",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-662b5d1662",
-                  "name": "Fulham vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-662b5d1662",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b8ffee7b6e",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995522_hd/1796995522_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Fulham",
-            "team_b": "Brentford",
-            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
-            "time": "22:00:00",
-            "date": "12/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c424d46db87016447c_27bb31aa_20261212.png?v=27bb31aa",
             "width": 1600,
             "height": 1200
           }
