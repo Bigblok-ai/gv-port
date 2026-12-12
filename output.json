@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-662b5d1662",
-          "name": "Fulham vs Brentford | 22:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-662b5d1662",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-662b5d1662",
-                  "name": "Fulham vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-662b5d1662",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b8ffee7b6e",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995522_hd/1796995522_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Fulham",
-            "team_b": "Brentford",
-            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
-            "time": "22:00:00",
-            "date": "12/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c424d46db87016447c_27bb31aa_20261212.png?v=27bb31aa",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9a7206231b",
           "name": "Villarreal vs Rayo Vallecano | 22:15 12/12",
@@ -155,7 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c624d46db8701647c4_9720dae2_20261212.png?v=9720dae2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c624d46db8701647c4_9720dae2_20261213.png?v=9720dae2",
             "width": 1600,
             "height": 1200
           }
@@ -227,7 +155,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c824d46db8701649cf_bf59914c_20261212.png?v=bf59914c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c824d46db8701649cf_bf59914c_20261213.png?v=bf59914c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-11861b8c9e",
+          "name": "Lecce vs US Sassuolo Calcio | 00:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-11861b8c9e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-11861b8c9e",
+                  "name": "Lecce vs US Sassuolo Calcio",
+                  "streams": [
+                    {
+                      "id": "st-11861b8c9e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4be9212b51",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927917_hd/1796927917_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Lecce",
+            "team_b": "US Sassuolo Calcio",
+            "logo_a": "https://images.keovip88.net/images/teams/lecce.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sassuolo.png",
+            "time": "00:00:00",
+            "date": "13/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543324d46db870017cca_12b4c15b_20261213.png?v=12b4c15b",
             "width": 1600,
             "height": 1200
           }
@@ -240,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -326,14 +326,14 @@
             "time": "00:30:00",
             "date": "13/12",
             "blv": "Fan chè xanh: Chồn, Fan MC: Ben, Trung lập: Hấu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0722_48392a68_20261212.png?v=48392a68",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0722_48392a68_20261213.png?v=48392a68",
             "width": 1600,
             "height": 1200
           }
@@ -346,10 +346,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -398,14 +398,14 @@
             "time": "00:30:00",
             "date": "13/12",
             "blv": "Tèo",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e0c_878dc3b9_20261212.png?v=878dc3b9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e0c_878dc3b9_20261213.png?v=878dc3b9",
             "width": 1600,
             "height": 1200
           }
@@ -418,10 +418,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -470,14 +470,14 @@
             "time": "00:30:00",
             "date": "13/12",
             "blv": "Ngọng",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077cec3_84a8d573_20261212.png?v=84a8d573",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077cec3_84a8d573_20261213.png?v=84a8d573",
             "width": 1600,
             "height": 1200
           }
@@ -490,10 +490,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -542,14 +542,14 @@
             "time": "00:30:00",
             "date": "13/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e08_2d607657_20261212.png?v=2d607657",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e08_2d607657_20261213.png?v=2d607657",
             "width": 1600,
             "height": 1200
           }
@@ -621,7 +621,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e41_22e3ab60_20261212.png?v=22e3ab60",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e41_22e3ab60_20261213.png?v=22e3ab60",
             "width": 1600,
             "height": 1200
           }
@@ -693,7 +693,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f7e_af126793_20261212.png?v=af126793",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f7e_af126793_20261213.png?v=af126793",
             "width": 1600,
             "height": 1200
           }
@@ -765,7 +765,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f96_3fcdd342_20261212.png?v=3fcdd342",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f96_3fcdd342_20261213.png?v=3fcdd342",
             "width": 1600,
             "height": 1200
           }
@@ -837,7 +837,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f86_51577528_20261212.png?v=51577528",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017f86_51577528_20261213.png?v=51577528",
             "width": 1600,
             "height": 1200
           }
@@ -909,7 +909,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017fa7_e31797ed_20261212.png?v=e31797ed",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017fa7_e31797ed_20261213.png?v=e31797ed",
             "width": 1600,
             "height": 1200
           }
@@ -981,7 +981,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017fc0_1b361d2e_20261212.png?v=1b361d2e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543524d46db870017fc0_1b361d2e_20261213.png?v=1b361d2e",
             "width": 1600,
             "height": 1200
           }
@@ -1053,7 +1053,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a851_c6fdb9b7_20261212.png?v=c6fdb9b7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a851_c6fdb9b7_20261213.png?v=c6fdb9b7",
             "width": 1600,
             "height": 1200
           }
@@ -1125,7 +1125,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a845_c202fe42_20261212.png?v=c202fe42",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a845_c202fe42_20261213.png?v=c202fe42",
             "width": 1600,
             "height": 1200
           }
@@ -1197,7 +1197,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a8c9_5df8ab68_20261212.png?v=5df8ab68",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a8c9_5df8ab68_20261213.png?v=5df8ab68",
             "width": 1600,
             "height": 1200
           }
@@ -1269,7 +1269,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a8c0_99f3374a_20261212.png?v=99f3374a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a8c0_99f3374a_20261213.png?v=99f3374a",
             "width": 1600,
             "height": 1200
           }
@@ -1341,7 +1341,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a8ef_40eeb692_20261212.png?v=40eeb692",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a8ef_40eeb692_20261213.png?v=40eeb692",
             "width": 1600,
             "height": 1200
           }
@@ -1413,7 +1413,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a945_ec69c665_20261212.png?v=ec69c665",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a945_ec69c665_20261213.png?v=ec69c665",
             "width": 1600,
             "height": 1200
           }
@@ -1485,7 +1485,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8e8f65527268f9cce653_bcf89717_20261212.png?v=bcf89717",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8e8f65527268f9cce653_bcf89717_20261213.png?v=bcf89717",
             "width": 1600,
             "height": 1200
           }
@@ -1557,223 +1557,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a976_a7087ea5_20261212.png?v=a7087ea5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-5e5c1e60d2",
-          "name": "Arsenal vs AFC Bournemouth | 21:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5e5c1e60d2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5e5c1e60d2",
-                  "name": "Arsenal vs AFC Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-5e5c1e60d2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-83c44432f3",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996000_hd/1796996000_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Arsenal",
-            "team_b": "AFC Bournemouth",
-            "logo_a": "https://images.keovip88.net/images/teams/arsenal.png",
-            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9a9f5_c9b4605b_20261212.png?v=c9b4605b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9d31e3e865",
-          "name": "Sunderland vs Nottingham Forest | 21:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9d31e3e865",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9d31e3e865",
-                  "name": "Sunderland vs Nottingham Forest",
-                  "streams": [
-                    {
-                      "id": "st-9d31e3e865",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6daa76d399",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996035_hd/1796996035_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Sunderland",
-            "team_b": "Nottingham Forest",
-            "logo_a": "https://images.keovip88.net/images/teams/sunderland-afc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nottingham-forest.png",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0723_9ba222f8_20261212.png?v=9ba222f8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-6716efeddf",
-          "name": "Brighton   Hove Albion vs Everton | 21:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6716efeddf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6716efeddf",
-                  "name": "Brighton   Hove Albion vs Everton",
-                  "streams": [
-                    {
-                      "id": "st-6716efeddf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1e7c366d0c",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996058_hd/1796996058_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Brighton   Hove Albion",
-            "team_b": "Everton",
-            "logo_a": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
-            "logo_b": "https://images.keovip88.net/images/teams/everton.png",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9a9f9_b1d44ecb_20261212.png?v=b1d44ecb",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a976_a7087ea5_20261213.png?v=a7087ea5",
             "width": 1600,
             "height": 1200
           }
@@ -1845,7 +1629,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aa00_5345e265_20261212.png?v=5345e265",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aa00_5345e265_20261213.png?v=5345e265",
             "width": 1600,
             "height": 1200
           }
@@ -1917,7 +1701,223 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aa0a_6bd575fa_20261212.png?v=6bd575fa",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aa0a_6bd575fa_20261213.png?v=6bd575fa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-5e5c1e60d2",
+          "name": "Arsenal vs AFC Bournemouth | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5e5c1e60d2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5e5c1e60d2",
+                  "name": "Arsenal vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-5e5c1e60d2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-83c44432f3",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996000_hd/1796996000_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Arsenal",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://images.keovip88.net/images/teams/arsenal.png",
+            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9a9f5_c9b4605b_20261213.png?v=c9b4605b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-9d31e3e865",
+          "name": "Sunderland vs Nottingham Forest | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9d31e3e865",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9d31e3e865",
+                  "name": "Sunderland vs Nottingham Forest",
+                  "streams": [
+                    {
+                      "id": "st-9d31e3e865",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6daa76d399",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996035_hd/1796996035_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Sunderland",
+            "team_b": "Nottingham Forest",
+            "logo_a": "https://images.keovip88.net/images/teams/sunderland-afc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/nottingham-forest.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0723_9ba222f8_20261213.png?v=9ba222f8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6716efeddf",
+          "name": "Brighton   Hove Albion vs Everton | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6716efeddf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6716efeddf",
+                  "name": "Brighton   Hove Albion vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-6716efeddf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1e7c366d0c",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996058_hd/1796996058_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Brighton   Hove Albion",
+            "team_b": "Everton",
+            "logo_a": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
+            "logo_b": "https://images.keovip88.net/images/teams/everton.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9a9f9_b1d44ecb_20261213.png?v=b1d44ecb",
             "width": 1600,
             "height": 1200
           }
@@ -1989,7 +1989,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aaa5_57e44ba7_20261212.png?v=57e44ba7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aaa5_57e44ba7_20261213.png?v=57e44ba7",
             "width": 1600,
             "height": 1200
           }
@@ -2061,7 +2061,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5aa65527268f9e9ac0d_da705ec1_20261212.png?v=da705ec1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5aa65527268f9e9ac0d_da705ec1_20261213.png?v=da705ec1",
             "width": 1600,
             "height": 1200
           }
@@ -2142,7 +2142,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21109270_d31aa5ee_20261212.png?v=d31aa5ee",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21109270_d31aa5ee_20261213.png?v=d31aa5ee",
             "width": 1600,
             "height": 1200
           }
@@ -2214,7 +2214,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23473478_17d2f556_20261212.png?v=17d2f556",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23473478_17d2f556_20261213.png?v=17d2f556",
             "width": 1600,
             "height": 1200
           }
@@ -2286,7 +2286,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21473476_4185a42d_20261212.png?v=4185a42d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21473476_4185a42d_20261213.png?v=4185a42d",
             "width": 1600,
             "height": 1200
           }
@@ -2358,7 +2358,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22473477_86c6b802_20261212.png?v=86c6b802",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22473477_86c6b802_20261213.png?v=86c6b802",
             "width": 1600,
             "height": 1200
           }
@@ -2439,7 +2439,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/xs04bmqb9crq_bc939885_20261212.png?v=bc939885",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/xs04bmqb9crq_bc939885_20261213.png?v=bc939885",
             "width": 1600,
             "height": 1200
           }
@@ -2511,7 +2511,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/od6hf1e3xe4h_0a15fa29_20261212.png?v=0a15fa29",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/od6hf1e3xe4h_0a15fa29_20261213.png?v=0a15fa29",
             "width": 1600,
             "height": 1200
           }
@@ -2592,7 +2592,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jfx5q2uzk2cf_8d7d2543_20261212.png?v=8d7d2543",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jfx5q2uzk2cf_8d7d2543_20261213.png?v=8d7d2543",
             "width": 1600,
             "height": 1200
           }
@@ -2664,7 +2664,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pmlo37347lyt_b8d2bcd6_20261212.png?v=b8d2bcd6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pmlo37347lyt_b8d2bcd6_20261213.png?v=b8d2bcd6",
             "width": 1600,
             "height": 1200
           }
@@ -2745,7 +2745,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ktop1spe662d_99cf373a_20261212.png?v=99cf373a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ktop1spe662d_99cf373a_20261213.png?v=99cf373a",
             "width": 1600,
             "height": 1200
           }
@@ -2817,7 +2817,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wowkzgb0dfjs_3bcc6f40_20261212.png?v=3bcc6f40",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wowkzgb0dfjs_3bcc6f40_20261213.png?v=3bcc6f40",
             "width": 1600,
             "height": 1200
           }
@@ -2826,11 +2826,83 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật",
+      "name": "🥊 Võ Thuật (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-ca3a6d015e",
+          "name": "Dmitry Bivol vs Callum Smith | 00:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ca3a6d015e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ca3a6d015e",
+                  "name": "Dmitry Bivol vs Callum Smith",
+                  "streams": [
+                    {
+                      "id": "st-ca3a6d015e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bd274f3e1f",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796928737_hd/1796928737_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Unified World Light Heavyweight Championship",
+            "team_a": "Dmitry Bivol",
+            "team_b": "Callum Smith",
+            "logo_a": "https://static.flashscore.com/res/image/data/SAPRQCDa-WUEcEaQJ.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0OJhD0dM-ADPvQ3zb.png",
+            "time": "00:00:00",
+            "date": "13/12",
+            "blv": "Cú",
+            "is_live": true,
+            "cate_type": "vothuat"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/oswek3hic9au_0c7d5269_20261213.png?v=0c7d5269",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-401b6f9bf0",
           "name": "Oliveira vs Lopes | 05:00 13/12",
@@ -2898,7 +2970,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/65e0w31nkay7_3b2009fa_20261212.png?v=3b2009fa",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/65e0w31nkay7_3b2009fa_20261213.png?v=3b2009fa",
             "width": 1600,
             "height": 1200
           }
@@ -2970,7 +3042,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kebvv04r5l38_5b67a68c_20261212.png?v=5b67a68c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kebvv04r5l38_5b67a68c_20261213.png?v=5b67a68c",
             "width": 1600,
             "height": 1200
           }
@@ -3042,7 +3114,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fnf6r1z1inuu_e6f671e3_20261212.png?v=e6f671e3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fnf6r1z1inuu_e6f671e3_20261213.png?v=e6f671e3",
             "width": 1600,
             "height": 1200
           }
@@ -3114,7 +3186,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/84csl6bvqyyt_638d7709_20261212.png?v=638d7709",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/84csl6bvqyyt_638d7709_20261213.png?v=638d7709",
             "width": 1600,
             "height": 1200
           }
@@ -3186,7 +3258,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/os06jmwfa8kz_6766d1a9_20261212.png?v=6766d1a9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/os06jmwfa8kz_6766d1a9_20261213.png?v=6766d1a9",
             "width": 1600,
             "height": 1200
           }
@@ -3267,7 +3339,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/z2a7mww4a7hb_43676de6_20261212.png?v=43676de6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/z2a7mww4a7hb_43676de6_20261213.png?v=43676de6",
             "width": 1600,
             "height": 1200
           }
@@ -3348,7 +3420,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vxvw9x82ysxt_712cde8b_20261212.png?v=712cde8b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vxvw9x82ysxt_712cde8b_20261213.png?v=712cde8b",
             "width": 1600,
             "height": 1200
           }
