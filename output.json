@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-fa4ed05f4e",
-          "name": "Hải Phòng vs TDTT Bac Ninh | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fa4ed05f4e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fa4ed05f4e",
-                  "name": "Hải Phòng vs TDTT Bac Ninh",
-                  "streams": [
-                    {
-                      "id": "st-fa4ed05f4e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f6e39c31de",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995023_hd/1796995023_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Hải Phòng",
-            "team_b": "TDTT Bac Ninh",
-            "logo_a": "https://images.keovip88.net/images/teams/hai-phong.png",
-            "logo_b": "https://images.keovip88.net/images/teams/tdtt-bac-ninh.PNG",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164005_0731e461_20261212.png?v=0731e461",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0353cba0d9",
           "name": "Hồng Lĩnh Hà Tĩnh vs SHB Đà Nẵng | 18:00 12/12",
@@ -156,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164011_20441887_20261212.png?v=20441887",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7c1801b5d1",
-          "name": "Đồng Nai FC vs Ninh Bình FC | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7c1801b5d1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7c1801b5d1",
-                  "name": "Đồng Nai FC vs Ninh Bình FC",
-                  "streams": [
-                    {
-                      "id": "st-7c1801b5d1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d1dd4a7bec",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995127_hd/1796995127_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Đồng Nai FC",
-            "team_b": "Ninh Bình FC",
-            "logo_a": "https://images.keovip88.net/images/teams/truong-tuoi-dong-nai.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ninh-binh-fc.png",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "Hứa",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164016_68aac954_20261212.png?v=68aac954",
             "width": 1600,
             "height": 1200
           }
@@ -2206,6 +2062,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a945_ec69c665_20261212.png?v=ec69c665",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-4314c1a4b8",
+          "name": "Atletico Madrid vs Valencia | 20:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4314c1a4b8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4314c1a4b8",
+                  "name": "Atletico Madrid vs Valencia",
+                  "streams": [
+                    {
+                      "id": "st-4314c1a4b8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-988d77cb44",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995965_hd/1796995965_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Atletico Madrid",
+            "team_b": "Valencia",
+            "logo_a": "https://images.keovip88.net/images/teams/atletico-madrid.png",
+            "logo_b": "https://images.keovip88.net/images/teams/valencia.png",
+            "time": "20:00:00",
+            "date": "13/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a976_a7087ea5_20261212.png?v=a7087ea5",
             "width": 1600,
             "height": 1200
           }
