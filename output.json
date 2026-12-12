@@ -2889,7 +2889,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2902,10 +2902,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2954,7 +2954,7 @@
             "time": "16:00:00",
             "date": "12/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -3861,83 +3861,11 @@
     },
     {
       "id": "cate_bongban",
-      "name": "🏓 Bóng Bàn (1 LIVE)",
+      "name": "🏓 Bóng Bàn",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1a735ef0da",
-          "name": "WTT Finals 2026 vs Day 4 Session 07 | 10:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1a735ef0da",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1a735ef0da",
-                  "name": "WTT Finals 2026 vs Day 4 Session 07",
-                  "streams": [
-                    {
-                      "id": "st-1a735ef0da",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7005a3e36e",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007437_hd/1797007437_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "WTT Finals 2026",
-            "team_a": "WTT Finals 2026",
-            "team_b": "Day 4 Session 07",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNo_h9xOiW23E75l2FH7XQxlx1uwMpnNbjqWwjJSgE6g&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNsb5RP0VvRbO2t5P4YF8NlRfCiyUGj0yTgDoHGo04_Q&s=10",
-            "time": "10:00:00",
-            "date": "12/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "bongban"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/c69y6j5j3h9f_ecd49915_20261212.png?v=ecd49915",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d42e693b3c",
           "name": "Day 4 Session 08 vs Day 4 Session 08 | 17:00 12/12",
