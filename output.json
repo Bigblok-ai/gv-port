@@ -3779,83 +3779,11 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "name": "🥊 Võ Thuật",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-9e5226011b",
-          "name": "Tyson Fury vs Anthony Joshua | 04:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9e5226011b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9e5226011b",
-                  "name": "Tyson Fury vs Anthony Joshua",
-                  "streams": [
-                    {
-                      "id": "st-9e5226011b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8a434f7b8e",
-                          "name": "Riko + Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796927714_hd/1796927714_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Battle of Britain",
-            "team_a": "Tyson Fury",
-            "team_b": "Anthony Joshua",
-            "logo_a": "https://static.flashscore.com/res/image/data/6aMr5nil-vunUNmqs.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/x2s3CNGG-4lMoWQgi.png",
-            "time": "04:00:00",
-            "date": "12/12",
-            "blv": "Riko + Cầy",
-            "is_live": true,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/q0ylhc4c0lk3_1c620113_20261212.png?v=1c620113",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-e9dac372b3",
           "name": "BKFC 97: Henry vs Collard vs BKFC 97: Henry vs Collard | 08:00 12/12",
