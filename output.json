@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -233,6 +233,78 @@
           }
         },
         {
+          "id": "gv-1a38a65ac2",
+          "name": "Al-Ettifaq vs Al-Hazm | 21:25 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1a38a65ac2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1a38a65ac2",
+                  "name": "Al-Ettifaq vs Al-Hazm",
+                  "streams": [
+                    {
+                      "id": "st-1a38a65ac2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-26a9a77f5c",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995286_hd/1796995286_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Ả Rập Xê Út",
+            "team_a": "Al-Ettifaq",
+            "team_b": "Al-Hazm",
+            "logo_a": "https://images.keovip88.net/images/teams/al-ettifaq.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-hazm.png",
+            "time": "21:25:00",
+            "date": "12/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077cea0_954210fb_20261212.png?v=954210fb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-e719c93020",
           "name": "Koln vs RB Leipzig | 21:30 12/12",
           "type": "single",
@@ -305,38 +377,38 @@
           }
         },
         {
-          "id": "gv-1a38a65ac2",
-          "name": "Al-Ettifaq vs Al-Hazm | 21:25 12/12",
+          "id": "gv-9a7206231b",
+          "name": "Villarreal vs Rayo Vallecano | 22:15 12/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-1a38a65ac2",
+              "id": "src-9a7206231b",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-1a38a65ac2",
-                  "name": "Al-Ettifaq vs Al-Hazm",
+                  "id": "ct-9a7206231b",
+                  "name": "Villarreal vs Rayo Vallecano",
                   "streams": [
                     {
-                      "id": "st-1a38a65ac2",
+                      "id": "st-9a7206231b",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-26a9a77f5c",
-                          "name": "Fin",
+                          "id": "lnk-11b110469c",
+                          "name": "Mason",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995286_hd/1796995286_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995545_hd/1796995545_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -356,22 +428,22 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al-Ettifaq",
-            "team_b": "Al-Hazm",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ettifaq.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-hazm.png",
-            "time": "21:25:00",
+            "league": "La Liga",
+            "team_a": "Villarreal",
+            "team_b": "Rayo Vallecano",
+            "logo_a": "https://images.keovip88.net/images/teams/villarreal.png",
+            "logo_b": "https://images.keovip88.net/images/teams/rayo-vallecano.png",
+            "time": "22:15:00",
             "date": "12/12",
-            "blv": "Fin",
-            "is_live": false,
+            "blv": "Mason",
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6afe3c4724d46db87077cea0_954210fb_20261212.png?v=954210fb",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c624d46db8701647c4_9720dae2_20261212.png?v=9720dae2",
             "width": 1600,
             "height": 1200
           }
@@ -588,78 +660,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c424d46db87016447c_27bb31aa_20261212.png?v=27bb31aa",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9a7206231b",
-          "name": "Villarreal vs Rayo Vallecano | 22:15 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9a7206231b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9a7206231b",
-                  "name": "Villarreal vs Rayo Vallecano",
-                  "streams": [
-                    {
-                      "id": "st-9a7206231b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-11b110469c",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995545_hd/1796995545_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Villarreal",
-            "team_b": "Rayo Vallecano",
-            "logo_a": "https://images.keovip88.net/images/teams/villarreal.png",
-            "logo_b": "https://images.keovip88.net/images/teams/rayo-vallecano.png",
-            "time": "22:15:00",
-            "date": "12/12",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c624d46db8701647c4_9720dae2_20261212.png?v=9720dae2",
             "width": 1600,
             "height": 1200
           }
@@ -2062,6 +2062,366 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a976_a7087ea5_20261212.png?v=a7087ea5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0949f53c88",
+          "name": "Inter Milan vs Torino | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0949f53c88",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0949f53c88",
+                  "name": "Inter Milan vs Torino",
+                  "streams": [
+                    {
+                      "id": "st-0949f53c88",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6702a398ca",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996169_hd/1796996169_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Inter Milan",
+            "team_b": "Torino",
+            "logo_a": "https://images.keovip88.net/images/teams/inter-milan.png",
+            "logo_b": "https://images.keovip88.net/images/teams/torino.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aa00_5345e265_20261212.png?v=5345e265",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-5e5c1e60d2",
+          "name": "Arsenal vs AFC Bournemouth | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5e5c1e60d2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5e5c1e60d2",
+                  "name": "Arsenal vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-5e5c1e60d2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-83c44432f3",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996000_hd/1796996000_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Arsenal",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://images.keovip88.net/images/teams/arsenal.png",
+            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9a9f5_c9b4605b_20261212.png?v=c9b4605b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-9d31e3e865",
+          "name": "Sunderland vs Nottingham Forest | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9d31e3e865",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9d31e3e865",
+                  "name": "Sunderland vs Nottingham Forest",
+                  "streams": [
+                    {
+                      "id": "st-9d31e3e865",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6daa76d399",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996035_hd/1796996035_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Sunderland",
+            "team_b": "Nottingham Forest",
+            "logo_a": "https://images.keovip88.net/images/teams/sunderland-afc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/nottingham-forest.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0723_9ba222f8_20261212.png?v=9ba222f8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6716efeddf",
+          "name": "Brighton   Hove Albion vs Everton | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6716efeddf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6716efeddf",
+                  "name": "Brighton   Hove Albion vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-6716efeddf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1e7c366d0c",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996058_hd/1796996058_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Brighton   Hove Albion",
+            "team_b": "Everton",
+            "logo_a": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
+            "logo_b": "https://images.keovip88.net/images/teams/everton.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9a9f9_b1d44ecb_20261212.png?v=b1d44ecb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f5fcb87430",
+          "name": "Lorient vs Lille OSC | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f5fcb87430",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f5fcb87430",
+                  "name": "Lorient vs Lille OSC",
+                  "streams": [
+                    {
+                      "id": "st-f5fcb87430",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-515fe23879",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996192_hd/1796996192_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Lorient",
+            "team_b": "Lille OSC",
+            "logo_a": "https://images.keovip88.net/images/teams/lorient.png",
+            "logo_b": "https://images.keovip88.net/images/teams/lille.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a965527268f9e9aa0a_6bd575fa_20261212.png?v=6bd575fa",
             "width": 1600,
             "height": 1200
           }
