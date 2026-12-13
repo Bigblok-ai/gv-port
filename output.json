@@ -2169,87 +2169,6 @@
       ]
     },
     {
-      "id": "cate_bongban",
-      "name": "🏓 Bóng Bàn (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-f0aea9d975",
-          "name": "Day 5 Session 10 vs Day 5 Session 10 | 19:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f0aea9d975",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f0aea9d975",
-                  "name": "Day 5 Session 10 vs Day 5 Session 10",
-                  "streams": [
-                    {
-                      "id": "st-f0aea9d975",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9925eaeab8",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796997258_hd/1796997258_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "WTT Finals 2026",
-            "team_a": "Day 5 Session 10",
-            "team_b": "Day 5 Session 10",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
-            "time": "19:00:00",
-            "date": "13/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "bongban"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/z2a7mww4a7hb_43676de6_20261213.png?v=43676de6",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
       "id": "cate_rugby",
       "name": "🏅 Thể Thao",
       "display": "vertical",
@@ -2468,6 +2387,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/2ia7vuunraiy_3c00674b_20261213.png?v=3c00674b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ac1d5fee87",
+          "name": "Buffalo Bills vs Green Bay Packers | 08:20 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ac1d5fee87",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ac1d5fee87",
+                  "name": "Buffalo Bills vs Green Bay Packers",
+                  "streams": [
+                    {
+                      "id": "st-ac1d5fee87",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c13b712a13",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797180308_hd/1797180308_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Buffalo Bills",
+            "team_b": "Green Bay Packers",
+            "logo_a": "https://static.flashscore.com/res/image/data/WxLvPwFa-KIDlwIzm.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/hpgNlTf5-AinqGEaT.png",
+            "time": "08:20:00",
+            "date": "14/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lpz8m0vadthl_7c4e1560_20261213.png?v=7c4e1560",
             "width": 1600,
             "height": 1200
           }
