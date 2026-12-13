@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-3b0698d303",
-          "name": "Thanh Hóa vs TP Hồ Chí Minh | 17:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3b0698d303",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3b0698d303",
-                  "name": "Thanh Hóa vs TP Hồ Chí Minh",
-                  "streams": [
-                    {
-                      "id": "st-3b0698d303",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ada18c95d3",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995750_hd/1796995750_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Thanh Hóa",
-            "team_b": "TP Hồ Chí Minh",
-            "logo_a": "https://static.flashscore.com/res/image/data/jkzICadM-bRJembjh.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Cf2X2OAr-pnSvBhcE.png",
-            "time": "17:00:00",
-            "date": "13/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a851_db618257_20261213.png?v=db618257",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-53d0818662",
-          "name": "TP Hồ Chí Minh vs Đồng Tâm Long An | 17:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-53d0818662",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-53d0818662",
-                  "name": "TP Hồ Chí Minh vs Đồng Tâm Long An",
-                  "streams": [
-                    {
-                      "id": "st-53d0818662",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bc29550387",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995778_hd/1796995778_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Việt Nam",
-            "team_a": "TP Hồ Chí Minh",
-            "team_b": "Đồng Tâm Long An",
-            "logo_a": "https://static.flashscore.com/res/image/data/OWRRnYGG-xrxpVxK6.png",
-            "logo_b": "https://images.keovip88.net/images/teams/dong-tam-long-an.png",
-            "time": "17:00:00",
-            "date": "13/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a845_c72bb8f7_20261213.png?v=c72bb8f7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bbadfcff60",
           "name": "Thai Nguyen vs Khánh Hòa | 18:00 13/12",
@@ -1097,6 +953,150 @@
           }
         },
         {
+          "id": "gv-8d467e7000",
+          "name": "Tây Ban Nha U17 vs Ý U17 | 23:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d467e7000",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8d467e7000",
+                  "name": "Tây Ban Nha U17 vs Ý U17",
+                  "streams": [
+                    {
+                      "id": "st-8d467e7000",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-de277fe798",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797163043_hd/1797163043_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "World Cup U17",
+            "team_a": "Tây Ban Nha U17",
+            "team_b": "Ý U17",
+            "logo_a": "https://images.keovip88.net/images/teams/spain-u17.png",
+            "logo_b": "https://images.keovip88.net/images/teams/italy-u17.png",
+            "time": "23:00:00",
+            "date": "13/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8e9765527268f9ccf09e_4db00b33_20261213.png?v=4db00b33",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-aa424b75bc",
+          "name": "Stade Rennais FC vs AS Monaco | 23:15 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aa424b75bc",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-aa424b75bc",
+                  "name": "Stade Rennais FC vs AS Monaco",
+                  "streams": [
+                    {
+                      "id": "st-aa424b75bc",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-21cad8075e",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797163075_hd/1797163075_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Stade Rennais FC",
+            "team_b": "AS Monaco",
+            "logo_a": "https://images.keovip88.net/images/teams/rennes.png",
+            "logo_b": "https://images.keovip88.net/images/teams/monaco.png",
+            "time": "23:15:00",
+            "date": "13/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5ac65527268f9e9adf0_b03a775d_20261213.png?v=b03a775d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-8631eb6b92",
           "name": "Coventry vs Aston Villa | 23:30 13/12",
           "type": "single",
@@ -1169,6 +1169,150 @@
           }
         },
         {
+          "id": "gv-4124cbf675",
+          "name": "Hoffenheim vs Bayern Munich | 23:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4124cbf675",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4124cbf675",
+                  "name": "Hoffenheim vs Bayern Munich",
+                  "streams": [
+                    {
+                      "id": "st-4124cbf675",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-06633e5cb8",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797163107_hd/1797163107_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Hoffenheim",
+            "team_b": "Bayern Munich",
+            "logo_a": "https://images.keovip88.net/images/teams/tsg-hoffenheim.png",
+            "logo_b": "https://images.keovip88.net/images/teams/bayern-munchen.png",
+            "time": "23:30:00",
+            "date": "13/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5ac65527268f9e9ae00_6f7be6a6_20261213.png?v=6f7be6a6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1dac64e4a2",
+          "name": "Parma vs Fiorentina | 00:00 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1dac64e4a2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1dac64e4a2",
+                  "name": "Parma vs Fiorentina",
+                  "streams": [
+                    {
+                      "id": "st-1dac64e4a2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3479ecfe02",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797163156_hd/1797163156_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Parma",
+            "team_b": "Fiorentina",
+            "logo_a": "https://images.keovip88.net/images/teams/parma.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fiorentina.png",
+            "time": "00:00:00",
+            "date": "14/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5ad65527268f9e9ae3b_f699c144_20261213.png?v=f699c144",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-ddf34a35ed",
           "name": "Real Sociedad vs Getafe | 00:30 14/12",
           "type": "single",
@@ -1236,6 +1380,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5af65527268f9e9b013_20b327c3_20261213.png?v=20b327c3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a57025d0ef",
+          "name": "KV Mechelen vs Saint Gilloise | 00:30 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a57025d0ef",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a57025d0ef",
+                  "name": "KV Mechelen vs Saint Gilloise",
+                  "streams": [
+                    {
+                      "id": "st-a57025d0ef",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ac82d93c34",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797163192_hd/1797163192_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bỉ",
+            "team_a": "KV Mechelen",
+            "team_b": "Saint Gilloise",
+            "logo_a": "https://images.keovip88.net/images/teams/mechelen.png",
+            "logo_b": "https://images.keovip88.net/images/teams/saint-gilloise.png",
+            "time": "00:30:00",
+            "date": "14/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5af65527268f9e9b01f_21242ba7_20261213.png?v=21242ba7",
             "width": 1600,
             "height": 1200
           }
@@ -1558,83 +1774,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0b3babce41",
-          "name": "Kuzey Boru Genclik Nữ vs Fenerbahce Nữ | 17:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0b3babce41",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0b3babce41",
-                  "name": "Kuzey Boru Genclik Nữ vs Fenerbahce Nữ",
-                  "streams": [
-                    {
-                      "id": "st-0b3babce41",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5bd35588ca",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996641_hd/1796996641_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkey Sultanlar Ligi Nữ",
-            "team_a": "Kuzey Boru Genclik Nữ",
-            "team_b": "Fenerbahce Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/lKSlNof5-GdX8fNqC.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/2NnRTQjl-llnQ8REs.png",
-            "time": "17:00:00",
-            "date": "13/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jfx5q2uzk2cf_8d7d2543_20261213.png?v=8d7d2543",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0739e3c2c8",
           "name": "Verona vs Padova | 22:00 13/12",
@@ -1856,87 +2000,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wowkzgb0dfjs_3bcc6f40_20261213.png?v=3bcc6f40",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_caulong",
-      "name": "🏸 Cầu Lông (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-b653d5debf",
-          "name": "HSBC BWF vs World Tour Finals 2026 | 13:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b653d5debf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b653d5debf",
-                  "name": "HSBC BWF vs World Tour Finals 2026",
-                  "streams": [
-                    {
-                      "id": "st-b653d5debf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-21957aa105",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797097144_hd/1797097144_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chung Kết Cầu lông",
-            "team_a": "HSBC BWF",
-            "team_b": "World Tour Finals 2026",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr7dEDZtHWHVJVEUdA3omPE-RzK2bHjtwllnvBZtICo2VRidr79PJ20oc&s=10",
-            "logo_b": "https://imgs.search.brave.com/bij-s5xUf4475Dvbo6UUopNc4YVPTFpscHseR9XDXPI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5zcG9ydG5ldC52/bi9id2YvdG10X2xv/Z28vQTdGNzlEMjMt/RDcwQi00MDYyLTk2/MjktRTBERDJCMUE5/NjhELnBuZw",
-            "time": "13:00:00",
-            "date": "13/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "caulong"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/upo50t46ruit_71a35421_20261213.png?v=71a35421",
             "width": 1600,
             "height": 1200
           }
