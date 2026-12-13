@@ -11,116 +11,44 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-1050b2abc6",
-          "name": "Avispa Fukuoka vs FC Tokyo | 13:00 13/12",
+          "id": "gv-f8e659495a",
+          "name": "Malut United vs PSM Makassar | 15:30 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-1050b2abc6",
+              "id": "src-f8e659495a",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-1050b2abc6",
-                  "name": "Avispa Fukuoka vs FC Tokyo",
+                  "id": "ct-f8e659495a",
+                  "name": "Malut United vs PSM Makassar",
                   "streams": [
                     {
-                      "id": "st-1050b2abc6",
+                      "id": "st-f8e659495a",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-5b6ad57d2e",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096606_hd/1797096606_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Avispa Fukuoka",
-            "team_b": "FC Tokyo",
-            "logo_a": "https://images.keovip88.net/images/teams/avispa-fukuoka.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-tokyo.png",
-            "time": "13:00:00",
-            "date": "13/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a7e4_5b153bb8_20261213.png?v=5b153bb8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7d65cff2c1",
-          "name": "Nagoya Grampus Eight vs Mito Hollyhock | 13:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d65cff2c1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7d65cff2c1",
-                  "name": "Nagoya Grampus Eight vs Mito Hollyhock",
-                  "streams": [
-                    {
-                      "id": "st-7d65cff2c1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1d8283f6b1",
+                          "id": "lnk-89ada418dc",
                           "name": "Hấu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096631_hd/1797096631_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797148687_hd/1797148687_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -140,94 +68,22 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Nagoya Grampus Eight",
-            "team_b": "Mito Hollyhock",
-            "logo_a": "https://images.keovip88.net/images/teams/nagoya-grampus.png",
-            "logo_b": "https://images.keovip88.net/images/teams/mito-hollyhock.png",
-            "time": "13:00:00",
+            "league": "VĐQG Indonesia",
+            "team_a": "Malut United",
+            "team_b": "PSM Makassar",
+            "logo_a": "https://images.keovip88.net/images/teams/malut-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/psm-makassar.png",
+            "time": "15:30:00",
             "date": "13/12",
             "blv": "Hấu",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a7e9_5db9f254_20261213.png?v=5db9f254",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-75f7dca446",
-          "name": "Urawa Red Diamonds vs Kawasaki Frontale | 13:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-75f7dca446",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-75f7dca446",
-                  "name": "Urawa Red Diamonds vs Kawasaki Frontale",
-                  "streams": [
-                    {
-                      "id": "st-75f7dca446",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4edd91530c",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096655_hd/1797096655_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Urawa Red Diamonds",
-            "team_b": "Kawasaki Frontale",
-            "logo_a": "https://images.keovip88.net/images/teams/urawa-red-diamonds.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kawasaki-frontale.png",
-            "time": "13:00:00",
-            "date": "13/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a7ed_1a91f805_20261213.png?v=1a91f805",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a765527268f9e9a835_9503e8e6_20261213.png?v=9503e8e6",
             "width": 1600,
             "height": 1200
           }
