@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0058d9c3f4",
-          "name": "Yokohama F Marinos vs V-Varen Nagasaki | 11:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0058d9c3f4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0058d9c3f4",
-                  "name": "Yokohama F Marinos vs V-Varen Nagasaki",
-                  "streams": [
-                    {
-                      "id": "st-0058d9c3f4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-641e251b00",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096518_hd/1797096518_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Yokohama F Marinos",
-            "team_b": "V-Varen Nagasaki",
-            "logo_a": "https://images.keovip88.net/images/teams/yokohama-marinos.png",
-            "logo_b": "https://images.keovip88.net/images/teams/v-varen-nagasaki.png",
-            "time": "11:00:00",
-            "date": "13/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543624d46db870017fe6_ff7686c6_20261213.png?v=ff7686c6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f75e9b5194",
           "name": "Kyoto Sanga vs JEF United Ichihara | 12:00 13/12",
@@ -2126,7 +2054,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2139,10 +2067,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2191,7 +2119,7 @@
             "time": "13:30:00",
             "date": "13/12",
             "blv": "Mickey + Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
