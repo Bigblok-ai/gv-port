@@ -2144,83 +2144,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f9e9dd7d49",
-          "name": "Kansas City Chiefs vs Cincinnati Bengals | 01:00 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f9e9dd7d49",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f9e9dd7d49",
-                  "name": "Kansas City Chiefs vs Cincinnati Bengals",
-                  "streams": [
-                    {
-                      "id": "st-f9e9dd7d49",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9ba38d988b",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797163850_hd/1797163850_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Kansas City Chiefs",
-            "team_b": "Cincinnati Bengals",
-            "logo_a": "https://static.flashscore.com/res/image/data/0ly3wzFG-8KiTm088.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/KI7ZD8ZA-IqzC8wpd.png",
-            "time": "01:00:00",
-            "date": "14/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/zig4rl5es7sy_cfb228c3_20261214.png?v=cfb228c3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-98e4201fbf",
           "name": "Tampa Bay Lightning vs St.Louis Blues | 08:00 14/12",
