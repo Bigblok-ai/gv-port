@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e1e326b6fb",
-          "name": "Persib Bandung vs PSS Sleman | 19:00 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e1e326b6fb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e1e326b6fb",
-                  "name": "Persib Bandung vs PSS Sleman",
-                  "streams": [
-                    {
-                      "id": "st-e1e326b6fb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d742692bde",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797247962_hd/1797247962_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Persib Bandung",
-            "team_b": "PSS Sleman",
-            "logo_a": "https://images.keovip88.net/images/teams/persib-bandung.png",
-            "logo_b": "https://images.keovip88.net/images/teams/pss-sleman.png",
-            "time": "19:00:00",
-            "date": "14/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5b065527268f9e9b0cb_91ed5b07_20261214.png?v=91ed5b07",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-11a7d8017f",
           "name": "Al Kuwait vs Al Fahaheel | 21:20 14/12",
