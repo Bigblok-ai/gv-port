@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5b065527268f9e9b0cb_91ed5b07_20261214.png?v=91ed5b07",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-73786bccc1",
-          "name": "Vianense vs Mafra | 21:00 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-73786bccc1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-73786bccc1",
-                  "name": "Vianense vs Mafra",
-                  "streams": [
-                    {
-                      "id": "st-73786bccc1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-af573b63b7",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797229340_hd/1797229340_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp quốc gia Bồ Đào Nha",
-            "team_a": "Vianense",
-            "team_b": "Mafra",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVL0TB3uVPdgXGosQ63UYY8bakGw6vTV4N7aDb9fpMYg&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF9TaBpiYTwvYV8vgwWGUouhMmvKc_m33TjYPL4BREDQ&s=10",
-            "time": "21:00:00",
-            "date": "14/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ydgomhrzo9df_a70de0a2_20261214.png?v=a70de0a2",
             "width": 1600,
             "height": 1200
           }
@@ -812,83 +740,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-8ec34f2eec",
-          "name": "Suzhou Dragons Kentier vs Zhejiang Golden Bulls | 18:35 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8ec34f2eec",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-8ec34f2eec",
-                  "name": "Suzhou Dragons Kentier vs Zhejiang Golden Bulls",
-                  "streams": [
-                    {
-                      "id": "st-8ec34f2eec",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b0f6463cff",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797228535_hd/1797228535_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Suzhou Dragons Kentier",
-            "team_b": "Zhejiang Golden Bulls",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
-            "time": "18:35:00",
-            "date": "14/12",
-            "blv": "Cầy",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24473479_296ffc3a_20261214.png?v=296ffc3a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-69f34db628",
           "name": "Guangzhou Loong Lions vs Beijing Royal Fighters | 18:35 14/12",
