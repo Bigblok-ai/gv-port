@@ -1540,6 +1540,168 @@
       ]
     },
     {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-51cb7265f1",
+          "name": "Galatasaray Nữ vs Voluntari Nữ | 23:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-51cb7265f1",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-51cb7265f1",
+                  "name": "Galatasaray Nữ vs Voluntari Nữ",
+                  "streams": [
+                    {
+                      "id": "st-51cb7265f1",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7e3915228a",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213581_hd/1797213581_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkey Sultanlar Ligi Nữ",
+            "team_a": "Galatasaray Nữ",
+            "team_b": "Voluntari Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/x417hkDa-GdosgdYA.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/vsoBcLAr-hOHEEr9G.png",
+            "time": "23:00:00",
+            "date": "15/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3907bn8i7ahe_7dcdaab0_20261214.png?v=7dcdaab0",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_esport",
+      "name": "🎮 Esport",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-06b0defa90",
+          "name": "WPT World Championship vs Main Event  Day 3 | 06:30 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-06b0defa90",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-06b0defa90",
+                  "name": "WPT World Championship vs Main Event  Day 3",
+                  "streams": [
+                    {
+                      "id": "st-06b0defa90",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-eb6ac4f8b5",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213471_hd/1797213471_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "WPT",
+            "team_a": "WPT World Championship",
+            "team_b": "Main Event  Day 3",
+            "logo_a": "https://preview.thenewsmarket.com/Previews/WYNN/StillAssets/1920x1080/616808.jpg",
+            "logo_b": "https://preview.thenewsmarket.com/Previews/WYNN/StillAssets/1920x1080/616808.jpg",
+            "time": "06:30:00",
+            "date": "18/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/oaq05416d8t6_101b00d3_20261214.png?v=101b00d3",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_vothuat",
       "name": "🥊 Võ Thuật",
       "display": "vertical",
@@ -2127,6 +2289,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ajw58tfdekef_e92d861a_20261214.png?v=e92d861a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f59e005020",
+          "name": "Tulsa Golden Hurricanes vs Kennesaw State Owls | 05:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f59e005020",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f59e005020",
+                  "name": "Tulsa Golden Hurricanes vs Kennesaw State Owls",
+                  "streams": [
+                    {
+                      "id": "st-f59e005020",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0e22805ee3",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213381_hd/1797213381_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NCAA - Veterans Bowl",
+            "team_a": "Tulsa Golden Hurricanes",
+            "team_b": "Kennesaw State Owls",
+            "logo_a": "https://static.flashscore.com/res/image/data/6HxCpOYA-ngkup6Oj.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/WjrCtkcM-vuOnXcMf.png",
+            "time": "05:30:00",
+            "date": "16/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gnxs9oi7rfny_8c8067ee_20261214.png?v=8c8067ee",
             "width": 1600,
             "height": 1200
           }
