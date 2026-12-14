@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-33933f32c3",
-          "name": "Atalanta vs Genoa | 00:30 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-33933f32c3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-33933f32c3",
-                  "name": "Atalanta vs Genoa",
-                  "streams": [
-                    {
-                      "id": "st-33933f32c3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fc228a1bce",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797084936_hd/1797084936_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Atalanta",
-            "team_b": "Genoa",
-            "logo_a": "https://images.keovip88.net/images/teams/atalanta.png",
-            "logo_b": "https://images.keovip88.net/images/teams/genoa.png",
-            "time": "00:30:00",
-            "date": "15/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f73865527268f99c9478_ec1b0590_20261215.png?v=ec1b0590",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2d71af4979",
           "name": "Juventus vs Monza | 02:45 15/12",
