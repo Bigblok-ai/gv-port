@@ -3961,83 +3961,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-20982a024a",
-          "name": "Ottawa Senators vs Buffalo Sabres | 02:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-20982a024a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-20982a024a",
-                  "name": "Ottawa Senators vs Buffalo Sabres",
-                  "streams": [
-                    {
-                      "id": "st-20982a024a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-55c1aa300e",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797254683_hd/1797254683_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Ottawa Senators",
-            "team_b": "Buffalo Sabres",
-            "logo_a": "https://static.flashscore.com/res/image/data/MymqJHHG-U3Fg3Bur.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4dlp19jl-UkrSKu1K.png",
-            "time": "02:00:00",
-            "date": "15/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5ikbawt4t619_1a6c29de_20261215.png?v=1a6c29de",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-5c648f2b3f",
           "name": "Pittsburgh Steelers vs Jacksonville Jaguars | 08:15 15/12",
