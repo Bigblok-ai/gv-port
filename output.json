@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-203d35fd99",
-          "name": "Al Ahli Jeddah vs Al-Ettifaq | 00:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-203d35fd99",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-203d35fd99",
-                  "name": "Al Ahli Jeddah vs Al-Ettifaq",
-                  "streams": [
-                    {
-                      "id": "st-203d35fd99",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e740edf290",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797214036_hd/1797214036_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al Ahli Jeddah",
-            "team_b": "Al-Ettifaq",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ahli-sfc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-ettifaq.png",
-            "time": "00:30:00",
-            "date": "16/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0776c424d46db870f94baf_71589f00_20261216.png?v=71589f00",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f3e1a010c1",
           "name": "Zamora CF vs Real Betis | 01:00 16/12",
