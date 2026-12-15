@@ -3151,83 +3151,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-793b70eab8",
-          "name": "QPC Winter 2026 vs QPC Winter 2026 | 20:30 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-793b70eab8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-793b70eab8",
-                  "name": "QPC Winter 2026 vs QPC Winter 2026",
-                  "streams": [
-                    {
-                      "id": "st-793b70eab8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-58e16471a8",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797340065_hd/1797340065_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "QPC",
-            "team_a": "QPC Winter 2026",
-            "team_b": "QPC Winter 2026",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTwHh7zoQ7q4w7uX7n0FnTLfDp8eouYdl68flsfWGXfA&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTwHh7zoQ7q4w7uX7n0FnTLfDp8eouYdl68flsfWGXfA&s=10",
-            "time": "20:30:00",
-            "date": "15/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3unvq0xznjhs_03708de3_20261215.png?v=03708de3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-06b0defa90",
           "name": "WPT World Championship vs Main Event  Day 3 | 06:30 18/12",
