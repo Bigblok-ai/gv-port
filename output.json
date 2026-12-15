@@ -1549,83 +1549,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f70feb055f",
-          "name": "Maccabi Tel Aviv vs Zalgiris | 00:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f70feb055f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f70feb055f",
-                  "name": "Maccabi Tel Aviv vs Zalgiris",
-                  "streams": [
-                    {
-                      "id": "st-f70feb055f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4e10df16f7",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213854_hd/1797213854_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Maccabi Tel Aviv",
-            "team_b": "Zalgiris",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/cbdb391d51668f9243488bc1cc126767.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/cf2957a0cbc4d855d7204f2154e2971f.png",
-            "time": "00:00:00",
-            "date": "16/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29603277_12a4d105_20261216.png?v=12a4d105",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c5168fd33d",
           "name": "Fenerbahce Ulker vs Hapoel Tel-Aviv | 02:15 16/12",
