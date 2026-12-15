@@ -2638,83 +2638,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-630d053efc",
-          "name": "Jakarta Bhayangkara vs Al Ahly | 23:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-630d053efc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-630d053efc",
-                  "name": "Jakarta Bhayangkara vs Al Ahly",
-                  "streams": [
-                    {
-                      "id": "st-630d053efc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7d0cd3537a",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797338120_hd/1797338120_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club World Championship",
-            "team_a": "Jakarta Bhayangkara",
-            "team_b": "Al Ahly",
-            "logo_a": "https://static.flashscore.com/res/image/data/CzDyJAhl-zLQpa6mC.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Isg87Rf5-Otu8Ur53.png",
-            "time": "23:00:00",
-            "date": "15/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/1qhz2jdxiwrd_f0f6a540_20261216.png?v=f0f6a540",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-cbddd2d26e",
           "name": "Daejeon JKJ Nữ vs Hungkuk Nữ | 17:00 16/12",
