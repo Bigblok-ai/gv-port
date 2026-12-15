@@ -901,7 +901,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1051,6 +1051,78 @@
           }
         },
         {
+          "id": "gv-4c6e61bc21",
+          "name": "QingDao Eagles vs Xinjiang Flying Tigers | 18:35 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4c6e61bc21",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4c6e61bc21",
+                  "name": "QingDao Eagles vs Xinjiang Flying Tigers",
+                  "streams": [
+                    {
+                      "id": "st-4c6e61bc21",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a733342ec",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797230301_hd/1797230301_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "QingDao Eagles",
+            "team_b": "Xinjiang Flying Tigers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
+            "time": "18:35:00",
+            "date": "15/12",
+            "blv": "Chồn",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20573476_5eab87c0_20261215.png?v=5eab87c0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-56d53ea611",
           "name": "Shenzhen Leopards vs Shandong Hi-Speed Kirin | 18:35 15/12",
           "type": "single",
@@ -1118,78 +1190,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21573477_aa9b75d1_20261215.png?v=aa9b75d1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4c6e61bc21",
-          "name": "QingDao Eagles vs Xinjiang Flying Tigers | 18:35 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4c6e61bc21",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4c6e61bc21",
-                  "name": "QingDao Eagles vs Xinjiang Flying Tigers",
-                  "streams": [
-                    {
-                      "id": "st-4c6e61bc21",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4a733342ec",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797230301_hd/1797230301_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "QingDao Eagles",
-            "team_b": "Xinjiang Flying Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
-            "time": "18:35:00",
-            "date": "15/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20573476_5eab87c0_20261215.png?v=5eab87c0",
             "width": 1600,
             "height": 1200
           }
