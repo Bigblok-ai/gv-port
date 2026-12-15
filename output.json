@@ -3241,83 +3241,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-558d635c5e",
-          "name": "Utah Mammoth vs Colorado Avalanche | 09:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-558d635c5e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-558d635c5e",
-                  "name": "Utah Mammoth vs Colorado Avalanche",
-                  "streams": [
-                    {
-                      "id": "st-558d635c5e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-10fb1587eb",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797181237_hd/1797181237_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Utah Mammoth",
-            "team_b": "Colorado Avalanche",
-            "logo_a": "https://static.flashscore.com/res/image/data/EX4MfgAr-OvWpZvXb.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/hzAqe0zB-UkrSKu1K.png",
-            "time": "09:00:00",
-            "date": "15/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hxvhxe3jycmi_a01fd2b3_20261215.png?v=a01fd2b3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-3f3e7760ca",
           "name": "Vancouver Canucks vs San Jose Sharks | 10:00 15/12",
