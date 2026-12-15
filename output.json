@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2be72c0a5b",
-          "name": "Antequera CF vs Villarreal | 03:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2be72c0a5b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2be72c0a5b",
-                  "name": "Antequera CF vs Villarreal",
-                  "streams": [
-                    {
-                      "id": "st-2be72c0a5b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c5fa786964",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797214171_hd/1797214171_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "Antequera CF",
-            "team_b": "Villarreal",
-            "logo_a": "https://images.keovip88.net/images/teams/antequera-cf.png",
-            "logo_b": "https://images.keovip88.net/images/teams/villarreal.png",
-            "time": "03:00:00",
-            "date": "16/12",
-            "blv": "Hứa",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a6678982faa9de0d6769_189d217b_20261216.png?v=189d217b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2c5961dc3e",
           "name": "FC Cartagena vs Sevilla | 03:00 16/12",
