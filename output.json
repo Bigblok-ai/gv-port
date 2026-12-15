@@ -3535,6 +3535,78 @@
           }
         },
         {
+          "id": "gv-89fc948acb",
+          "name": "Toronto Maple Leafs vs Minnesota Wild | 08:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-89fc948acb",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-89fc948acb",
+                  "name": "Toronto Maple Leafs vs Minnesota Wild",
+                  "streams": [
+                    {
+                      "id": "st-89fc948acb",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-958b638131",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797337688_hd/1797337688_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "Toronto Maple Leafs",
+            "team_b": "Minnesota Wild",
+            "logo_a": "https://static.flashscore.com/res/image/data/YNzyDZjl-xC30mm91.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/S0fUaPCa-bekdedre.png",
+            "time": "08:00:00",
+            "date": "16/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5l9u15n5mmgo_a5270441_20261215.png?v=a5270441",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-a1a13c3689",
           "name": "North Texas Mean Green vs Buffalo Bulls | 09:00 16/12",
           "type": "single",
