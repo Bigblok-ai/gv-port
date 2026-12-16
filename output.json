@@ -17,6 +17,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-8dcc147702",
+          "name": "Persija Jakarta vs Madura United | 15:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8dcc147702",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8dcc147702",
+                  "name": "Persija Jakarta vs Madura United",
+                  "streams": [
+                    {
+                      "id": "st-8dcc147702",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a00a8d1d22",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797402739_hd/1797402739_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "Persija Jakarta",
+            "team_b": "Madura United",
+            "logo_a": "https://images.keovip88.net/images/teams/persija-jakarta.png",
+            "logo_b": "https://images.keovip88.net/images/teams/madura-united.png",
+            "time": "15:30:00",
+            "date": "16/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1748b865527268f968c1d2_e931ee53_20261216.png?v=e931ee53",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-1854ec1dc0",
           "name": "Gamba Osaka vs Kashiwa Reysol | 17:00 16/12",
           "type": "single",
