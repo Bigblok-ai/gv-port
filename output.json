@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0fca4ceb7e",
-          "name": "PSG vs Sundowns | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0fca4ceb7e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0fca4ceb7e",
-                  "name": "PSG vs Sundowns",
-                  "streams": [
-                    {
-                      "id": "st-0fca4ceb7e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0443a69db7",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797419634_hd/1797419634_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA Intercontinental Cup Final ",
-            "team_a": "PSG",
-            "team_b": "Sundowns",
-            "logo_a": "https://static.flashscore.com/res/image/data/EskJufg5-A7UDDuOO.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GpwfVGYA-x2G2Q2c3.png",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3n1r7n269eba_1ec90286_20261217.png?v=1ec90286",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9f33b52b4d",
           "name": "Al-Feiha vs Al-Nassr FC | 23:00 16/12",
@@ -161,6 +89,222 @@
           }
         },
         {
+          "id": "gv-0fca4ceb7e",
+          "name": "PSG vs Sundowns | 23:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0fca4ceb7e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0fca4ceb7e",
+                  "name": "PSG vs Sundowns",
+                  "streams": [
+                    {
+                      "id": "st-0fca4ceb7e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0443a69db7",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797419634_hd/1797419634_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA Intercontinental Cup Final ",
+            "team_a": "PSG",
+            "team_b": "Sundowns",
+            "logo_a": "https://static.flashscore.com/res/image/data/EskJufg5-A7UDDuOO.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/GpwfVGYA-x2G2Q2c3.png",
+            "time": "23:00:00",
+            "date": "16/12",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3n1r7n269eba_1ec90286_20261217.png?v=1ec90286",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-439bd387c2",
+          "name": "CF Reus Deportiu vs Real Sociedad | 01:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-439bd387c2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-439bd387c2",
+                  "name": "CF Reus Deportiu vs Real Sociedad",
+                  "streams": [
+                    {
+                      "id": "st-439bd387c2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b1b11c3b13",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797321969_hd/1797321969_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "CF Reus Deportiu",
+            "team_b": "Real Sociedad",
+            "logo_a": "https://images.keovip88.net/images/teams/cf-reus-deportiu.png",
+            "logo_b": "https://images.keovip88.net/images/teams/real-sociedad.png",
+            "time": "01:00:00",
+            "date": "17/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dd_5b12d942_20261217.png?v=5b12d942",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-4d491f16dc",
+          "name": "Girona vs Alaves | 01:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4d491f16dc",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4d491f16dc",
+                  "name": "Girona vs Alaves",
+                  "streams": [
+                    {
+                      "id": "st-4d491f16dc",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-061d0e8b75",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322019_hd/1797322019_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "Girona",
+            "team_b": "Alaves",
+            "logo_a": "https://images.keovip88.net/images/teams/girona.png",
+            "logo_b": "https://images.keovip88.net/images/teams/alaves.png",
+            "time": "01:00:00",
+            "date": "17/12",
+            "blv": "Mù",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dc_3320c1d3_20261217.png?v=3320c1d3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-a2e21a4c87",
           "name": "CD Castellon vs Albacete | 01:00 17/12",
           "type": "single",
@@ -228,150 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636db_c4c34029_20261217.png?v=c4c34029",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-439bd387c2",
-          "name": "CF Reus Deportiu vs Real Sociedad | 01:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-439bd387c2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-439bd387c2",
-                  "name": "CF Reus Deportiu vs Real Sociedad",
-                  "streams": [
-                    {
-                      "id": "st-439bd387c2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b1b11c3b13",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797321969_hd/1797321969_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "CF Reus Deportiu",
-            "team_b": "Real Sociedad",
-            "logo_a": "https://images.keovip88.net/images/teams/cf-reus-deportiu.png",
-            "logo_b": "https://images.keovip88.net/images/teams/real-sociedad.png",
-            "time": "01:00:00",
-            "date": "17/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dd_5b12d942_20261217.png?v=5b12d942",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4d491f16dc",
-          "name": "Girona vs Alaves | 01:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4d491f16dc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4d491f16dc",
-                  "name": "Girona vs Alaves",
-                  "streams": [
-                    {
-                      "id": "st-4d491f16dc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-061d0e8b75",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322019_hd/1797322019_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "Girona",
-            "team_b": "Alaves",
-            "logo_a": "https://images.keovip88.net/images/teams/girona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/alaves.png",
-            "time": "01:00:00",
-            "date": "17/12",
-            "blv": "Mù",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dc_3320c1d3_20261217.png?v=3320c1d3",
             "width": 1600,
             "height": 1200
           }
@@ -2926,83 +2926,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7978fa952a",
-          "name": "Jakarta Bhayangkara vs Sada Cruzeiro | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7978fa952a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7978fa952a",
-                  "name": "Jakarta Bhayangkara vs Sada Cruzeiro",
-                  "streams": [
-                    {
-                      "id": "st-7978fa952a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fba1a3d522",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797385862_hd/1797385862_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club World Championship",
-            "team_a": "Jakarta Bhayangkara",
-            "team_b": "Sada Cruzeiro",
-            "logo_a": "https://static.flashscore.com/res/image/data/CzDyJAhl-zLQpa6mC.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/jZaQH0g5-b9tniDtH.png",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/e5kymlgy2uzt_08dc5c97_20261217.png?v=08dc5c97",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-648cf5ab03",
           "name": "Rzeszow Nữ vs Conegliano Nữ | 23:59 16/12",
