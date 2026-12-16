@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-0fca4ceb7e",
-          "name": "PSG vs Sundowns | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0fca4ceb7e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0fca4ceb7e",
-                  "name": "PSG vs Sundowns",
-                  "streams": [
-                    {
-                      "id": "st-0fca4ceb7e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0443a69db7",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797419634_hd/1797419634_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA Intercontinental Cup Final ",
-            "team_a": "PSG",
-            "team_b": "Sundowns",
-            "logo_a": "https://static.flashscore.com/res/image/data/EskJufg5-A7UDDuOO.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GpwfVGYA-x2G2Q2c3.png",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3n1r7n269eba_1ec90286_20261217.png?v=1ec90286",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-a2e21a4c87",
           "name": "CD Castellon vs Albacete | 01:00 17/12",
           "type": "single",
@@ -300,6 +228,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dc_3320c1d3_20261217.png?v=3320c1d3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-daf42525b5",
+          "name": "CF Rayo Majadahonda vs Osasuna | 03:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-daf42525b5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-daf42525b5",
+                  "name": "CF Rayo Majadahonda vs Osasuna",
+                  "streams": [
+                    {
+                      "id": "st-daf42525b5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6df6f118b5",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797386199_hd/1797386199_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "CF Rayo Majadahonda",
+            "team_b": "Osasuna",
+            "logo_a": "https://images.keovip88.net/images/teams/cf-rayo-majadahonda.png",
+            "logo_b": "https://images.keovip88.net/images/teams/osasuna.png",
+            "time": "03:00:00",
+            "date": "17/12",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636e1_cba21f9c_20261217.png?v=cba21f9c",
             "width": 1600,
             "height": 1200
           }
@@ -677,78 +677,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636df_05ed4301_20261217.png?v=05ed4301",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-daf42525b5",
-          "name": "CF Rayo Majadahonda vs Osasuna | 03:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-daf42525b5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-daf42525b5",
-                  "name": "CF Rayo Majadahonda vs Osasuna",
-                  "streams": [
-                    {
-                      "id": "st-daf42525b5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6df6f118b5",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797386199_hd/1797386199_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "CF Rayo Majadahonda",
-            "team_b": "Osasuna",
-            "logo_a": "https://images.keovip88.net/images/teams/cf-rayo-majadahonda.png",
-            "logo_b": "https://images.keovip88.net/images/teams/osasuna.png",
-            "time": "03:00:00",
-            "date": "17/12",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636e1_cba21f9c_20261217.png?v=cba21f9c",
             "width": 1600,
             "height": 1200
           }
@@ -3070,83 +2998,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-648cf5ab03",
-          "name": "Rzeszow Nữ vs Conegliano Nữ | 23:59 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-648cf5ab03",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-648cf5ab03",
-                  "name": "Rzeszow Nữ vs Conegliano Nữ",
-                  "streams": [
-                    {
-                      "id": "st-648cf5ab03",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-98881b6e4f",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213638_hd/1797213638_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Champions League Nữ ",
-            "team_a": "Rzeszow Nữ",
-            "team_b": "Conegliano Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/MDpKaIDa-bwEWeIZE.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8SyXR1f5-zwIwk56d.png",
-            "time": "23:59:00",
-            "date": "16/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/rp5vvf88ro4t_8683aad8_20261217.png?v=8683aad8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d00df8d2b6",
           "name": "Zawiercie vs Ziraat Bankasi | 01:30 17/12",
