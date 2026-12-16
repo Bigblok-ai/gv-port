@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -305,6 +305,78 @@
           }
         },
         {
+          "id": "gv-0fca4ceb7e",
+          "name": "PSG vs Sundowns | 23:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0fca4ceb7e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0fca4ceb7e",
+                  "name": "PSG vs Sundowns",
+                  "streams": [
+                    {
+                      "id": "st-0fca4ceb7e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0443a69db7",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797419634_hd/1797419634_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA Intercontinental Cup Final ",
+            "team_a": "PSG",
+            "team_b": "Sundowns",
+            "logo_a": "https://static.flashscore.com/res/image/data/EskJufg5-A7UDDuOO.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/GpwfVGYA-x2G2Q2c3.png",
+            "time": "23:00:00",
+            "date": "16/12",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3n1r7n269eba_1ec90286_20261216.png?v=1ec90286",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-9f33b52b4d",
           "name": "Al-Feiha vs Al-Nassr FC | 23:00 16/12",
           "type": "single",
@@ -444,78 +516,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1748b865527268f968c1de_b65d83b9_20261216.png?v=b65d83b9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-0fca4ceb7e",
-          "name": "PSG vs Sundowns | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0fca4ceb7e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0fca4ceb7e",
-                  "name": "PSG vs Sundowns",
-                  "streams": [
-                    {
-                      "id": "st-0fca4ceb7e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0443a69db7",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797419634_hd/1797419634_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA Intercontinental Cup Final ",
-            "team_a": "PSG",
-            "team_b": "Sundowns",
-            "logo_a": "https://static.flashscore.com/res/image/data/EskJufg5-A7UDDuOO.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GpwfVGYA-x2G2Q2c3.png",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "Súp",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3n1r7n269eba_1ec90286_20261216.png?v=1ec90286",
             "width": 1600,
             "height": 1200
           }
