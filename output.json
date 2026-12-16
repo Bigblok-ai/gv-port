@@ -1477,83 +1477,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (7 LIVE)",
+      "name": "🏀 Bóng Rổ (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7367a7f033",
-          "name": "Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters | 17:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7367a7f033",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7367a7f033",
-                  "name": "Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters",
-                  "streams": [
-                    {
-                      "id": "st-7367a7f033",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9e2205f3f2",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797230560_hd/1797230560_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Jeonju KCC Egis",
-            "team_b": "Anyang Jung Kwan Jang Red Boosters",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/a2ba5e8d224376506856ad5dd34de831.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a41dc05de91a396420f82f30bab19765.png",
-            "time": "17:00:00",
-            "date": "16/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20760373_bae73a8e_20261216.png?v=bae73a8e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-aa42a03c62",
           "name": "Perth Wildcats vs Melbourne United | 17:30 16/12",
