@@ -2941,6 +2941,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-5343f9ace9",
+          "name": "Wsop paradise vs Wsop paradise | 18:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5343f9ace9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5343f9ace9",
+                  "name": "Wsop paradise vs Wsop paradise",
+                  "streams": [
+                    {
+                      "id": "st-5343f9ace9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ff35b5d546",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797403041_hd/1797403041_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Poker Wsop",
+            "team_a": "Wsop paradise",
+            "team_b": "Wsop paradise",
+            "logo_a": "https://assets.wsopcdn.com/wsop/73f0cc25-b63d-4c4a-ba0c-b8fb297e8069.jpg",
+            "logo_b": "https://assets.wsopcdn.com/wsop/73f0cc25-b63d-4c4a-ba0c-b8fb297e8069.jpg",
+            "time": "18:30:00",
+            "date": "16/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/w67r9spcspa6_d42c549f_20261216.png?v=d42c549f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-06b0defa90",
           "name": "WPT World Championship vs Main Event  Day 3 | 06:30 18/12",
           "type": "single",
@@ -3233,159 +3305,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/os06jmwfa8kz_6766d1a9_20261216.png?v=6766d1a9",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-a1a13c3689",
-          "name": "North Texas Mean Green vs Buffalo Bulls | 09:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a1a13c3689",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a1a13c3689",
-                  "name": "North Texas Mean Green vs Buffalo Bulls",
-                  "streams": [
-                    {
-                      "id": "st-a1a13c3689",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c1ba579117",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797182222_hd/1797182222_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NCAA - Frisco Football Bowl",
-            "team_a": "North Texas Mean Green",
-            "team_b": "Buffalo Bulls",
-            "logo_a": "https://static.flashscore.com/res/image/data/KpWMtiyS-KlvwqUwJ.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GAjlgwAr-f5VU4k7g.png",
-            "time": "09:00:00",
-            "date": "16/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/visak8mdcpe4_ec12d426_20261216.png?v=ec12d426",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4d900ec57e",
-          "name": "Washington Capitals vs Dallas Stars | 09:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4d900ec57e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4d900ec57e",
-                  "name": "Washington Capitals vs Dallas Stars",
-                  "streams": [
-                    {
-                      "id": "st-4d900ec57e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3ca705a67b",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797182304_hd/1797182304_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Washington Capitals",
-            "team_b": "Dallas Stars",
-            "logo_a": "https://static.flashscore.com/res/image/data/4OnfGCdM-CrRgOfUf.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/zNemh2Xg-hQU6HNTr.png",
-            "time": "09:30:00",
-            "date": "16/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/32aap1k8m08i_109a6a51_20261216.png?v=109a6a51",
             "width": 1600,
             "height": 1200
           }
