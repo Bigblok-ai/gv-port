@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-9f33b52b4d",
-          "name": "Al-Feiha vs Al-Nassr FC | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9f33b52b4d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9f33b52b4d",
-                  "name": "Al-Feiha vs Al-Nassr FC",
-                  "streams": [
-                    {
-                      "id": "st-9f33b52b4d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30f5e25331",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797321884_hd/1797321884_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al-Feiha",
-            "team_b": "Al-Nassr FC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-feiha.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-nassr.png",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0776c424d46db870f94bbb_57795e63_20261217.png?v=57795e63",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0fca4ceb7e",
           "name": "PSG vs Sundowns | 23:00 16/12",
@@ -1541,6 +1469,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0776c424d46db870f94bc7_85d81649_20261217.png?v=85d81649",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-63b72139c1",
+          "name": "Andorra FC vs Tenerife | 01:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-63b72139c1",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-63b72139c1",
+                  "name": "Andorra FC vs Tenerife",
+                  "streams": [
+                    {
+                      "id": "st-63b72139c1",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7fc29f1c45",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322238_hd/1797322238_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "Andorra FC",
+            "team_b": "Tenerife",
+            "logo_a": "https://images.keovip88.net/images/teams/andorra-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/tenerife.png",
+            "time": "01:00:00",
+            "date": "18/12",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636de_e6b67dbb_20261217.png?v=e6b67dbb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-b6d6d4840f",
+          "name": "Cadiz vs Sporting de Gijon | 01:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b6d6d4840f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b6d6d4840f",
+                  "name": "Cadiz vs Sporting de Gijon",
+                  "streams": [
+                    {
+                      "id": "st-b6d6d4840f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-949c49d06c",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322261_hd/1797322261_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "Cadiz",
+            "team_b": "Sporting de Gijon",
+            "logo_a": "https://images.keovip88.net/images/teams/cadiz.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sporting-gijon.png",
+            "time": "01:00:00",
+            "date": "18/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a6678982faa9de0d676b_eb1d9aae_20261217.png?v=eb1d9aae",
             "width": 1600,
             "height": 1200
           }
@@ -2998,7 +3070,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3083,10 +3155,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3135,7 +3207,7 @@
             "time": "01:30:00",
             "date": "17/12",
             "blv": "Sún",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
