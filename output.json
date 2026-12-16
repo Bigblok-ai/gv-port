@@ -11,227 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a2e21a4c87",
-          "name": "CD Castellon vs Albacete | 01:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a2e21a4c87",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a2e21a4c87",
-                  "name": "CD Castellon vs Albacete",
-                  "streams": [
-                    {
-                      "id": "st-a2e21a4c87",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1cacacf237",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797321931_hd/1797321931_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "CD Castellon",
-            "team_b": "Albacete",
-            "logo_a": "https://images.keovip88.net/images/teams/castellon.png",
-            "logo_b": "https://images.keovip88.net/images/teams/albacete.png",
-            "time": "01:00:00",
-            "date": "17/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636db_c4c34029_20261217.png?v=c4c34029",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-439bd387c2",
-          "name": "CF Reus Deportiu vs Real Sociedad | 01:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-439bd387c2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-439bd387c2",
-                  "name": "CF Reus Deportiu vs Real Sociedad",
-                  "streams": [
-                    {
-                      "id": "st-439bd387c2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b1b11c3b13",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797321969_hd/1797321969_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "CF Reus Deportiu",
-            "team_b": "Real Sociedad",
-            "logo_a": "https://images.keovip88.net/images/teams/cf-reus-deportiu.png",
-            "logo_b": "https://images.keovip88.net/images/teams/real-sociedad.png",
-            "time": "01:00:00",
-            "date": "17/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dd_5b12d942_20261217.png?v=5b12d942",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4d491f16dc",
-          "name": "Girona vs Alaves | 01:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4d491f16dc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4d491f16dc",
-                  "name": "Girona vs Alaves",
-                  "streams": [
-                    {
-                      "id": "st-4d491f16dc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-061d0e8b75",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322019_hd/1797322019_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "Girona",
-            "team_b": "Alaves",
-            "logo_a": "https://images.keovip88.net/images/teams/girona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/alaves.png",
-            "time": "01:00:00",
-            "date": "17/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636dc_3320c1d3_20261217.png?v=3320c1d3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9709c06647",
           "name": "Crystal Palace vs Sunderland | 02:30 17/12",
@@ -300,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ae3def23ca06ea44d094372_f27ec2ba_20261217.png?v=f27ec2ba",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-daf42525b5",
-          "name": "CF Rayo Majadahonda vs Osasuna | 03:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-daf42525b5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-daf42525b5",
-                  "name": "CF Rayo Majadahonda vs Osasuna",
-                  "streams": [
-                    {
-                      "id": "st-daf42525b5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6df6f118b5",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797386199_hd/1797386199_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "CF Rayo Majadahonda",
-            "team_b": "Osasuna",
-            "logo_a": "https://images.keovip88.net/images/teams/cf-rayo-majadahonda.png",
-            "logo_b": "https://images.keovip88.net/images/teams/osasuna.png",
-            "time": "03:00:00",
-            "date": "17/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636e1_cba21f9c_20261217.png?v=cba21f9c",
             "width": 1600,
             "height": 1200
           }
@@ -466,38 +178,38 @@
           }
         },
         {
-          "id": "gv-1f4674580c",
-          "name": "Napoli vs Fiorentina | 03:00 17/12",
+          "id": "gv-a004896107",
+          "name": "Arosa Sociedad Cultural vs Atletico Madrid | 03:00 17/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-1f4674580c",
+              "id": "src-a004896107",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-1f4674580c",
-                  "name": "Napoli vs Fiorentina",
+                  "id": "ct-a004896107",
+                  "name": "Arosa Sociedad Cultural vs Atletico Madrid",
                   "streams": [
                     {
-                      "id": "st-1f4674580c",
+                      "id": "st-a004896107",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-3779577f0d",
-                          "name": "Ngọng",
+                          "id": "lnk-19bdb375a1",
+                          "name": "Mù",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322097_hd/1797322097_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322175_hd/1797322175_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -517,22 +229,94 @@
             }
           ],
           "org_metadata": {
-            "league": "Cúp Ý",
-            "team_a": "Napoli",
-            "team_b": "Fiorentina",
-            "logo_a": "https://images.keovip88.net/images/teams/napoli.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fiorentina.png",
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "Arosa Sociedad Cultural",
+            "team_b": "Atletico Madrid",
+            "logo_a": "https://images.keovip88.net/images/teams/arosa-sc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
             "time": "03:00:00",
             "date": "17/12",
-            "blv": "Ngọng",
-            "is_live": false,
+            "blv": "Mù",
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab316d720160d386000591b_d16e2b60_20261217.png?v=d16e2b60",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636df_05ed4301_20261217.png?v=05ed4301",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-daf42525b5",
+          "name": "CF Rayo Majadahonda vs Osasuna | 03:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-daf42525b5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-daf42525b5",
+                  "name": "CF Rayo Majadahonda vs Osasuna",
+                  "streams": [
+                    {
+                      "id": "st-daf42525b5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6df6f118b5",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797386199_hd/1797386199_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cúp nhà vua Tây Ban Nha",
+            "team_a": "CF Rayo Majadahonda",
+            "team_b": "Osasuna",
+            "logo_a": "https://images.keovip88.net/images/teams/cf-rayo-majadahonda.png",
+            "logo_b": "https://images.keovip88.net/images/teams/osasuna.png",
+            "time": "03:00:00",
+            "date": "17/12",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636e1_cba21f9c_20261217.png?v=cba21f9c",
             "width": 1600,
             "height": 1200
           }
@@ -610,8 +394,8 @@
           }
         },
         {
-          "id": "gv-a004896107",
-          "name": "Arosa Sociedad Cultural vs Atletico Madrid | 03:00 17/12",
+          "id": "gv-1f4674580c",
+          "name": "Napoli vs Fiorentina | 03:00 17/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -625,23 +409,23 @@
           ],
           "sources": [
             {
-              "id": "src-a004896107",
+              "id": "src-1f4674580c",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-a004896107",
-                  "name": "Arosa Sociedad Cultural vs Atletico Madrid",
+                  "id": "ct-1f4674580c",
+                  "name": "Napoli vs Fiorentina",
                   "streams": [
                     {
-                      "id": "st-a004896107",
+                      "id": "st-1f4674580c",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-19bdb375a1",
-                          "name": "Mù",
+                          "id": "lnk-3779577f0d",
+                          "name": "Ngọng",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322175_hd/1797322175_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322097_hd/1797322097_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -661,14 +445,14 @@
             }
           ],
           "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "Arosa Sociedad Cultural",
-            "team_b": "Atletico Madrid",
-            "logo_a": "https://images.keovip88.net/images/teams/arosa-sc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
+            "league": "Cúp Ý",
+            "team_a": "Napoli",
+            "team_b": "Fiorentina",
+            "logo_a": "https://images.keovip88.net/images/teams/napoli.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fiorentina.png",
             "time": "03:00:00",
             "date": "17/12",
-            "blv": "Mù",
+            "blv": "Ngọng",
             "is_live": false,
             "cate_type": "football"
           },
@@ -676,7 +460,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636df_05ed4301_20261217.png?v=05ed4301",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab316d720160d386000591b_d16e2b60_20261217.png?v=d16e2b60",
             "width": 1600,
             "height": 1200
           }
