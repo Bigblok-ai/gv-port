@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (11 LIVE)",
+      "name": "⚽ Bóng Đá (10 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-63b72139c1",
-          "name": "Andorra FC vs Tenerife | 01:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-63b72139c1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-63b72139c1",
-                  "name": "Andorra FC vs Tenerife",
-                  "streams": [
-                    {
-                      "id": "st-63b72139c1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7fc29f1c45",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322238_hd/1797322238_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "Andorra FC",
-            "team_b": "Tenerife",
-            "logo_a": "https://images.keovip88.net/images/teams/andorra-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/tenerife.png",
-            "time": "01:00:00",
-            "date": "18/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636de_e6b67dbb_20261218.png?v=e6b67dbb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b6d6d4840f",
           "name": "Cadiz vs Sporting de Gijon | 01:00 18/12",
