@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -24,10 +24,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -76,7 +76,7 @@
             "time": "15:30:00",
             "date": "17/12",
             "blv": "Điếc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -305,78 +305,6 @@
           }
         },
         {
-          "id": "gv-7f912441ee",
-          "name": "Dewa United FC vs Adhyaksa Farmel FC | 19:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7f912441ee",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7f912441ee",
-                  "name": "Dewa United FC vs Adhyaksa Farmel FC",
-                  "streams": [
-                    {
-                      "id": "st-7f912441ee",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b32f979b0a",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440815_hd/1797440815_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Dewa United FC",
-            "team_b": "Adhyaksa Farmel FC",
-            "logo_a": "https://images.keovip88.net/images/teams/dewa-united-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/adhyaksa-farmel-fc.png",
-            "time": "19:00:00",
-            "date": "17/12",
-            "blv": "Điếc",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b189a3b65527268f93f5773_5e6230a6_20261217.png?v=5e6230a6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-9f174438d8",
           "name": "Persib Bandung vs Johor Darul Takzim | 19:00 17/12",
           "type": "single",
@@ -516,6 +444,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477e_8d7cd5f2_20261217.png?v=8d7cd5f2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7f912441ee",
+          "name": "Dewa United FC vs Adhyaksa Farmel FC | 19:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7f912441ee",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7f912441ee",
+                  "name": "Dewa United FC vs Adhyaksa Farmel FC",
+                  "streams": [
+                    {
+                      "id": "st-7f912441ee",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b32f979b0a",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440815_hd/1797440815_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "Dewa United FC",
+            "team_b": "Adhyaksa Farmel FC",
+            "logo_a": "https://images.keovip88.net/images/teams/dewa-united-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/adhyaksa-farmel-fc.png",
+            "time": "19:00:00",
+            "date": "17/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b189a3b65527268f93f5773_5e6230a6_20261217.png?v=5e6230a6",
             "width": 1600,
             "height": 1200
           }
@@ -1532,7 +1532,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1545,10 +1545,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1597,7 +1597,7 @@
             "time": "15:30:00",
             "date": "17/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2253,6 +2253,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20348274_0f4af6dd_20261217.png?v=0f4af6dd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-eef6654b12",
+          "name": "Charlotte Hornets vs Oklahoma City Thunder | 07:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eef6654b12",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-eef6654b12",
+                  "name": "Charlotte Hornets vs Oklahoma City Thunder",
+                  "streams": [
+                    {
+                      "id": "st-eef6654b12",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3fba01bcfa",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797494513_hd/1797494513_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Charlotte Hornets",
+            "team_b": "Oklahoma City Thunder",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png",
+            "time": "07:00:00",
+            "date": "19/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21348275_8dcebce0_20261217.png?v=8dcebce0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1cac0affa6",
+          "name": "Brooklyn Nets vs Orlando Magic | 07:30 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1cac0affa6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1cac0affa6",
+                  "name": "Brooklyn Nets vs Orlando Magic",
+                  "streams": [
+                    {
+                      "id": "st-1cac0affa6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-22fd72c6f4",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797494715_hd/1797494715_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Brooklyn Nets",
+            "team_b": "Orlando Magic",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
+            "time": "07:30:00",
+            "date": "19/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36348270_e5548c9e_20261217.png?v=e5548c9e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0faf2229b0",
+          "name": "Miami Heat vs Los Angeles Clippers | 08:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0faf2229b0",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0faf2229b0",
+                  "name": "Miami Heat vs Los Angeles Clippers",
+                  "streams": [
+                    {
+                      "id": "st-0faf2229b0",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1e656de857",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797494626_hd/1797494626_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Miami Heat",
+            "team_b": "Los Angeles Clippers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png",
+            "time": "08:00:00",
+            "date": "19/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22348276_284e3a56_20261217.png?v=284e3a56",
             "width": 1600,
             "height": 1200
           }
