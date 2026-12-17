@@ -1250,6 +1250,78 @@
           }
         },
         {
+          "id": "gv-5a098a5f83",
+          "name": "Real Madrid Teka vs Pamesa Valencia | 02:45 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5a098a5f83",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5a098a5f83",
+                  "name": "Real Madrid Teka vs Pamesa Valencia",
+                  "streams": [
+                    {
+                      "id": "st-5a098a5f83",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1764dc00f4",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797514516_hd/1797514516_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EuroLeague",
+            "team_a": "Real Madrid Teka",
+            "team_b": "Pamesa Valencia",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/baacc764f89f2ce4c22b48768946ca5a.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
+            "time": "02:45:00",
+            "date": "18/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21803271_e54a725f_20261217.png?v=e54a725f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-d97023c456",
           "name": "Indiana Pacers vs Portland Trail Blazers | 07:00 18/12",
           "type": "single",
@@ -2630,83 +2702,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-ca7122a0a0",
-          "name": "Kryon Esports vs MeatZn | 18:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca7122a0a0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ca7122a0a0",
-                  "name": "Kryon Esports vs MeatZn",
-                  "streams": [
-                    {
-                      "id": "st-ca7122a0a0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a2a8360496",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797441310_hd/1797441310_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VCT 2027: Pacific Kickoff - Last Chance",
-            "team_a": "Kryon Esports",
-            "team_b": "MeatZn",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ57v63WCwGwvjnOlWSe8xBH0kRceMAdYbGFdlJASwx8Q&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnML5JauTTagh4eSv9C_mRPb_byKDruY-KKoSZ20-Rpw&s=10",
-            "time": "18:00:00",
-            "date": "17/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qv69rv3x9i5o_d882356b_20261217.png?v=d882356b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2cecd4c0a5",
           "name": "WPT World Championship Main Event Day vs WPT World Championship Main Event Day | 07:00 18/12",
