@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-db3b1b20df",
-          "name": "Al Hilal vs Abha | 23:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-db3b1b20df",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-db3b1b20df",
-                  "name": "Al Hilal vs Abha",
-                  "streams": [
-                    {
-                      "id": "st-db3b1b20df",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-34aea9ed99",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322217_hd/1797322217_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al Hilal",
-            "team_b": "Abha",
-            "logo_a": "https://images.keovip88.net/images/teams/al-hilal.png",
-            "logo_b": "https://images.keovip88.net/images/teams/abha.png",
-            "time": "23:00:00",
-            "date": "17/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0776c424d46db870f94bc7_85d81649_20261218.png?v=85d81649",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-63b72139c1",
           "name": "Andorra FC vs Tenerife | 01:00 18/12",
