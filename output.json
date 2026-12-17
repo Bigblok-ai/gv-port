@@ -2837,11 +2837,83 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-afc98254a6",
+          "name": "Vero Volley Nữ vs Fenerbahce Nữ | 02:30 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-afc98254a6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-afc98254a6",
+                  "name": "Vero Volley Nữ vs Fenerbahce Nữ",
+                  "streams": [
+                    {
+                      "id": "st-afc98254a6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-eecbb6ca89",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213802_hd/1797213802_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Champions League Nữ ",
+            "team_a": "Vero Volley Nữ",
+            "team_b": "Fenerbahce Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
+            "time": "02:30:00",
+            "date": "18/12",
+            "blv": "Sún",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/q35i9bjnq2op_e46ca1f1_20261218.png?v=e46ca1f1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-4584238718",
           "name": "Al Ahly vs Sada Cruzeiro | 23:00 17/12",
@@ -2910,78 +2982,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3wsxg53hfvw7_aa6f9aaa_20261218.png?v=aa6f9aaa",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-afc98254a6",
-          "name": "Vero Volley Nữ vs Fenerbahce Nữ | 02:30 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-afc98254a6",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-afc98254a6",
-                  "name": "Vero Volley Nữ vs Fenerbahce Nữ",
-                  "streams": [
-                    {
-                      "id": "st-afc98254a6",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-eecbb6ca89",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213802_hd/1797213802_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Champions League Nữ ",
-            "team_a": "Vero Volley Nữ",
-            "team_b": "Fenerbahce Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
-            "time": "02:30:00",
-            "date": "18/12",
-            "blv": "Sún",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/q35i9bjnq2op_e46ca1f1_20261218.png?v=e46ca1f1",
             "width": 1600,
             "height": 1200
           }
