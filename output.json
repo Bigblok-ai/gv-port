@@ -2555,6 +2555,78 @@
           }
         },
         {
+          "id": "gv-4584238718",
+          "name": "Al Ahly vs Sada Cruzeiro | 23:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4584238718",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4584238718",
+                  "name": "Al Ahly vs Sada Cruzeiro",
+                  "streams": [
+                    {
+                      "id": "st-4584238718",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e1482e7a9d",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797476631_hd/1797476631_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Club World Championship",
+            "team_a": "Al Ahly",
+            "team_b": "Sada Cruzeiro",
+            "logo_a": "https://static.flashscore.com/res/image/data/Isg87Rf5-Otu8Ur53.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/jZaQH0g5-b9tniDtH.png",
+            "time": "23:00:00",
+            "date": "17/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3wsxg53hfvw7_aa6f9aaa_20261217.png?v=aa6f9aaa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-b87a81961b",
           "name": "Vakifbank Nữ vs Opole Nữ | 23:00 17/12",
           "type": "single",
@@ -2997,7 +3069,7 @@
         },
         {
           "id": "gv-06b0defa90",
-          "name": "WPT World Championship vs Main Event  Day 3 | 06:30 18/12",
+          "name": "WPT World Championship vs Main Event  Day 3 | 07:00 18/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -3052,7 +3124,7 @@
             "team_b": "Main Event  Day 3",
             "logo_a": "https://preview.thenewsmarket.com/Previews/WYNN/StillAssets/1920x1080/616808.jpg",
             "logo_b": "https://preview.thenewsmarket.com/Previews/WYNN/StillAssets/1920x1080/616808.jpg",
-            "time": "06:30:00",
+            "time": "07:00:00",
             "date": "18/12",
             "blv": "Ngu",
             "is_live": false,
