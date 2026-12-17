@@ -3278,11 +3278,83 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-31a5a9dbb3",
+          "name": "New York Rangers vs Philadelphia Flyers | 07:30 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-31a5a9dbb3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-31a5a9dbb3",
+                  "name": "New York Rangers vs Philadelphia Flyers",
+                  "streams": [
+                    {
+                      "id": "st-31a5a9dbb3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-33c19339bb",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440335_hd/1797440335_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "New York Rangers",
+            "team_b": "Philadelphia Flyers",
+            "logo_a": "https://static.flashscore.com/res/image/data/QB4GmWBr-nDR1Ewvl.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/bkKsBIhl-zRkGfUnJ.png",
+            "time": "07:30:00",
+            "date": "17/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kvxzcxf5o78t_710166ff_20261217.png?v=710166ff",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-dbdb11d752",
           "name": "Revenant XSpark vs Sharper Esports | 16:00 17/12",
@@ -3423,78 +3495,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qv69rv3x9i5o_3e5037c9_20261217.png?v=3e5037c9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-31a5a9dbb3",
-          "name": "New York Rangers vs Philadelphia Flyers | 19:30 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-31a5a9dbb3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-31a5a9dbb3",
-                  "name": "New York Rangers vs Philadelphia Flyers",
-                  "streams": [
-                    {
-                      "id": "st-31a5a9dbb3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-33c19339bb",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440335_hd/1797440335_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "New York Rangers",
-            "team_b": "Philadelphia Flyers",
-            "logo_a": "https://static.flashscore.com/res/image/data/QB4GmWBr-nDR1Ewvl.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/bkKsBIhl-zRkGfUnJ.png",
-            "time": "19:30:00",
-            "date": "17/12",
-            "blv": "Fin",
-            "is_live": false,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kvxzcxf5o78t_710166ff_20261217.png?v=710166ff",
             "width": 1600,
             "height": 1200
           }
