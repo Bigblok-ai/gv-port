@@ -2837,83 +2837,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-9132ddcc62",
-          "name": "Eczacibasi Nữ vs Scandicci Nữ | 23:59 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9132ddcc62",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9132ddcc62",
-                  "name": "Eczacibasi Nữ vs Scandicci Nữ",
-                  "streams": [
-                    {
-                      "id": "st-9132ddcc62",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cfe8b182ab",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1797213755_hd/1797213755_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Champions League Nữ ",
-            "team_a": "Eczacibasi Nữ",
-            "team_b": "Scandicci Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/0QZRMbg5-MuuCgGgG.png",
-            "time": "23:59:00",
-            "date": "17/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/f2dpj9cj3er8_d11393b9_20261218.png?v=d11393b9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4584238718",
           "name": "Al Ahly vs Sada Cruzeiro | 23:00 17/12",
