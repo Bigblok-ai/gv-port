@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (11 LIVE)",
+      "name": "⚽ Bóng Đá (10 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f7d38f54035e940636de_e6b67dbb_20261218.png?v=e6b67dbb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b6d6d4840f",
-          "name": "Cadiz vs Sporting de Gijon | 01:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b6d6d4840f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b6d6d4840f",
-                  "name": "Cadiz vs Sporting de Gijon",
-                  "streams": [
-                    {
-                      "id": "st-b6d6d4840f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-949c49d06c",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322261_hd/1797322261_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cúp nhà vua Tây Ban Nha",
-            "team_a": "Cadiz",
-            "team_b": "Sporting de Gijon",
-            "logo_a": "https://images.keovip88.net/images/teams/cadiz.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sporting-gijon.png",
-            "time": "01:00:00",
-            "date": "18/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a6678982faa9de0d676b_eb1d9aae_20261218.png?v=eb1d9aae",
             "width": 1600,
             "height": 1200
           }
