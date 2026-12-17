@@ -332,11 +332,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-0b912a4ee2",
-                          "name": "Bee",
+                          "id": "lnk-688a048a4a",
+                          "name": "Ngọng",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440791_hd/1797440791_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797505704_hd/1797505704_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -363,7 +363,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/johor-darul-takzim.png",
             "time": "19:00:00",
             "date": "17/12",
-            "blv": "Bee",
+            "blv": "Ngọng",
             "is_live": false,
             "cate_type": "football"
           },
@@ -1460,7 +1460,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1538,6 +1538,78 @@
           }
         },
         {
+          "id": "gv-05940511f8",
+          "name": "Guangdong Southern Tigers vs Zhejiang Golden Bulls | 18:35 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-05940511f8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-05940511f8",
+                  "name": "Guangdong Southern Tigers vs Zhejiang Golden Bulls",
+                  "streams": [
+                    {
+                      "id": "st-05940511f8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-68c2f77c9b",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797441036_hd/1797441036_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Guangdong Southern Tigers",
+            "team_b": "Zhejiang Golden Bulls",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
+            "time": "18:35:00",
+            "date": "17/12",
+            "blv": "Cú",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39573475_fbf4afbf_20261217.png?v=fbf4afbf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-512e1eb803",
           "name": "Fujian Xunxing Sturgeons vs Beijing Royal Fighters | 18:35 17/12",
           "type": "single",
@@ -1605,78 +1677,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38573474_06d48416_20261217.png?v=06d48416",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-05940511f8",
-          "name": "Guangdong Southern Tigers vs Zhejiang Golden Bulls | 18:35 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-05940511f8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-05940511f8",
-                  "name": "Guangdong Southern Tigers vs Zhejiang Golden Bulls",
-                  "streams": [
-                    {
-                      "id": "st-05940511f8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-68c2f77c9b",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797441036_hd/1797441036_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Guangdong Southern Tigers",
-            "team_b": "Zhejiang Golden Bulls",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
-            "time": "18:35:00",
-            "date": "17/12",
-            "blv": "Cú",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39573475_fbf4afbf_20261217.png?v=fbf4afbf",
             "width": 1600,
             "height": 1200
           }
