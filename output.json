@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -233,6 +233,150 @@
           }
         },
         {
+          "id": "gv-176ab04972",
+          "name": "Ajax Amsterdam vs Getafe | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-176ab04972",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-176ab04972",
+                  "name": "Ajax Amsterdam vs Getafe",
+                  "streams": [
+                    {
+                      "id": "st-176ab04972",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4e62fea1de",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322346_hd/1797322346_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Europa Conference League",
+            "team_a": "Ajax Amsterdam",
+            "team_b": "Getafe",
+            "logo_a": "https://images.keovip88.net/images/teams/afc-ajax.png",
+            "logo_b": "https://images.keovip88.net/images/teams/getafe.png",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d9164566b7f70b43cd_56321992_20261218.png?v=56321992",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-955414888f",
+          "name": "Crvena Zvezda vs Trabzonspor | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-955414888f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-955414888f",
+                  "name": "Crvena Zvezda vs Trabzonspor",
+                  "streams": [
+                    {
+                      "id": "st-955414888f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8900774db6",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322405_hd/1797322405_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Europa Conference League",
+            "team_a": "Crvena Zvezda",
+            "team_b": "Trabzonspor",
+            "logo_a": "https://images.keovip88.net/images/teams/crvena-zvezda.png",
+            "logo_b": "https://images.keovip88.net/images/teams/trabzonspor.png",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "Cú",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d9164566b7f70b43d3_c6777e72_20261218.png?v=c6777e72",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2fc4886a71",
           "name": "AS Monaco vs Lincoln Red Imps FC | 03:00 18/12",
           "type": "single",
@@ -305,78 +449,6 @@
           }
         },
         {
-          "id": "gv-176ab04972",
-          "name": "Ajax Amsterdam vs Getafe | 03:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-176ab04972",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-176ab04972",
-                  "name": "Ajax Amsterdam vs Getafe",
-                  "streams": [
-                    {
-                      "id": "st-176ab04972",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4e62fea1de",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322346_hd/1797322346_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Europa Conference League",
-            "team_a": "Ajax Amsterdam",
-            "team_b": "Getafe",
-            "logo_a": "https://images.keovip88.net/images/teams/afc-ajax.png",
-            "logo_b": "https://images.keovip88.net/images/teams/getafe.png",
-            "time": "03:00:00",
-            "date": "18/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d9164566b7f70b43cd_56321992_20261218.png?v=56321992",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-0af45abdad",
           "name": "Gent vs Brann | 03:00 18/12",
           "type": "single",
@@ -444,78 +516,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d9164566b7f70b43d4_23a596e4_20261218.png?v=23a596e4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-955414888f",
-          "name": "Crvena Zvezda vs Trabzonspor | 03:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-955414888f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-955414888f",
-                  "name": "Crvena Zvezda vs Trabzonspor",
-                  "streams": [
-                    {
-                      "id": "st-955414888f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8900774db6",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797322405_hd/1797322405_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Europa Conference League",
-            "team_a": "Crvena Zvezda",
-            "team_b": "Trabzonspor",
-            "logo_a": "https://images.keovip88.net/images/teams/crvena-zvezda.png",
-            "logo_b": "https://images.keovip88.net/images/teams/trabzonspor.png",
-            "time": "03:00:00",
-            "date": "18/12",
-            "blv": "Cú",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a94c4d9164566b7f70b43d3_c6777e72_20261218.png?v=c6777e72",
             "width": 1600,
             "height": 1200
           }
@@ -1676,11 +1676,83 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-5a098a5f83",
+          "name": "Real Madrid Teka vs Pamesa Valencia | 02:45 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5a098a5f83",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5a098a5f83",
+                  "name": "Real Madrid Teka vs Pamesa Valencia",
+                  "streams": [
+                    {
+                      "id": "st-5a098a5f83",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1764dc00f4",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797514516_hd/1797514516_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EuroLeague",
+            "team_a": "Real Madrid Teka",
+            "team_b": "Pamesa Valencia",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/baacc764f89f2ce4c22b48768946ca5a.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
+            "time": "02:45:00",
+            "date": "18/12",
+            "blv": "Chồn",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21803271_e54a725f_20261218.png?v=e54a725f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-1e6de9979a",
           "name": "Hapoel Tel-Aviv vs Zalgiris | 01:00 18/12",
@@ -1749,78 +1821,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29703278_b464dbbf_20261218.png?v=b464dbbf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-5a098a5f83",
-          "name": "Real Madrid Teka vs Pamesa Valencia | 02:45 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5a098a5f83",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5a098a5f83",
-                  "name": "Real Madrid Teka vs Pamesa Valencia",
-                  "streams": [
-                    {
-                      "id": "st-5a098a5f83",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1764dc00f4",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797514516_hd/1797514516_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Real Madrid Teka",
-            "team_b": "Pamesa Valencia",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/baacc764f89f2ce4c22b48768946ca5a.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
-            "time": "02:45:00",
-            "date": "18/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21803271_e54a725f_20261218.png?v=e54a725f",
             "width": 1600,
             "height": 1200
           }
