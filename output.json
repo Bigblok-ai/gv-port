@@ -3158,6 +3158,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-c93e8a4e7f",
+          "name": "San Francisco 49ers vs Los Angeles Chargers | 08:15 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c93e8a4e7f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c93e8a4e7f",
+                  "name": "San Francisco 49ers vs Los Angeles Chargers",
+                  "streams": [
+                    {
+                      "id": "st-c93e8a4e7f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6a15cb71e2",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797493798_hd/1797493798_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "San Francisco 49ers",
+            "team_b": "Los Angeles Chargers",
+            "logo_a": "https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/d0vpBaCr-dxGyIFGs.png",
+            "time": "08:15:00",
+            "date": "18/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qe8tod88hyac_077ce965_20261217.png?v=077ce965",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-a75241fa61",
           "name": "Carolina Hurricanes vs Utah Mammoth | 09:00 18/12",
           "type": "single",
