@@ -2909,83 +2909,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b87a81961b",
-          "name": "Vakifbank Nữ vs Opole Nữ | 23:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b87a81961b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b87a81961b",
-                  "name": "Vakifbank Nữ vs Opole Nữ",
-                  "streams": [
-                    {
-                      "id": "st-b87a81961b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c600fc3d62",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213704_hd/1797213704_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Champions League Nữ ",
-            "team_a": "Vakifbank Nữ",
-            "team_b": "Opole Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/SCjNT9Yg-MR5BlNNp.png",
-            "time": "23:00:00",
-            "date": "17/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/57bcacywioyr_40895771_20261218.png?v=40895771",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9132ddcc62",
           "name": "Eczacibasi Nữ vs Scandicci Nữ | 23:59 17/12",
