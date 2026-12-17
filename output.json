@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -233,6 +233,150 @@
           }
         },
         {
+          "id": "gv-9f174438d8",
+          "name": "Persib Bandung vs Johor Darul Takzim | 19:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9f174438d8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9f174438d8",
+                  "name": "Persib Bandung vs Johor Darul Takzim",
+                  "streams": [
+                    {
+                      "id": "st-9f174438d8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-688a048a4a",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797505704_hd/1797505704_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Persib Bandung",
+            "team_b": "Johor Darul Takzim",
+            "logo_a": "https://images.keovip88.net/images/teams/persib-bandung.png",
+            "logo_b": "https://images.keovip88.net/images/teams/johor-darul-takzim.png",
+            "time": "19:00:00",
+            "date": "17/12",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477d_dec81939_20261217.png?v=dec81939",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-9f780c1208",
+          "name": "Svay Rieng FC vs Lion City Sailors | 19:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9f780c1208",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9f780c1208",
+                  "name": "Svay Rieng FC vs Lion City Sailors",
+                  "streams": [
+                    {
+                      "id": "st-9f780c1208",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6e125792fc",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440854_hd/1797440854_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Svay Rieng FC",
+            "team_b": "Lion City Sailors",
+            "logo_a": "https://images.keovip88.net/images/teams/svay-rieng-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/lion-city-sailors.png",
+            "time": "19:00:00",
+            "date": "17/12",
+            "blv": "Hấu",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477e_8d7cd5f2_20261217.png?v=8d7cd5f2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-7f912441ee",
           "name": "Dewa United FC vs Adhyaksa Farmel FC | 19:00 17/12",
           "type": "single",
@@ -300,150 +444,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b189a3b65527268f93f5773_5e6230a6_20261217.png?v=5e6230a6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9f174438d8",
-          "name": "Persib Bandung vs Johor Darul Takzim | 19:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9f174438d8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9f174438d8",
-                  "name": "Persib Bandung vs Johor Darul Takzim",
-                  "streams": [
-                    {
-                      "id": "st-9f174438d8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-688a048a4a",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797505704_hd/1797505704_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ASEAN Club Championship",
-            "team_a": "Persib Bandung",
-            "team_b": "Johor Darul Takzim",
-            "logo_a": "https://images.keovip88.net/images/teams/persib-bandung.png",
-            "logo_b": "https://images.keovip88.net/images/teams/johor-darul-takzim.png",
-            "time": "19:00:00",
-            "date": "17/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477d_dec81939_20261217.png?v=dec81939",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9f780c1208",
-          "name": "Svay Rieng FC vs Lion City Sailors | 19:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9f780c1208",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9f780c1208",
-                  "name": "Svay Rieng FC vs Lion City Sailors",
-                  "streams": [
-                    {
-                      "id": "st-9f780c1208",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6e125792fc",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797440854_hd/1797440854_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ASEAN Club Championship",
-            "team_a": "Svay Rieng FC",
-            "team_b": "Lion City Sailors",
-            "logo_a": "https://images.keovip88.net/images/teams/svay-rieng-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/lion-city-sailors.png",
-            "time": "19:00:00",
-            "date": "17/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477e_8d7cd5f2_20261217.png?v=8d7cd5f2",
             "width": 1600,
             "height": 1200
           }
@@ -2765,7 +2765,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2838,78 +2838,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ab13hd4l9lil_27b25417_20261217.png?v=27b25417",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c1c20ab5ae",
-          "name": "SOOP SOOPers Nữ vs GS Caltex Nữ | 17:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c1c20ab5ae",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c1c20ab5ae",
-                  "name": "SOOP SOOPers Nữ vs GS Caltex Nữ",
-                  "streams": [
-                    {
-                      "id": "st-c1c20ab5ae",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2b16b149a4",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797441130_hd/1797441130_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "SOOP SOOPers Nữ",
-            "team_b": "GS Caltex Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/zaBfVVfM-jZFjtRuk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
-            "time": "17:00:00",
-            "date": "17/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/50s9zofhj17s_d4acac48_20261217.png?v=d4acac48",
             "width": 1600,
             "height": 1200
           }
