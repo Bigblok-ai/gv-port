@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -156,78 +156,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b19ebb565527268f919c540_1f9c485a_20261218.png?v=1f9c485a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-73e0a33145",
-          "name": "Johor Darul Takzim vs Sabah | 16:30 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-73e0a33145",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-73e0a33145",
-                  "name": "Johor Darul Takzim vs Sabah",
-                  "streams": [
-                    {
-                      "id": "st-73e0a33145",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0aa2feb216",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797526087_hd/1797526087_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Malaysia",
-            "team_a": "Johor Darul Takzim",
-            "team_b": "Sabah",
-            "logo_a": "https://images.keovip88.net/images/teams/johor-darul-takzim.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sabah.png",
-            "time": "16:30:00",
-            "date": "18/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23260765527268f9a832e9_6845fee1_20261218.png?v=6845fee1",
             "width": 1600,
             "height": 1200
           }
