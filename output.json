@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "00:30:00",
             "date": "19/12",
             "blv": "Ngọng",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1020,6 +1020,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8eb065527268f9cd0a1e_228507f4_20261219.png?v=228507f4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8b9dd9c3a5",
+          "name": "Osasuna vs Villarreal | 00:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8b9dd9c3a5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8b9dd9c3a5",
+                  "name": "Osasuna vs Villarreal",
+                  "streams": [
+                    {
+                      "id": "st-8b9dd9c3a5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1c6d572104",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797541888_hd/1797541888_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Osasuna",
+            "team_b": "Villarreal",
+            "logo_a": "https://images.keovip88.net/images/teams/osasuna.png",
+            "logo_b": "https://images.keovip88.net/images/teams/villarreal.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8eb165527268f9cd0ac5_19dd0583_20261219.png?v=19dd0583",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-828020dec2",
+          "name": "Liverpool vs Tottenham Hotspur | 00:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-828020dec2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-828020dec2",
+                  "name": "Liverpool vs Tottenham Hotspur",
+                  "streams": [
+                    {
+                      "id": "st-828020dec2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5b947e1281",
+                          "name": "Đầu cầu cò: Trĩ + Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797541914_hd/1797541914_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Liverpool",
+            "team_b": "Tottenham Hotspur",
+            "logo_a": "https://images.keovip88.net/images/teams/liverpool.png",
+            "logo_b": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "Đầu cầu cò: Trĩ + Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8eb165527268f9cd0ac1_57a3d386_20261219.png?v=57a3d386",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-c3d485650a",
+          "name": "RB Leipzig vs Borussia Dortmund | 00:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c3d485650a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c3d485650a",
+                  "name": "RB Leipzig vs Borussia Dortmund",
+                  "streams": [
+                    {
+                      "id": "st-c3d485650a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a7a87fb5f3",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797541931_hd/1797541931_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "RB Leipzig",
+            "team_b": "Borussia Dortmund",
+            "logo_a": "https://images.keovip88.net/images/teams/rb-leipzig.png",
+            "logo_b": "https://images.keovip88.net/images/teams/borussia-dortmund.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8eb165527268f9cd0acd_887896e6_20261219.png?v=887896e6",
             "width": 1600,
             "height": 1200
           }
