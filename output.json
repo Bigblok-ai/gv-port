@@ -1901,83 +1901,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-631d17652a",
-          "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ | 16:35 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-631d17652a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-631d17652a",
-                  "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ",
-                  "streams": [
-                    {
-                      "id": "st-631d17652a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f4dd285b5e",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797585470_hd/1797585470_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Gunma Greenwings Nữ",
-            "team_b": "Himeji Victorina Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
-            "time": "16:35:00",
-            "date": "18/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6o24cyw3itzc_27b25417_20261218.png?v=27b25417",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4568b5b986",
           "name": "Fenerbahce vs Sultanbeyli | 23:00 19/12",
