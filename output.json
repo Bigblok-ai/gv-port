@@ -2261,11 +2261,227 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-631d17652a",
+          "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ | 16:35 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-631d17652a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-631d17652a",
+                  "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ",
+                  "streams": [
+                    {
+                      "id": "st-631d17652a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f4dd285b5e",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797585470_hd/1797585470_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nhật Bản SV. League",
+            "team_a": "Gunma Greenwings Nữ",
+            "team_b": "Himeji Victorina Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "16:35:00",
+            "date": "18/12",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6o24cyw3itzc_27b25417_20261218.png?v=27b25417",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3f4fa651ae",
+          "name": "IBK Nữ vs Hyundai E&C Hillstate Nữ | 17:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3f4fa651ae",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3f4fa651ae",
+                  "name": "IBK Nữ vs Hyundai E&C Hillstate Nữ",
+                  "streams": [
+                    {
+                      "id": "st-3f4fa651ae",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fab9fe4726",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797585552_hd/1797585552_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hàn Quốc Volleyball League Nữ",
+            "team_a": "IBK Nữ",
+            "team_b": "Hyundai E&C Hillstate Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
+            "time": "17:00:00",
+            "date": "18/12",
+            "blv": "Sún",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vlrhs10rzghi_559bd133_20261218.png?v=559bd133",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8dc7248b8b",
+          "name": "NEC Red Rockets Nữ vs Astemo Rivale Ibaraki Nữ | 16:35 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8dc7248b8b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8dc7248b8b",
+                  "name": "NEC Red Rockets Nữ vs Astemo Rivale Ibaraki Nữ",
+                  "streams": [
+                    {
+                      "id": "st-8dc7248b8b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-12504fde3c",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797585511_hd/1797585511_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nhật Bản SV. League",
+            "team_a": "NEC Red Rockets Nữ",
+            "team_b": "Astemo Rivale Ibaraki Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
+            "time": "16:35:00",
+            "date": "18/12",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/zyqw9phy0xr1_829cc781_20261218.png?v=829cc781",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-4568b5b986",
           "name": "Fenerbahce vs Sultanbeyli | 23:00 19/12",
