@@ -2720,83 +2720,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (3 LIVE)",
+      "name": "🏅 Thể Thao (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-bbe16d8d9d",
-          "name": "Dallas Stars vs Edmonton Oilers | 08:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bbe16d8d9d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bbe16d8d9d",
-                  "name": "Dallas Stars vs Edmonton Oilers",
-                  "streams": [
-                    {
-                      "id": "st-bbe16d8d9d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-dc90775caf",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797493997_hd/1797493997_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Dallas Stars",
-            "team_b": "Edmonton Oilers",
-            "logo_a": "https://static.flashscore.com/res/image/data/zNemh2Xg-hQU6HNTr.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/pOwPVde5-8tsWJaGQ.png",
-            "time": "08:00:00",
-            "date": "18/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/nlv5sil0dzie_78a6c8fb_20261218.png?v=78a6c8fb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c93e8a4e7f",
           "name": "San Francisco 49ers vs Los Angeles Chargers | 08:15 18/12",
