@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-6de1701e00",
-          "name": "Empire Strykers vs Utica City FC | 10:05 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6de1701e00",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6de1701e00",
-                  "name": "Empire Strykers vs Utica City FC",
-                  "streams": [
-                    {
-                      "id": "st-6de1701e00",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e955bd46cc",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797493345_hd/1797493345_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "United States - Major Arena Soccer League",
-            "team_a": "Empire Strykers",
-            "team_b": "Utica City FC",
-            "logo_a": "https://static.flashscore.com/res/image/data/zTOd6hhl-rVFHFaI9.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/ULd74lAr-hjIcXIDC.png",
-            "time": "10:05:00",
-            "date": "18/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cg0sn32omkss_d881516b_20261218.png?v=d881516b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-42e6423a5e",
           "name": "Lâm Đồng FC vs Thai Nguyen | 15:30 18/12",
@@ -2126,83 +2054,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2cecd4c0a5",
-          "name": "WPT World Championship Main Event Day vs WPT World Championship Main Event Day | 07:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2cecd4c0a5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2cecd4c0a5",
-                  "name": "WPT World Championship Main Event Day vs WPT World Championship Main Event Day",
-                  "streams": [
-                    {
-                      "id": "st-2cecd4c0a5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2e3ec62abb",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797494089_hd/1797494089_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "WPT",
-            "team_a": "WPT World Championship Main Event Day",
-            "team_b": "WPT World Championship Main Event Day",
-            "logo_a": "https://www.pokermedia.com.au/wp-content/uploads/2023/12/WPT-678x381.jpg",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2811rkw5mz9VGmmI9w-GUJcO-cuWtcW7V7QFVENIcsIyyJvENptMz3ZJq&s=10",
-            "time": "07:00:00",
-            "date": "18/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qfrc21x8m00y_a6858e18_20261218.png?v=a6858e18",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-ae13719fe7",
           "name": "Chicago Blackhawks vs Ottawa Senators | 01:00 19/12",
@@ -2648,155 +2504,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c93e8a4e7f",
-          "name": "San Francisco 49ers vs Los Angeles Chargers | 08:15 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c93e8a4e7f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c93e8a4e7f",
-                  "name": "San Francisco 49ers vs Los Angeles Chargers",
-                  "streams": [
-                    {
-                      "id": "st-c93e8a4e7f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6a15cb71e2",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797493798_hd/1797493798_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "San Francisco 49ers",
-            "team_b": "Los Angeles Chargers",
-            "logo_a": "https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/d0vpBaCr-dxGyIFGs.png",
-            "time": "08:15:00",
-            "date": "18/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qe8tod88hyac_077ce965_20261218.png?v=077ce965",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-a75241fa61",
-          "name": "Carolina Hurricanes vs Utah Mammoth | 09:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a75241fa61",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a75241fa61",
-                  "name": "Carolina Hurricanes vs Utah Mammoth",
-                  "streams": [
-                    {
-                      "id": "st-a75241fa61",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d65414d3ba",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797493450_hd/1797493450_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Carolina Hurricanes",
-            "team_b": "Utah Mammoth",
-            "logo_a": "https://static.flashscore.com/res/image/data/jo2tZcXg-Ea3nasx0.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/EX4MfgAr-OvWpZvXb.png",
-            "time": "09:00:00",
-            "date": "18/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/o8en55vy1g98_538c0235_20261218.png?v=538c0235",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-570c4621d9",
           "name": "Iowa Hawkeyes vs Tennessee Volunteers | 23:55 19/12",
