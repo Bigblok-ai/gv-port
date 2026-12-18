@@ -2558,7 +2558,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2571,10 +2571,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2623,7 +2623,7 @@
             "time": "01:00:00",
             "date": "19/12",
             "blv": "Fin",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -2711,83 +2711,11 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "name": "🥊 Võ Thuật",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-ef57148a00",
-          "name": "ONE Friday Fights 183 vs The Inner Circle 43 | 18:30 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ef57148a00",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ef57148a00",
-                  "name": "ONE Friday Fights 183 vs The Inner Circle 43",
-                  "streams": [
-                    {
-                      "id": "st-ef57148a00",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-259940e088",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796731756_hd/1796731756_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ONE Friday Fights 183 & The Inner Circle 43",
-            "team_a": "ONE Friday Fights 183",
-            "team_b": "The Inner Circle 43",
-            "logo_a": "https://static.flashscore.com/res/image/data/2F0WBBhD-MoGhGHca.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/2F0WBBhD-MoGhGHca.png",
-            "time": "18:30:00",
-            "date": "18/12",
-            "blv": "Điếc",
-            "is_live": true,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fnf6r1z1inuu_e6f671e3_20261219.png?v=e6f671e3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-e20be287e0",
           "name": "ONE Fight Night 50 vs ONE Fight Night 50 | 09:00 19/12",
