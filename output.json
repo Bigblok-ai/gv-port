@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7c0bdff871",
-          "name": "Wellington Phoenix vs Auckland FC | 11:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7c0bdff871",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7c0bdff871",
-                  "name": "Wellington Phoenix vs Auckland FC",
-                  "streams": [
-                    {
-                      "id": "st-7c0bdff871",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b39bc4962a",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797609630_hd/1797609630_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Wellington Phoenix",
-            "team_b": "Auckland FC",
-            "logo_a": "https://images.keovip88.net/images/teams/wellington-phoenix.png",
-            "logo_b": "https://images.keovip88.net/images/teams/auckland-fc.png",
-            "time": "11:00:00",
-            "date": "19/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee686c_cde72be6_20261219.png?v=cde72be6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b6b958d99f",
-          "name": "JEF United Ichihara vs Cerezo Osaka | 11:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b6b958d99f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b6b958d99f",
-                  "name": "JEF United Ichihara vs Cerezo Osaka",
-                  "streams": [
-                    {
-                      "id": "st-b6b958d99f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0f3a964edc",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797609669_hd/1797609669_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "JEF United Ichihara",
-            "team_b": "Cerezo Osaka",
-            "logo_a": "https://images.keovip88.net/images/teams/jef-united-ichihara-chiba.png",
-            "logo_b": "https://images.keovip88.net/images/teams/cerezo-osaka.png",
-            "time": "11:00:00",
-            "date": "19/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee6874_0cb60bd1_20261219.png?v=0cb60bd1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4a200ca4c2",
           "name": "Kyoto Sanga vs Okayama FC | 11:00 19/12",
@@ -305,78 +161,6 @@
           }
         },
         {
-          "id": "gv-c7c82e6771",
-          "name": "Brisbane Roar FC vs Western Sydney Wanderers | 13:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c7c82e6771",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c7c82e6771",
-                  "name": "Brisbane Roar FC vs Western Sydney Wanderers",
-                  "streams": [
-                    {
-                      "id": "st-c7c82e6771",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3f17582c56",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797609775_hd/1797609775_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Brisbane Roar FC",
-            "team_b": "Western Sydney Wanderers",
-            "logo_a": "https://images.keovip88.net/images/teams/brisbane-roar.png",
-            "logo_b": "https://images.keovip88.net/images/teams/western-sydney.png",
-            "time": "13:00:00",
-            "date": "19/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68b2_0840dae7_20261219.png?v=0840dae7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-4ae0af7c26",
           "name": "Vissel Kobe vs Yokohama F Marinos | 13:00 19/12",
           "type": "single",
@@ -444,6 +228,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68be_70d690b1_20261219.png?v=70d690b1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-c7c82e6771",
+          "name": "Brisbane Roar FC vs Western Sydney Wanderers | 13:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c7c82e6771",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c7c82e6771",
+                  "name": "Brisbane Roar FC vs Western Sydney Wanderers",
+                  "streams": [
+                    {
+                      "id": "st-c7c82e6771",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f17582c56",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797609775_hd/1797609775_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Brisbane Roar FC",
+            "team_b": "Western Sydney Wanderers",
+            "logo_a": "https://images.keovip88.net/images/teams/brisbane-roar.png",
+            "logo_b": "https://images.keovip88.net/images/teams/western-sydney.png",
+            "time": "13:00:00",
+            "date": "19/12",
+            "blv": "Ngu",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68b2_0840dae7_20261219.png?v=0840dae7",
             "width": 1600,
             "height": 1200
           }
