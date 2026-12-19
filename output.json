@@ -2319,6 +2319,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-97ea44e679",
+          "name": "Celta Vigo vs Atletico Madrid | 22:15 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-97ea44e679",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-97ea44e679",
+                  "name": "Celta Vigo vs Atletico Madrid",
+                  "streams": [
+                    {
+                      "id": "st-97ea44e679",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fcf50fb0bf",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690275_hd/1797690275_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Celta Vigo",
+            "team_b": "Atletico Madrid",
+            "logo_a": "https://images.keovip88.net/images/teams/celta-vigo.png",
+            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
+            "time": "22:15:00",
+            "date": "20/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23262665527268f9a85b1b_ca050349_20261219.png?v=ca050349",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
