@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -384,10 +384,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -436,7 +436,7 @@
             "time": "22:00:00",
             "date": "19/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -456,10 +456,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -508,7 +508,7 @@
             "time": "22:00:00",
             "date": "19/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -528,10 +528,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -580,7 +580,7 @@
             "time": "22:00:00",
             "date": "19/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -3702,6 +3702,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/7hucvz7vw8bu_39fa7012_20261219.png?v=39fa7012",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2ccf16c84e",
+          "name": "Besiktas Nữ vs Vakifbank Nữ | 17:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ccf16c84e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2ccf16c84e",
+                  "name": "Besiktas Nữ vs Vakifbank Nữ",
+                  "streams": [
+                    {
+                      "id": "st-2ccf16c84e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e28bb1daa7",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690653_hd/1797690653_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkey Sultanlar Ligi Nữ",
+            "team_a": "Besiktas Nữ",
+            "team_b": "Vakifbank Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
+            "time": "17:00:00",
+            "date": "20/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ehcty5e17ict_3677da2f_20261219.png?v=3677da2f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ef3f92e53a",
+          "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ | 21:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ef3f92e53a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ef3f92e53a",
+                  "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ",
+                  "streams": [
+                    {
+                      "id": "st-ef3f92e53a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0e13ff5812",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690708_hd/1797690708_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italy - Seri A1 Nữ ",
+            "team_a": "UYBA Busto Arsizio Nữ",
+            "team_b": "Conegliano Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/pfEiFCxS-h8saiGlG.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8SyXR1f5-zwIwk56d.png",
+            "time": "21:00:00",
+            "date": "20/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ijp99nv162kk_2792ae6f_20261219.png?v=2792ae6f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-652e54c1cd",
+          "name": "Vero Volley Nữ vs Macerata Nữ | 22:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-652e54c1cd",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-652e54c1cd",
+                  "name": "Vero Volley Nữ vs Macerata Nữ",
+                  "streams": [
+                    {
+                      "id": "st-652e54c1cd",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c25d518421",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690759_hd/1797690759_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italy - Seri A1 Nữ ",
+            "team_a": "Vero Volley Nữ",
+            "team_b": "Macerata Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/nDFzZVWg-UX4SZmJr.png",
+            "time": "22:00:00",
+            "date": "20/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/efxqeap8on57_21a9b863_20261219.png?v=21a9b863",
             "width": 1600,
             "height": 1200
           }
