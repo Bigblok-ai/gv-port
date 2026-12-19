@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-adffcbe8be",
-          "name": "Hung Yen vs TP Hồ Chí Minh | 18:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-adffcbe8be",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-adffcbe8be",
-                  "name": "Hung Yen vs TP Hồ Chí Minh",
-                  "streams": [
-                    {
-                      "id": "st-adffcbe8be",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-dd87b22362",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797655212_hd/1797655212_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Việt Nam",
-            "team_a": "Hung Yen",
-            "team_b": "TP Hồ Chí Minh",
-            "logo_a": "https://images.keovip88.net/images/teams/hung-yen.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ho-chi-minh-city.png",
-            "time": "18:00:00",
-            "date": "19/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3865527268f9ee69a6_76925fef_20261219.png?v=76925fef",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-ad31f2c90b",
           "name": "Brentford vs Newcastle United | 19:30 19/12",
