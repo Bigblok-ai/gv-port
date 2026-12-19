@@ -3660,6 +3660,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-c442882703",
+          "name": "Texas Tech Red Raiders vs Miami Hurricanes | 07:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c442882703",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c442882703",
+                  "name": "Texas Tech Red Raiders vs Miami Hurricanes",
+                  "streams": [
+                    {
+                      "id": "st-c442882703",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a327eee7fe",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797672443_hd/1797672443_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NCAA Playoffs Vòng Một",
+            "team_a": "Texas Tech Red Raiders",
+            "team_b": "Miami Hurricanes",
+            "logo_a": "https://static.flashscore.com/res/image/data/SKbf5Hhl-zslSsMIs.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/dfeEOBHG-AatU1t87.png",
+            "time": "07:30:00",
+            "date": "20/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hd0098wynfp7_61df1987_20261219.png?v=61df1987",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
