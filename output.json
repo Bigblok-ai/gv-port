@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-8c5e8f2107",
-          "name": "Kawasaki Frontale vs Kashiwa Reysol | 14:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8c5e8f2107",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-8c5e8f2107",
-                  "name": "Kawasaki Frontale vs Kashiwa Reysol",
-                  "streams": [
-                    {
-                      "id": "st-8c5e8f2107",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fbeedb2cf5",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797609854_hd/1797609854_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Kawasaki Frontale",
-            "team_b": "Kashiwa Reysol",
-            "logo_a": "https://images.keovip88.net/images/teams/kawasaki-frontale.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kashiwa-reysol.png",
-            "time": "14:00:00",
-            "date": "19/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68d6_17b9f4a0_20261219.png?v=17b9f4a0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-8a15413f03",
           "name": "Đồng Tâm Long An vs Becamex Bình Dương | 15:30 19/12",
@@ -2469,6 +2397,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26309277_474bc24d_20261219.png?v=474bc24d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8d5f2bd047",
+          "name": "Illawarra Hawks vs Melbourne United | 11:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d5f2bd047",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8d5f2bd047",
+                  "name": "Illawarra Hawks vs Melbourne United",
+                  "streams": [
+                    {
+                      "id": "st-8d5f2bd047",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-23cf03ebd1",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797671067_hd/1797671067_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "Illawarra Hawks",
+            "team_b": "Melbourne United",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e97aa6ff62044e05b1dc126043568a18.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/21d2a46a9599ab792dc3a7884839072f.png",
+            "time": "11:00:00",
+            "date": "20/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/27032271_b39248c3_20261219.png?v=b39248c3",
             "width": 1600,
             "height": 1200
           }
