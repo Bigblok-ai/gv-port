@@ -1244,11 +1244,83 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (9 LIVE)",
+      "name": "🏀 Bóng Rổ (10 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-0fe8c65c22",
+          "name": "Washington Wizards vs New York Knicks | 07:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0fe8c65c22",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0fe8c65c22",
+                  "name": "Washington Wizards vs New York Knicks",
+                  "streams": [
+                    {
+                      "id": "st-0fe8c65c22",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fc428b4b9f",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797641483_hd/1797641483_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Washington Wizards",
+            "team_b": "New York Knicks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
+            "time": "07:00:00",
+            "date": "19/12",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20348274_0f4af6dd_20261219.png?v=0f4af6dd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-eef6654b12",
           "name": "Charlotte Hornets vs Oklahoma City Thunder | 07:00 19/12",
