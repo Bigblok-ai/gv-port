@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-515400f07b",
-          "name": "Barcelona vs Real Sociedad | 03:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-515400f07b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-515400f07b",
-                  "name": "Barcelona vs Real Sociedad",
-                  "streams": [
-                    {
-                      "id": "st-515400f07b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6f077957c8",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797541997_hd/1797541997_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Barcelona",
-            "team_b": "Real Sociedad",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-barcelona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/real-sociedad.png",
-            "time": "03:00:00",
-            "date": "20/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1c8eb165527268f9cd0b63_0fae2bc4_20261220.png?v=0fae2bc4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-467c525bf3",
           "name": "FC Arouca vs Casa Pia AC | 03:30 20/12",
@@ -3872,11 +3800,83 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-bd73bc15b6",
+          "name": "Seattle Seahawks vs Philadelphia Eagles | 05:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bd73bc15b6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-bd73bc15b6",
+                  "name": "Seattle Seahawks vs Philadelphia Eagles",
+                  "streams": [
+                    {
+                      "id": "st-bd73bc15b6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-087ff56a7f",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797542745_hd/1797542745_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Seattle Seahawks",
+            "team_b": "Philadelphia Eagles",
+            "logo_a": "https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/p41c4aCr-tl6Yfhah.png",
+            "time": "05:00:00",
+            "date": "20/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9i53dgr21vse_ef81ab9f_20261220.png?v=ef81ab9f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-bbc69eba34",
           "name": "Boise State Broncos vs Texas Longhorns | 03:30 20/12",
@@ -3945,78 +3945,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/mwuhj4khgm6w_5835f0b2_20261220.png?v=5835f0b2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-bd73bc15b6",
-          "name": "Seattle Seahawks vs Philadelphia Eagles | 05:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bd73bc15b6",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bd73bc15b6",
-                  "name": "Seattle Seahawks vs Philadelphia Eagles",
-                  "streams": [
-                    {
-                      "id": "st-bd73bc15b6",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-087ff56a7f",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797542745_hd/1797542745_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Seattle Seahawks",
-            "team_b": "Philadelphia Eagles",
-            "logo_a": "https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/p41c4aCr-tl6Yfhah.png",
-            "time": "05:00:00",
-            "date": "20/12",
-            "blv": "Fin",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9i53dgr21vse_ef81ab9f_20261220.png?v=ef81ab9f",
             "width": 1600,
             "height": 1200
           }
