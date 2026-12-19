@@ -4088,83 +4088,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-570c4621d9",
-          "name": "Iowa Hawkeyes vs Tennessee Volunteers | 23:55 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-570c4621d9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-570c4621d9",
-                  "name": "Iowa Hawkeyes vs Tennessee Volunteers",
-                  "streams": [
-                    {
-                      "id": "st-570c4621d9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-81983a4935",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797542620_hd/1797542620_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NCAA Playoffs Vòng Một",
-            "team_a": "Iowa Hawkeyes",
-            "team_b": "Tennessee Volunteers",
-            "logo_a": "https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/fVnVx6fM-MDnLdPh6.png",
-            "time": "23:55:00",
-            "date": "19/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/2g2z6wn886w7_241d2f67_20261220.png?v=241d2f67",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bbc69eba34",
           "name": "Boise State Broncos vs Texas Longhorns | 03:30 20/12",
