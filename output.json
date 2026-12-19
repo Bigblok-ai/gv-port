@@ -2472,6 +2472,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-c59734d537",
+          "name": "Anyang Jung Kwan Jang Red Boosters vs Daegu KoGas Pegasus | 12:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c59734d537",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c59734d537",
+                  "name": "Anyang Jung Kwan Jang Red Boosters vs Daegu KoGas Pegasus",
+                  "streams": [
+                    {
+                      "id": "st-c59734d537",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9ed62de941",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797671364_hd/1797671364_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Anyang Jung Kwan Jang Red Boosters",
+            "team_b": "Daegu KoGas Pegasus",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/a41dc05de91a396420f82f30bab19765.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
+            "time": "12:00:00",
+            "date": "20/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26760379_24c76e5a_20261219.png?v=24c76e5a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
