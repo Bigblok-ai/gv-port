@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "18:00:00",
             "date": "19/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "18:00:00",
             "date": "19/12",
             "blv": "Tèo",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -2870,11 +2870,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-0019c97daf",
-                          "name": "Điếc",
+                          "id": "lnk-f88e585249",
+                          "name": "Sún",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797673185_hd/1797673185_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797677158_hd/1797677158_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2901,7 +2901,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
             "time": "12:05:00",
             "date": "20/12",
-            "blv": "Điếc",
+            "blv": "Sún",
             "is_live": false,
             "cate_type": "bongchuyen"
           },
