@@ -3638,83 +3638,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-73e7b3f009",
-          "name": "WLG vs TP | 23:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-73e7b3f009",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-73e7b3f009",
-                  "name": "WLG vs TP",
-                  "streams": [
-                    {
-                      "id": "st-73e7b3f009",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a69fc57c42",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797542402_hd/1797542402_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "HLL 2026 Super Cup",
-            "team_a": "WLG",
-            "team_b": "TP",
-            "logo_a": "https://liquipedia.net/commons/images/thumb/b/bc/We_Love_Gaming_2021_allmode.png/600px-We_Love_Gaming_2021_allmode.png",
-            "logo_b": "https://liquipedia.net/commons/images/thumb/4/45/The_ParadOx_allmode.png/600px-The_ParadOx_allmode.png",
-            "time": "23:00:00",
-            "date": "19/12",
-            "blv": "Cú",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pjoxww8wo7di_8c43c7a2_20261220.png?v=8c43c7a2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-32e319cf80",
           "name": "WPT vs WPT World Championship Main Event Day | 19:30 20/12",
