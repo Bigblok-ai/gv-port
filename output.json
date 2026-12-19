@@ -2760,49 +2760,40 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-dee0c9d709",
-          "name": "Expressway Co Nữ vs Hungkuk Nữ | 14:00 19/12",
+          "id": "gv-a967ff85a8",
+          "name": "Seoul Samsung Thunders vs Busan KTF Magicwings | 14:30 20/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-dee0c9d709",
+              "id": "src-a967ff85a8",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-dee0c9d709",
-                  "name": "Expressway Co Nữ vs Hungkuk Nữ",
+                  "id": "ct-a967ff85a8",
+                  "name": "Seoul Samsung Thunders vs Busan KTF Magicwings",
                   "streams": [
                     {
-                      "id": "st-dee0c9d709",
+                      "id": "st-a967ff85a8",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-69fb5de587",
-                          "name": "Mù",
+                          "id": "lnk-50b9b9f3a0",
+                          "name": "Điếc",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797610576_hd/1797610576_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797672222_hd/1797672222_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2822,26 +2813,35 @@
             }
           ],
           "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Expressway Co Nữ",
-            "team_b": "Hungkuk Nữ",
-            "logo_a": "https://upload.wikimedia.org/wikipedia/en/6/6a/Gyeongbuk_Gimcheon_Hi-pass.png",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiQxW9VmtRtE3paL-9Kx0p97gslk5DtN1w-RnY0Q4wPg&s=10",
-            "time": "14:00:00",
-            "date": "19/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "bongchuyen"
+            "league": "Korea Basketball League",
+            "team_a": "Seoul Samsung Thunders",
+            "team_b": "Busan KTF Magicwings",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/77da210054627a8fde62b8e6d76f3d74.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2cf065fbe1f93fb229c981c1d88d9618.png",
+            "time": "14:30:00",
+            "date": "20/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4sxc0czpnkv3_145d84ed_20261219.png?v=145d84ed",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38760371_46161816_20261219.png?v=46161816",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-4568b5b986",
           "name": "Fenerbahce vs Sultanbeyli | 23:00 19/12",
