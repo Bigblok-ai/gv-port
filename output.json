@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (9 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-37755fedac",
-          "name": "US Sassuolo Calcio vs Parma | 21:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-37755fedac",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-37755fedac",
-                  "name": "US Sassuolo Calcio vs Parma",
-                  "streams": [
-                    {
-                      "id": "st-37755fedac",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ab250d205d",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797655322_hd/1797655322_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "US Sassuolo Calcio",
-            "team_b": "Parma",
-            "logo_a": "https://images.keovip88.net/images/teams/sassuolo.png",
-            "logo_b": "https://images.keovip88.net/images/teams/parma.png",
-            "time": "21:00:00",
-            "date": "19/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3965527268f9ee6b6f_fc2acaaa_20261219.png?v=fc2acaaa",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7f25b1ddab",
           "name": "Bayer Leverkusen vs Eintracht Frankfurt | 21:30 19/12",
