@@ -2544,6 +2544,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-2f9bde8528",
+          "name": "Goyang Orions vs Seoul SK Knights | 14:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2f9bde8528",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2f9bde8528",
+                  "name": "Goyang Orions vs Seoul SK Knights",
+                  "streams": [
+                    {
+                      "id": "st-2f9bde8528",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fb11baeaea",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797671639_hd/1797671639_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Goyang Orions",
+            "team_b": "Seoul SK Knights",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/5b0e513f868dee6a403d7d5dfc3628b3.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
+            "time": "14:30:00",
+            "date": "20/12",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37760370_a6d5bf97_20261219.png?v=a6d5bf97",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
