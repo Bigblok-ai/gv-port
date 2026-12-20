@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (8 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f49e67d94d",
-          "name": "Nottingham Forest vs Everton | 21:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f49e67d94d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f49e67d94d",
-                  "name": "Nottingham Forest vs Everton",
-                  "streams": [
-                    {
-                      "id": "st-f49e67d94d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9ba55061fd",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690113_hd/1797690113_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Nottingham Forest",
-            "team_b": "Everton",
-            "logo_a": "https://images.keovip88.net/images/teams/nottingham-forest.png",
-            "logo_b": "https://images.keovip88.net/images/teams/everton.png",
-            "time": "21:00:00",
-            "date": "20/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0725_69c98f34_20261220.png?v=69c98f34",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-3ec0ca9586",
           "name": "SC Freiburg vs VfB Stuttgart | 21:30 20/12",
