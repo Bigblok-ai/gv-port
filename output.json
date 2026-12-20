@@ -2655,83 +2655,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1747794c1b",
-          "name": "Okayama Seagulls Nữ vs Osaka Marvelous Nữ | 12:05 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1747794c1b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1747794c1b",
-                  "name": "Okayama Seagulls Nữ vs Osaka Marvelous Nữ",
-                  "streams": [
-                    {
-                      "id": "st-1747794c1b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f88e585249",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797677158_hd/1797677158_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Okayama Seagulls Nữ",
-            "team_b": "Osaka Marvelous Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
-            "time": "12:05:00",
-            "date": "20/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fn9ephem3bx2_a5a04c6d_20261220.png?v=a5a04c6d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2ccf16c84e",
           "name": "Besiktas Nữ vs Vakifbank Nữ | 17:00 20/12",
