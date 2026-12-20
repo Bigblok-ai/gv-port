@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "18:00:00",
             "date": "20/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -2940,6 +2940,78 @@
           }
         },
         {
+          "id": "gv-8be714fd72",
+          "name": "Milwaukee Bucks vs Golden State Warriors | 08:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8be714fd72",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8be714fd72",
+                  "name": "Milwaukee Bucks vs Golden State Warriors",
+                  "streams": [
+                    {
+                      "id": "st-8be714fd72",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3e2eea7452",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762614_hd/1797762614_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Milwaukee Bucks",
+            "team_b": "Golden State Warriors",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c7341a14964f12885ea2ae80b76cebe8.png",
+            "time": "08:00:00",
+            "date": "21/12",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35448270_e96d0c4e_20261220.png?v=e96d0c4e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-a9ffa255ae",
           "name": "Besiktas Cola Turka vs Fenerbahce Ulker | 00:00 23/12",
           "type": "single",
@@ -3601,6 +3673,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/y3ni8tbn32c1_2f8feaca_20261220.png?v=2f8feaca",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-fb2d5d6750",
+          "name": "VLR vs WLG | 23:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fb2d5d6750",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-fb2d5d6750",
+                  "name": "VLR vs WLG",
+                  "streams": [
+                    {
+                      "id": "st-fb2d5d6750",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e703a41cef",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762674_hd/1797762674_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "HLL 2026 Super Cup",
+            "team_a": "VLR",
+            "team_b": "WLG",
+            "logo_a": "https://storage.googleapis.com/lolscore-bf2e2.appspot.com/optimize/images/teams/138853/256_index.png",
+            "logo_b": "https://storage.googleapis.com/lolscore-bf2e2.appspot.com/optimize/images/teams/126215/256_index.png",
+            "time": "23:00:00",
+            "date": "20/12",
+            "blv": "Cú",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/a4tu68qfl9vn_da304087_20261220.png?v=da304087",
             "width": 1600,
             "height": 1200
           }
