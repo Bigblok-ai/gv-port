@@ -11,11 +11,227 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-e19ba6e42d",
+          "name": "Schalke 04 vs Monchengladbach | 01:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e19ba6e42d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e19ba6e42d",
+                  "name": "Schalke 04 vs Monchengladbach",
+                  "streams": [
+                    {
+                      "id": "st-e19ba6e42d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8853496b0a",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797750698_hd/1797750698_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Schalke 04",
+            "team_b": "Monchengladbach",
+            "logo_a": "https://images.keovip88.net/images/teams/schalke-04.png",
+            "logo_b": "https://images.keovip88.net/images/teams/borussia-monchengladbach.png",
+            "time": "01:30:00",
+            "date": "21/12",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ec5a012b52",
+          "name": "Atalanta vs Napoli | 02:45 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ec5a012b52",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ec5a012b52",
+                  "name": "Atalanta vs Napoli",
+                  "streams": [
+                    {
+                      "id": "st-ec5a012b52",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fe8a91cef1",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762379_hd/1797762379_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Atalanta",
+            "team_b": "Napoli",
+            "logo_a": "https://images.keovip88.net/images/teams/atalanta.png",
+            "logo_b": "https://images.keovip88.net/images/teams/napoli.png",
+            "time": "02:45:00",
+            "date": "21/12",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-aeda90bc03",
+          "name": "Deportivo La Coruna vs Real Madrid | 03:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aeda90bc03",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-aeda90bc03",
+                  "name": "Deportivo La Coruna vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-aeda90bc03",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a94f46dc06",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762401_hd/1797762401_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Deportivo La Coruna",
+            "team_b": "Real Madrid",
+            "logo_a": "https://images.keovip88.net/images/teams/deportivo-la-coruna.png",
+            "logo_b": "https://images.keovip88.net/images/teams/real-madrid.png",
+            "time": "03:00:00",
+            "date": "21/12",
+            "blv": "Mason",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-9c4c853aba",
           "name": "FC Macarthur vs Central Coast Mariners FC | 15:00 21/12",
@@ -807,16 +1023,393 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-f718d3c6ae",
+          "name": "Athletic Bilbao vs Real Betis | 03:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f718d3c6ae",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f718d3c6ae",
+                  "name": "Athletic Bilbao vs Real Betis",
+                  "streams": [
+                    {
+                      "id": "st-f718d3c6ae",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-aed36fc085",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797700599_hd/1797700599_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Athletic Bilbao",
+            "team_b": "Real Betis",
+            "logo_a": "https://images.keovip88.net/images/teams/athletic-bilbao.png",
+            "logo_b": "https://images.keovip88.net/images/teams/real-betis.png",
+            "time": "03:00:00",
+            "date": "22/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb39365_1096e564_20261221.png?v=1096e564",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8c9011c153",
+          "name": "Chelsea FC vs Aston Villa | 03:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8c9011c153",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8c9011c153",
+                  "name": "Chelsea FC vs Aston Villa",
+                  "streams": [
+                    {
+                      "id": "st-8c9011c153",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ed6f271c04",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797700811_hd/1797700811_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-0d8320f526",
+                          "name": "Mason + Mù",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1797700815_hd/1797700815_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Chelsea FC",
+            "team_b": "Aston Villa",
+            "logo_a": "https://images.keovip88.net/images/teams/chelsea.png",
+            "logo_b": "https://images.keovip88.net/images/teams/aston-villa.png",
+            "time": "03:00:00",
+            "date": "22/12",
+            "blv": "Chồn, Mason + Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb39361_7033306a_20261221.png?v=7033306a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-c45ab93477",
+          "name": "Brooklyn Nets vs Washington Wizards | 03:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c45ab93477",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c45ab93477",
+                  "name": "Brooklyn Nets vs Washington Wizards",
+                  "streams": [
+                    {
+                      "id": "st-c45ab93477",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-68a2e9f457",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762445_hd/1797762445_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Brooklyn Nets",
+            "team_b": "Washington Wizards",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
+            "time": "03:00:00",
+            "date": "21/12",
+            "blv": "Chồn",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20448275_db1dec97_20261221.png?v=db1dec97",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6cac5087e9",
+          "name": "Toronto Raptors vs Houston Rockets | 03:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6cac5087e9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6cac5087e9",
+                  "name": "Toronto Raptors vs Houston Rockets",
+                  "streams": [
+                    {
+                      "id": "st-6cac5087e9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-863940ebb0",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762466_hd/1797762466_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Toronto Raptors",
+            "team_b": "Houston Rockets",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png",
+            "time": "03:30:00",
+            "date": "21/12",
+            "blv": "Ben",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21448276_cb8c383c_20261221.png?v=cb8c383c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-74b1d8f8ce",
+          "name": "Memphis Grizzlies vs Phoenix Suns | 04:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-74b1d8f8ce",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-74b1d8f8ce",
+                  "name": "Memphis Grizzlies vs Phoenix Suns",
+                  "streams": [
+                    {
+                      "id": "st-74b1d8f8ce",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3121426495",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762492_hd/1797762492_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Memphis Grizzlies",
+            "team_b": "Phoenix Suns",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",
+            "time": "04:00:00",
+            "date": "21/12",
+            "blv": "Cầy",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/27309278_227263aa_20261221.png?v=227263aa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-11516907b6",
           "name": "Cleveland Cavaliers vs Utah Jazz | 06:00 21/12",
@@ -2558,11 +3151,83 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-c165091754",
+          "name": "Giải vô địch phi tiêu thế giới vs PDC 2027 | 02:15 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c165091754",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c165091754",
+                  "name": "Giải vô địch phi tiêu thế giới vs PDC 2027",
+                  "streams": [
+                    {
+                      "id": "st-c165091754",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4058fbc1c0",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762896_hd/1797762896_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "PDC",
+            "team_a": "Giải vô địch phi tiêu thế giới",
+            "team_b": "PDC 2027",
+            "logo_a": "https://external-preview.redd.it/winmau-world-masters-to-return-as-pdc-event-undergoes-v0-Gg-gJkfBDxf_sSXuD-Lv_3G3oxQxiIDkCqO-Sr2x-vo.jpeg?auto=webp&s=2bfbac37b348c9bbd437e75d0f0fd0604234e514",
+            "logo_b": "https://external-preview.redd.it/winmau-world-masters-to-return-as-pdc-event-undergoes-v0-Gg-gJkfBDxf_sSXuD-Lv_3G3oxQxiIDkCqO-Sr2x-vo.jpeg?auto=webp&s=2bfbac37b348c9bbd437e75d0f0fd0604234e514",
+            "time": "02:15:00",
+            "date": "21/12",
+            "blv": "Nem",
+            "is_live": true,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/h9usv8emwf0o_8ecda6f1_20261221.png?v=8ecda6f1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-3f013bf778",
           "name": "PDC vs PDC | 19:40 21/12",
@@ -2936,11 +3601,155 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-62f414c69a",
+          "name": "Baltimore Ravens vs Pittsburgh Steelers | 01:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-62f414c69a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-62f414c69a",
+                  "name": "Baltimore Ravens vs Pittsburgh Steelers",
+                  "streams": [
+                    {
+                      "id": "st-62f414c69a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-15070fdb18",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797762979_hd/1797762979_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Baltimore Ravens",
+            "team_b": "Pittsburgh Steelers",
+            "logo_a": "https://static.flashscore.com/res/image/data/dUe4S2il-40MWbKRi.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/4YD54NCr-z5QECN77.png",
+            "time": "01:00:00",
+            "date": "21/12",
+            "blv": "Riko",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cxw4enhmsqx8_7adb865a_20261221.png?v=7adb865a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-501a2559a7",
+          "name": "Dallas Cowboys vs Los Angeles Rams | 04:25 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-501a2559a7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-501a2559a7",
+                  "name": "Dallas Cowboys vs Los Angeles Rams",
+                  "streams": [
+                    {
+                      "id": "st-501a2559a7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e5ed676213",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797763025_hd/1797763025_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Dallas Cowboys",
+            "team_b": "Los Angeles Rams",
+            "logo_a": "https://static.flashscore.com/res/image/data/2DROi6Wg-IqxwDINa.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/xKV01zyS-vNO3Pwqf.png",
+            "time": "04:25:00",
+            "date": "21/12",
+            "blv": "Riko",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/05a1fqqrxzad_13ee6a26_20261221.png?v=13ee6a26",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-a6c84439c5",
           "name": "Seattle Kraken vs Colorado Avalanche | 08:00 21/12",
