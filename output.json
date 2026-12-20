@@ -2223,7 +2223,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2296,78 +2296,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wgx2mc3ta1e5_90586dac_20261221.png?v=90586dac",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-652e54c1cd",
-          "name": "Vero Volley Nữ vs Macerata Nữ | 22:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-652e54c1cd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-652e54c1cd",
-                  "name": "Vero Volley Nữ vs Macerata Nữ",
-                  "streams": [
-                    {
-                      "id": "st-652e54c1cd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c25d518421",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690759_hd/1797690759_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italy - Seri A1 Nữ ",
-            "team_a": "Vero Volley Nữ",
-            "team_b": "Macerata Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/nDFzZVWg-UX4SZmJr.png",
-            "time": "22:00:00",
-            "date": "20/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/efxqeap8on57_21a9b863_20261221.png?v=21a9b863",
             "width": 1600,
             "height": 1200
           }
@@ -2448,83 +2376,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (1 LIVE)",
+      "name": "🎮 Esport",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e30e4e715f",
-          "name": "Grand Final vs Grand Final | 21:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e30e4e715f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e30e4e715f",
-                  "name": "Grand Final vs Grand Final",
-                  "streams": [
-                    {
-                      "id": "st-e30e4e715f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8f89d2c260",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797692107_hd/1797692107_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "CS2-Digital Crusade DraculaN Season 8",
-            "team_a": "Grand Final",
-            "team_b": "Grand Final",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNP8AYLkvZ_Yqovymfblv8E9UZmqSnQi0vaH_rRYNdcw&s",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNP8AYLkvZ_Yqovymfblv8E9UZmqSnQi0vaH_rRYNdcw&s",
-            "time": "21:00:00",
-            "date": "20/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/y3ni8tbn32c1_2f8feaca_20261221.png?v=2f8feaca",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c165091754",
           "name": "Giải vô địch phi tiêu thế giới vs PDC 2027 | 02:15 21/12",
