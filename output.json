@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "gv-25ca818b2c",
+          "name": "Brighton   Hove Albion vs Ipswich | 21:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-25ca818b2c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-25ca818b2c",
+                  "name": "Brighton   Hove Albion vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-25ca818b2c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e4e814f7ea",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690082_hd/1797690082_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Brighton   Hove Albion",
+            "team_b": "Ipswich",
+            "logo_a": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ipswich-town.png",
+            "time": "21:00:00",
+            "date": "20/12",
+            "blv": "Mù",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23262365527268f9a857fb_2149c96e_20261220.png?v=2149c96e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-f49e67d94d",
           "name": "Nottingham Forest vs Everton | 21:00 20/12",
           "type": "single",
@@ -233,78 +305,6 @@
           }
         },
         {
-          "id": "gv-25ca818b2c",
-          "name": "Brighton   Hove Albion vs Ipswich | 21:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-25ca818b2c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-25ca818b2c",
-                  "name": "Brighton   Hove Albion vs Ipswich",
-                  "streams": [
-                    {
-                      "id": "st-25ca818b2c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e4e814f7ea",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690082_hd/1797690082_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Brighton   Hove Albion",
-            "team_b": "Ipswich",
-            "logo_a": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ipswich-town.png",
-            "time": "21:00:00",
-            "date": "20/12",
-            "blv": "Mù",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23262365527268f9a857fb_2149c96e_20261220.png?v=2149c96e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-e2fd4a37df",
           "name": "Sunderland vs Crystal Palace | 21:00 20/12",
           "type": "single",
@@ -312,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +364,7 @@
             "time": "21:00:00",
             "date": "20/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -384,10 +384,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -436,7 +436,7 @@
             "time": "21:00:00",
             "date": "20/12",
             "blv": "Hấu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -456,10 +456,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -508,7 +508,7 @@
             "time": "21:00:00",
             "date": "20/12",
             "blv": "Tèo",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1782,83 +1782,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-225c58379d",
-          "name": "Shanghai Jiushi Sharks vs Suzhou Dragons Kentier | 18:35 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-225c58379d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-225c58379d",
-                  "name": "Shanghai Jiushi Sharks vs Suzhou Dragons Kentier",
-                  "streams": [
-                    {
-                      "id": "st-225c58379d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6740e42c3f",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690580_hd/1797690580_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Shanghai Jiushi Sharks",
-            "team_b": "Suzhou Dragons Kentier",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d67cd54e91fe7a46a2f9bdd646544989.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
-            "time": "18:35:00",
-            "date": "20/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34773472_de01989e_20261220.png?v=de01989e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c45ab93477",
           "name": "Brooklyn Nets vs Washington Wizards | 03:00 21/12",
@@ -2727,11 +2655,83 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-ef3f92e53a",
+          "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ | 21:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ef3f92e53a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ef3f92e53a",
+                  "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ",
+                  "streams": [
+                    {
+                      "id": "st-ef3f92e53a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0e13ff5812",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690708_hd/1797690708_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italy - Seri A1 Nữ ",
+            "team_a": "UYBA Busto Arsizio Nữ",
+            "team_b": "Conegliano Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/pfEiFCxS-h8saiGlG.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8SyXR1f5-zwIwk56d.png",
+            "time": "21:00:00",
+            "date": "20/12",
+            "blv": "Chồn",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ijp99nv162kk_2792ae6f_20261220.png?v=2792ae6f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-2ccf16c84e",
           "name": "Besiktas Nữ vs Vakifbank Nữ | 17:00 20/12",
@@ -2800,78 +2800,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ehcty5e17ict_3677da2f_20261220.png?v=3677da2f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ef3f92e53a",
-          "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ | 21:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ef3f92e53a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ef3f92e53a",
-                  "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ",
-                  "streams": [
-                    {
-                      "id": "st-ef3f92e53a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0e13ff5812",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690708_hd/1797690708_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italy - Seri A1 Nữ ",
-            "team_a": "UYBA Busto Arsizio Nữ",
-            "team_b": "Conegliano Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/pfEiFCxS-h8saiGlG.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8SyXR1f5-zwIwk56d.png",
-            "time": "21:00:00",
-            "date": "20/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ijp99nv162kk_2792ae6f_20261220.png?v=2792ae6f",
             "width": 1600,
             "height": 1200
           }
@@ -3096,7 +3024,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3109,10 +3037,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3161,7 +3089,7 @@
             "time": "21:00:00",
             "date": "20/12",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
