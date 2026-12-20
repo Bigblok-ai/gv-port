@@ -1322,78 +1322,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-f2325561ec",
-          "name": "Dallas Mavericks vs Chicago Bulls | 08:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f2325561ec",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f2325561ec",
-                  "name": "Dallas Mavericks vs Chicago Bulls",
-                  "streams": [
-                    {
-                      "id": "st-f2325561ec",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4bc021c9d9",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797670398_hd/1797670398_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Dallas Mavericks",
-            "team_b": "Chicago Bulls",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/0ae1b26dafd6ba3ff82f91d19b235038.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png",
-            "time": "08:00:00",
-            "date": "20/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25309276_60be5b41_20261220.png?v=60be5b41",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-e4f1e50332",
           "name": "Denver Nuggets vs Los Angeles Lakers | 09:00 20/12",
           "type": "single",
@@ -1473,10 +1401,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1525,7 +1453,7 @@
             "time": "11:00:00",
             "date": "20/12",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2333,7 +2261,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2346,10 +2274,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2398,7 +2326,7 @@
             "time": "11:05:00",
             "date": "20/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
@@ -3143,7 +3071,7 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "name": "🥊 Võ Thuật (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3221,78 +3149,6 @@
           }
         },
         {
-          "id": "gv-1deada3d10",
-          "name": "RISE WORLD SERIES vs 2026 TOKYO Final | 11:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1deada3d10",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1deada3d10",
-                  "name": "RISE WORLD SERIES vs 2026 TOKYO Final",
-                  "streams": [
-                    {
-                      "id": "st-1deada3d10",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-759b428c55",
-                          "name": "BLV Cầy vs Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797646852_hd/1797646852_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "RISE WORLD SERIES 2026 TOKYO Final ",
-            "team_a": "RISE WORLD SERIES",
-            "team_b": "2026 TOKYO Final",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM2NQa93UJxM-6H3NMbI-UrNOe-JHId7r8mTX9on-sVkRCrkupSkVirKTu&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCyulZzsA3EaM7ZzWZDzZG1ZAm2Elq1CTVzi0M2rLLFHaL0GHRTayhmk&s=10",
-            "time": "11:00:00",
-            "date": "20/12",
-            "blv": "BLV Cầy vs Cú",
-            "is_live": false,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gm37ozxswgma_0fc5dd7c_20261220.png?v=0fc5dd7c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-04c37f1849",
           "name": "RISE WORLD SERIES 2026 vs TOKYO FINAL | 11:00 20/12",
           "type": "single",
@@ -3300,10 +3156,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3352,7 +3208,7 @@
             "time": "11:00:00",
             "date": "20/12",
             "blv": "BLV Cầy vs Cú",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
