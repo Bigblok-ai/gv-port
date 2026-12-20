@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4bf90b434a",
-          "name": "Hong Kong vs Kitchee | 15:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4bf90b434a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4bf90b434a",
-                  "name": "Hong Kong vs Kitchee",
-                  "streams": [
-                    {
-                      "id": "st-4bf90b434a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c6fe750e7f",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797689786_hd/1797689786_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hong Kong Premier League",
-            "team_a": "Hong Kong",
-            "team_b": "Kitchee",
-            "logo_a": "https://static.flashscore.com/res/image/data/QZwU9WXg-6yepIGfB.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Cx01dTfM-YBnXkHJq.png",
-            "time": "15:30:00",
-            "date": "20/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/7wg56tpv5qj6_ce6af2d3_20261220.png?v=ce6af2d3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-cb7aa01a53",
           "name": "Bình Phước vs Sông Lam Nghệ An | 18:00 20/12",
