@@ -2117,83 +2117,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-20046e9641",
-          "name": "Hisamitsu Springs Nữ vs Ageo Nữ | 11:05 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-20046e9641",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-20046e9641",
-                  "name": "Hisamitsu Springs Nữ vs Ageo Nữ",
-                  "streams": [
-                    {
-                      "id": "st-20046e9641",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-142c75db34",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797736487_hd/1797736487_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Hisamitsu Springs Nữ",
-            "team_b": "Ageo Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/djDTeKyB-v3YmnHll.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/IDJLoIcM-Q9VBAmE7.png",
-            "time": "11:05:00",
-            "date": "20/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23n7stwanh8i_ce0c2631_20261220.png?v=ce0c2631",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1747794c1b",
           "name": "Okayama Seagulls Nữ vs Osaka Marvelous Nữ | 12:05 20/12",
