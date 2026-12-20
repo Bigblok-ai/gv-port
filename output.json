@@ -1313,6 +1313,78 @@
           }
         },
         {
+          "id": "gv-2751dfa372",
+          "name": "Al-Nassr FC vs Al Kholood | 23:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2751dfa372",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2751dfa372",
+                  "name": "Al-Nassr FC vs Al Kholood",
+                  "streams": [
+                    {
+                      "id": "st-2751dfa372",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-eee293f3ec",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797750308_hd/1797750308_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sandy Super Cup",
+            "team_a": "Al-Nassr FC",
+            "team_b": "Al Kholood",
+            "logo_a": "https://images.keovip88.net/images/teams/al-nassr.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-kholood.png",
+            "time": "23:00:00",
+            "date": "20/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b21d4b9f9e2eb77df06d8f3_f9d099f1_20261220.png?v=f9d099f1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-f012ef862b",
           "name": "Arsenal vs Manchester United | 23:30 20/12",
           "type": "single",
@@ -1489,49 +1561,40 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-c59734d537",
-          "name": "Anyang Jung Kwan Jang Red Boosters vs Daegu KoGas Pegasus | 12:00 20/12",
+          "id": "gv-1bcec31f1c",
+          "name": "Genoa vs Udinese | 00:00 21/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-c59734d537",
+              "id": "src-1bcec31f1c",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-c59734d537",
-                  "name": "Anyang Jung Kwan Jang Red Boosters vs Daegu KoGas Pegasus",
+                  "id": "ct-1bcec31f1c",
+                  "name": "Genoa vs Udinese",
                   "streams": [
                     {
-                      "id": "st-c59734d537",
+                      "id": "st-1bcec31f1c",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-9ed62de941",
-                          "name": "Mason",
+                          "id": "lnk-ba91f7e14b",
+                          "name": "Tỵ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797671364_hd/1797671364_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797750359_hd/1797750359_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1551,26 +1614,179 @@
             }
           ],
           "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Anyang Jung Kwan Jang Red Boosters",
-            "team_b": "Daegu KoGas Pegasus",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/a41dc05de91a396420f82f30bab19765.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
-            "time": "12:00:00",
-            "date": "20/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "basketball"
+            "league": "Seria A",
+            "team_a": "Genoa",
+            "team_b": "Udinese",
+            "logo_a": "https://images.keovip88.net/images/teams/genoa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/udinese.png",
+            "time": "00:00:00",
+            "date": "21/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26760379_24c76e5a_20261220.png?v=24c76e5a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a40cc820fc8fb38ff0_818d161f_20261220.png?v=818d161f",
             "width": 1600,
             "height": 1200
           }
         },
+        {
+          "id": "gv-488e329997",
+          "name": "Getafe vs Levante | 00:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-488e329997",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-488e329997",
+                  "name": "Getafe vs Levante",
+                  "streams": [
+                    {
+                      "id": "st-488e329997",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bc3ae4e437",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797750444_hd/1797750444_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Getafe",
+            "team_b": "Levante",
+            "logo_a": "https://images.keovip88.net/images/teams/getafe.png",
+            "logo_b": "https://images.keovip88.net/images/teams/levante.png",
+            "time": "00:30:00",
+            "date": "21/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39054_18fe999f_20261220.png?v=18fe999f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a88a4ec3be",
+          "name": "Aris Salonica vs AEK Athens | 00:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a88a4ec3be",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a88a4ec3be",
+                  "name": "Aris Salonica vs AEK Athens",
+                  "streams": [
+                    {
+                      "id": "st-a88a4ec3be",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a7f95dec2",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797750513_hd/1797750513_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Hy Lạp",
+            "team_a": "Aris Salonica",
+            "team_b": "AEK Athens",
+            "logo_a": "https://images.keovip88.net/images/teams/aris-thessaloniki.png",
+            "logo_b": "https://images.keovip88.net/images/teams/aek-athens.png",
+            "time": "00:30:00",
+            "date": "21/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39072_bcdd0194_20261220.png?v=bcdd0194",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_basketball",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-4ef2cff71a",
           "name": "Cairns Taipans vs Perth Wildcats | 13:00 20/12",
@@ -1651,10 +1867,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1703,7 +1919,7 @@
             "time": "14:30:00",
             "date": "20/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1723,10 +1939,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1775,7 +1991,7 @@
             "time": "14:30:00",
             "date": "20/12",
             "blv": "Điếc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
