@@ -2655,83 +2655,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-ef3f92e53a",
-          "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ | 21:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ef3f92e53a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ef3f92e53a",
-                  "name": "UYBA Busto Arsizio Nữ vs Conegliano Nữ",
-                  "streams": [
-                    {
-                      "id": "st-ef3f92e53a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0e13ff5812",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690708_hd/1797690708_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italy - Seri A1 Nữ ",
-            "team_a": "UYBA Busto Arsizio Nữ",
-            "team_b": "Conegliano Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/pfEiFCxS-h8saiGlG.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8SyXR1f5-zwIwk56d.png",
-            "time": "21:00:00",
-            "date": "20/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ijp99nv162kk_2792ae6f_20261220.png?v=2792ae6f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2ccf16c84e",
           "name": "Besiktas Nữ vs Vakifbank Nữ | 17:00 20/12",
