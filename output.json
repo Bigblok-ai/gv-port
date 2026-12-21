@@ -1172,7 +1172,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1185,10 +1185,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1237,7 +1237,7 @@
             "time": "07:00:00",
             "date": "22/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1257,10 +1257,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1309,7 +1309,7 @@
             "time": "07:00:00",
             "date": "22/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1329,10 +1329,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1381,7 +1381,7 @@
             "time": "07:00:00",
             "date": "22/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -3230,8 +3230,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-fdfcd729a1",
-          "name": "Washington Capitals vs Toronto Maple Leafs | 02:00 22/12",
+          "id": "gv-11b8601716",
+          "name": "St.Louis Blues vs Florida Panthers | 07:00 22/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -3241,78 +3241,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fdfcd729a1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fdfcd729a1",
-                  "name": "Washington Capitals vs Toronto Maple Leafs",
-                  "streams": [
-                    {
-                      "id": "st-fdfcd729a1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a817b78cf6",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797700941_hd/1797700941_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Washington Capitals",
-            "team_b": "Toronto Maple Leafs",
-            "logo_a": "https://static.flashscore.com/res/image/data/4OnfGCdM-CrRgOfUf.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/YNzyDZjl-xC30mm91.png",
-            "time": "02:00:00",
-            "date": "22/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wq7ejnp7akut_c69be34b_20261222.png?v=c69be34b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-11b8601716",
-          "name": "St.Louis Blues vs Florida Panthers | 07:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -3361,7 +3289,7 @@
             "time": "07:00:00",
             "date": "22/12",
             "blv": "Fin",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
@@ -3873,87 +3801,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/bp9lm3og9lgc_a31d1376_20261222.png?v=a31d1376",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_formula1",
-      "name": "🏅 Thể Thao (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-24e9591dfc",
-          "name": "PDC vs Giải vô địch phi tiêu thế giới PDC 2027 Day 12 | 02:15 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-24e9591dfc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-24e9591dfc",
-                  "name": "PDC vs Giải vô địch phi tiêu thế giới PDC 2027 Day 12",
-                  "streams": [
-                    {
-                      "id": "st-24e9591dfc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d73274e668",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797854133_hd/1797854133_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải vô địch phi tiêu thế giới PDC 2027 Day 12",
-            "team_a": "PDC",
-            "team_b": "Giải vô địch phi tiêu thế giới PDC 2027 Day 12",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgKqNBR6pwjHgzUmJUXBiQxoIa2_MCPknG_Sx2rOWaj73yZKvZjWJcsr8&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6XD7LWkX4eytg22vveOoHg2xH-0BAjKeyZ-B2S2N9VIdDkl_3EnDPAFuI&s=10",
-            "time": "02:15:00",
-            "date": "22/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "formula1"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jmtpaunbs51g_57ccf5bc_20261222.png?v=57ccf5bc",
             "width": 1600,
             "height": 1200
           }
