@@ -3673,83 +3673,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-3cd5adf27f",
-          "name": "Detroit Lions vs Minnesota Vikings | 08:20 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3cd5adf27f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3cd5adf27f",
-                  "name": "Detroit Lions vs Minnesota Vikings",
-                  "streams": [
-                    {
-                      "id": "st-3cd5adf27f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c9a8c3daee",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797763067_hd/1797763067_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Detroit Lions",
-            "team_b": "Minnesota Vikings",
-            "logo_a": "https://static.flashscore.com/res/image/data/zkjAStEa-z5QECN77.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/biIGYHdM-lKpbmRGS.png",
-            "time": "08:20:00",
-            "date": "21/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ep29pi8fm8we_3230ed6c_20261221.png?v=3230ed6c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-fdfcd729a1",
           "name": "Washington Capitals vs Toronto Maple Leafs | 02:00 22/12",
