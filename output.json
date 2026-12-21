@@ -3457,83 +3457,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a6c84439c5",
-          "name": "Seattle Kraken vs Colorado Avalanche | 08:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a6c84439c5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a6c84439c5",
-                  "name": "Seattle Kraken vs Colorado Avalanche",
-                  "streams": [
-                    {
-                      "id": "st-a6c84439c5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-37665ad81c",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797763131_hd/1797763131_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Seattle Kraken",
-            "team_b": "Colorado Avalanche",
-            "logo_a": "https://static.flashscore.com/res/image/data/27xHQnjl-MwlAwpun.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/hzAqe0zB-UkrSKu1K.png",
-            "time": "08:00:00",
-            "date": "21/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lf4zbs6hvoal_6097de9d_20261221.png?v=6097de9d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-3cd5adf27f",
           "name": "Detroit Lions vs Minnesota Vikings | 08:20 21/12",
