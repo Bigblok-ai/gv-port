@@ -1184,6 +1184,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-5c5730a4b6",
+          "name": "Taunton Town vs Frome Town | 02:45 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5c5730a4b6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5c5730a4b6",
+                  "name": "Taunton Town vs Frome Town",
+                  "streams": [
+                    {
+                      "id": "st-5c5730a4b6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-502a8ff902",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1797701010_hd/1797701010_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "England - Non League Premier",
+            "team_a": "Taunton Town",
+            "team_b": "Frome Town",
+            "logo_a": "",
+            "logo_b": "",
+            "time": "02:45:00",
+            "date": "23/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/t4d9kx8fofp3_6654c734_20261222.png?v=6654c734",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
