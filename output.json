@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -240,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +292,7 @@
             "time": "19:15:00",
             "date": "21/12",
             "blv": "Súp",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -312,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +364,7 @@
             "time": "19:45:00",
             "date": "21/12",
             "blv": "Ngọng",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1339,78 +1339,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-a504667aad",
-          "name": "KCC Egis vs LG Sakers | 17:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a504667aad",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a504667aad",
-                  "name": "KCC Egis vs LG Sakers",
-                  "streams": [
-                    {
-                      "id": "st-a504667aad",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f0dcf28df7",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797792082_hd/1797792082_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "South Korean KBL Cup",
-            "team_a": "KCC Egis",
-            "team_b": "LG Sakers",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_pHAJp1Yomh-vWnGgMcjg_ui0gKjuJ882dRmgRBD3CQ&s=10",
-            "logo_b": "https://static.flashscore.com/res/image/data/M5dauNCa-2el3ggr9.png",
-            "time": "17:00:00",
-            "date": "21/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qp6ng5kso9tt_ac8c5a97_20261221.png?v=ac8c5a97",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-a9e4b725fa",
           "name": "SiChuan Jingqiang Blue Whales vs Guangdong Southern Tigers | 18:35 21/12",
           "type": "single",
@@ -1706,10 +1634,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1758,7 +1686,7 @@
             "time": "19:00:00",
             "date": "21/12",
             "blv": "Mason",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -3583,7 +3511,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3596,10 +3524,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3648,7 +3576,7 @@
             "time": "19:40:00",
             "date": "21/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
