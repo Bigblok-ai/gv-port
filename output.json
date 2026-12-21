@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7e576bdbdd",
-          "name": "TDTT Bac Ninh vs Thanh Hóa | 18:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7e576bdbdd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7e576bdbdd",
-                  "name": "TDTT Bac Ninh vs Thanh Hóa",
-                  "streams": [
-                    {
-                      "id": "st-7e576bdbdd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-80d726e620",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797790892_hd/1797790892_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "TDTT Bac Ninh",
-            "team_b": "Thanh Hóa",
-            "logo_a": "https://images.keovip88.net/images/teams/tdtt-bac-ninh.PNG",
-            "logo_b": "https://images.keovip88.net/images/teams/thanh-hoa.png",
-            "time": "18:00:00",
-            "date": "21/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-dafa70962c",
           "name": "SHB Đà Nẵng vs Công An Hà Nội | 18:00 21/12",
@@ -156,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4b961c5ea2",
-          "name": "Hải Phòng vs TP Hồ Chí Minh | 18:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4b961c5ea2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4b961c5ea2",
-                  "name": "Hải Phòng vs TP Hồ Chí Minh",
-                  "streams": [
-                    {
-                      "id": "st-4b961c5ea2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ec01894332",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797790948_hd/1797790948_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Hải Phòng",
-            "team_b": "TP Hồ Chí Minh",
-            "logo_a": "https://images.keovip88.net/images/teams/hai-phong.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ho-chi-minh-city.png",
-            "time": "18:00:00",
-            "date": "21/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1",
             "width": 1600,
             "height": 1200
           }
@@ -1325,6 +1181,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393de_e0442050_20261221.png?v=e0442050",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-d5dc5c4997",
+          "name": "Damascus Al Ahli vs Hottin | 20:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d5dc5c4997",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d5dc5c4997",
+                  "name": "Damascus Al Ahli vs Hottin",
+                  "streams": [
+                    {
+                      "id": "st-d5dc5c4997",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f9de6219fc",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797791625_hd/1797791625_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Syria - Premier League ",
+            "team_a": "Damascus Al Ahli",
+            "team_b": "Hottin",
+            "logo_a": "https://static.flashscore.com/res/image/data/f1Df7KeM-29Hb7UEa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sukhothai.png",
+            "time": "20:00:00",
+            "date": "22/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9xpj4gckahq8_bcd31706_20261221.png?v=bcd31706",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-279ff05209",
+          "name": "Al Ittihad vs Tishreen | 20:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-279ff05209",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-279ff05209",
+                  "name": "Al Ittihad vs Tishreen",
+                  "streams": [
+                    {
+                      "id": "st-279ff05209",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c51fa67aa5",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797791716_hd/1797791716_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Syria - Premier League ",
+            "team_a": "Al Ittihad",
+            "team_b": "Tishreen",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSp77LSqVXAeuYLCqO7zVFkuBwfjMEyKLoVYzYTvwO0w&s",
+            "logo_b": "https://images.keovip88.net/images/teams/tokushima-vortis.png",
+            "time": "20:00:00",
+            "date": "22/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5kyyrb7d75tb_46128284_20261221.png?v=46128284",
             "width": 1600,
             "height": 1200
           }
