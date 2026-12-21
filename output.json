@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f718d3c6ae",
-          "name": "Athletic Bilbao vs Real Betis | 03:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f718d3c6ae",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f718d3c6ae",
-                  "name": "Athletic Bilbao vs Real Betis",
-                  "streams": [
-                    {
-                      "id": "st-f718d3c6ae",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-aed36fc085",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797700599_hd/1797700599_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Athletic Bilbao",
-            "team_b": "Real Betis",
-            "logo_a": "https://images.keovip88.net/images/teams/athletic-bilbao.png",
-            "logo_b": "https://images.keovip88.net/images/teams/real-betis.png",
-            "time": "03:00:00",
-            "date": "22/12",
-            "blv": "Trĩ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb39365_1096e564_20261222.png?v=1096e564",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-8c9011c153",
           "name": "Chelsea FC vs Aston Villa | 03:00 22/12",
@@ -96,10 +24,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -165,7 +93,7 @@
             "time": "03:00:00",
             "date": "22/12",
             "blv": "Chồn, Mason + Mù",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -173,6 +101,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb39361_7033306a_20261222.png?v=7033306a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f718d3c6ae",
+          "name": "Athletic Bilbao vs Real Betis | 03:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f718d3c6ae",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f718d3c6ae",
+                  "name": "Athletic Bilbao vs Real Betis",
+                  "streams": [
+                    {
+                      "id": "st-f718d3c6ae",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-aed36fc085",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797700599_hd/1797700599_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Athletic Bilbao",
+            "team_b": "Real Betis",
+            "logo_a": "https://images.keovip88.net/images/teams/athletic-bilbao.png",
+            "logo_b": "https://images.keovip88.net/images/teams/real-betis.png",
+            "time": "03:00:00",
+            "date": "22/12",
+            "blv": "Trĩ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb39365_1096e564_20261222.png?v=1096e564",
             "width": 1600,
             "height": 1200
           }
