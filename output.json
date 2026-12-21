@@ -1040,6 +1040,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-41e9936614",
+          "name": "Ninh Bình FC vs Thể Công Viettel | 18:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-41e9936614",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-41e9936614",
+                  "name": "Ninh Bình FC vs Thể Công Viettel",
+                  "streams": [
+                    {
+                      "id": "st-41e9936614",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-828177a785",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797791483_hd/1797791483_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V-League",
+            "team_a": "Ninh Bình FC",
+            "team_b": "Thể Công Viettel",
+            "logo_a": "https://images.keovip88.net/images/teams/ninh-binh-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/viettel-fc.png",
+            "time": "18:00:00",
+            "date": "22/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393b7_cc762240_20261221.png?v=cc762240",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
