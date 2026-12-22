@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c612bac1a5",
-          "name": "Sporting Braga vs Academico Viseu | 01:45 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c612bac1a5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c612bac1a5",
-                  "name": "Sporting Braga vs Academico Viseu",
-                  "streams": [
-                    {
-                      "id": "st-c612bac1a5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d8fe12aae6",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797701010_hd/1797701010_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "Sporting Braga",
-            "team_b": "Academico Viseu",
-            "logo_a": "https://images.keovip88.net/images/teams/sporting-braga.png",
-            "logo_b": "https://images.keovip88.net/images/teams/viseu.png",
-            "time": "01:45:00",
-            "date": "23/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a90cc820fc8fb395b0_ffe65c8d_20261223.png?v=ffe65c8d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d1ba0252ea",
           "name": "Inter Milan vs Lazio | 03:00 23/12",
