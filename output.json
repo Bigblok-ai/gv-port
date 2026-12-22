@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "03:00:00",
             "date": "23/12",
             "blv": "Ngọng",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -444,6 +444,438 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb396a2_63e83d06_20261223.png?v=63e83d06",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6f270d7812",
+          "name": "Persib Bandung vs Bhayangkara Solo FC | 19:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6f270d7812",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6f270d7812",
+                  "name": "Persib Bandung vs Bhayangkara Solo FC",
+                  "streams": [
+                    {
+                      "id": "st-6f270d7812",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-dd95f696ca",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967519_hd/1797967519_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "Persib Bandung",
+            "team_b": "Bhayangkara Solo FC",
+            "logo_a": "https://images.keovip88.net/images/teams/persib-bandung.png",
+            "logo_b": "https://images.keovip88.net/images/teams/bhayangkara-solo-fc.png",
+            "time": "19:00:00",
+            "date": "23/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb396d0_2de0cd60_20261223.png?v=2de0cd60",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-80e71787f6",
+          "name": "Johor Darul Takzim vs Selangor PB | 19:15 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-80e71787f6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-80e71787f6",
+                  "name": "Johor Darul Takzim vs Selangor PB",
+                  "streams": [
+                    {
+                      "id": "st-80e71787f6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9ff678a729",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967543_hd/1797967543_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Malaysia",
+            "team_a": "Johor Darul Takzim",
+            "team_b": "Selangor PB",
+            "logo_a": "https://images.keovip88.net/images/teams/johor-darul-takzim.png",
+            "logo_b": "https://images.keovip88.net/images/teams/selangor.png",
+            "time": "19:15:00",
+            "date": "23/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb39700_b4d19ee6_20261223.png?v=b4d19ee6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-86e1ea44b5",
+          "name": "Hatta vs Dubai United | 19:50 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-86e1ea44b5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-86e1ea44b5",
+                  "name": "Hatta vs Dubai United",
+                  "streams": [
+                    {
+                      "id": "st-86e1ea44b5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-947146f82c",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967565_hd/1797967565_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG UAE",
+            "team_a": "Hatta",
+            "team_b": "Dubai United",
+            "logo_a": "https://images.keovip88.net/images/teams/hatta.png",
+            "logo_b": "https://images.keovip88.net/images/teams/dubai-united.png",
+            "time": "19:50:00",
+            "date": "23/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb3971a_41469db1_20261223.png?v=41469db1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-9e65a8ae7c",
+          "name": "Terengganu vs Kuching FA | 20:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9e65a8ae7c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9e65a8ae7c",
+                  "name": "Terengganu vs Kuching FA",
+                  "streams": [
+                    {
+                      "id": "st-9e65a8ae7c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cb2d5f1bdc",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967587_hd/1797967587_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Malaysia",
+            "team_a": "Terengganu",
+            "team_b": "Kuching FA",
+            "logo_a": "https://images.keovip88.net/images/teams/terengganu.png",
+            "logo_b": "https://images.keovip88.net/images/teams/kuching-fa.png",
+            "time": "20:00:00",
+            "date": "23/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb39732_9552872b_20261223.png?v=9552872b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ab77c75036",
+          "name": "Al Masry vs El Gounah | 22:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ab77c75036",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ab77c75036",
+                  "name": "Al Masry vs El Gounah",
+                  "streams": [
+                    {
+                      "id": "st-ab77c75036",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-75290dfc32",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967613_hd/1797967613_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Ai Cập",
+            "team_a": "Al Masry",
+            "team_b": "El Gounah",
+            "logo_a": "https://images.keovip88.net/images/teams/al-masry.png",
+            "logo_b": "https://images.keovip88.net/images/teams/el-gouna-fc.png",
+            "time": "22:00:00",
+            "date": "23/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb3979e_2ae11129_20261223.png?v=2ae11129",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-863abc61c3",
+          "name": "Ajman Club vs Al Wasl FC | 22:35 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-863abc61c3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-863abc61c3",
+                  "name": "Ajman Club vs Al Wasl FC",
+                  "streams": [
+                    {
+                      "id": "st-863abc61c3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fce40e0e48",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967633_hd/1797967633_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG UAE",
+            "team_a": "Ajman Club",
+            "team_b": "Al Wasl FC",
+            "logo_a": "https://images.keovip88.net/images/teams/ajman.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-wasl.png",
+            "time": "22:35:00",
+            "date": "23/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ab0cc820fc8fb397cb_af29498f_20261223.png?v=af29498f",
             "width": 1600,
             "height": 1200
           }
@@ -1029,6 +1461,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26409278_0b5b5702_20261223.png?v=0b5b5702",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-d9a169652a",
+          "name": "Melbourne United vs Cairns Taipans | 16:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d9a169652a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d9a169652a",
+                  "name": "Melbourne United vs Cairns Taipans",
+                  "streams": [
+                    {
+                      "id": "st-d9a169652a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b63c2faadd",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967653_hd/1797967653_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "Melbourne United",
+            "team_b": "Cairns Taipans",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/21d2a46a9599ab792dc3a7884839072f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/690d69ad99fc8d3bd6fe4a7131521421.png",
+            "time": "16:00:00",
+            "date": "23/12",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/11132276_565568b5_20261223.png?v=565568b5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-07b60ab30f",
+          "name": "Goyang Orions vs Daegu KoGas Pegasus | 17:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-07b60ab30f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-07b60ab30f",
+                  "name": "Goyang Orions vs Daegu KoGas Pegasus",
+                  "streams": [
+                    {
+                      "id": "st-07b60ab30f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6f878d37ba",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967763_hd/1797967763_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Goyang Orions",
+            "team_b": "Daegu KoGas Pegasus",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/5b0e513f868dee6a403d7d5dfc3628b3.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
+            "time": "17:00:00",
+            "date": "23/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21860375_fc447cb2_20261223.png?v=fc447cb2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ebd7ab96c7",
+          "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons | 18:35 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ebd7ab96c7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ebd7ab96c7",
+                  "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons",
+                  "streams": [
+                    {
+                      "id": "st-ebd7ab96c7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f6d0d40616",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967790_hd/1797967790_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Liaoning Flying Leopards",
+            "team_b": "Fujian Xunxing Sturgeons",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/513a673e2abf3080d21b0dc4d0b0dad8.png",
+            "time": "18:35:00",
+            "date": "23/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34873473_53291036_20261223.png?v=53291036",
             "width": 1600,
             "height": 1200
           }
