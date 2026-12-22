@@ -2760,6 +2760,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-b293bc6360",
+          "name": "Saski Baskonia vs Pamesa Valencia | 02:30 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b293bc6360",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b293bc6360",
+                  "name": "Saski Baskonia vs Pamesa Valencia",
+                  "streams": [
+                    {
+                      "id": "st-b293bc6360",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fc2a40e901",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797941306_hd/1797941306_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EuroLeague",
+            "team_a": "Saski Baskonia",
+            "team_b": "Pamesa Valencia",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/40ff02342689917a4e3a1f46343068cc.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
+            "time": "02:30:00",
+            "date": "30/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/10013273_9bc123b1_20261222.png?v=9bc123b1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
