@@ -11,11 +11,83 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-28ccea2a78",
+          "name": "Dewa United FC vs Bali United FC | 15:30 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-28ccea2a78",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-28ccea2a78",
+                  "name": "Dewa United FC vs Bali United FC",
+                  "streams": [
+                    {
+                      "id": "st-28ccea2a78",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-11d1905141",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797926966_hd/1797926966_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "Dewa United FC",
+            "team_b": "Bali United FC",
+            "logo_a": "https://images.keovip88.net/images/teams/dewa-united-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/bali-united.png",
+            "time": "15:30:00",
+            "date": "22/12",
+            "blv": "Điếc",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb39381_014656fc_20261222.png?v=014656fc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-a276bc512f",
           "name": "PSIM Yogyakarta vs Garudayaksa | 15:30 22/12",
@@ -24,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -76,7 +148,7 @@
             "time": "15:30:00",
             "date": "22/12",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
