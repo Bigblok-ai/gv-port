@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7771bca119",
-          "name": "Persebaya Surabaya vs Persik Kediri | 19:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7771bca119",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7771bca119",
-                  "name": "Persebaya Surabaya vs Persik Kediri",
-                  "streams": [
-                    {
-                      "id": "st-7771bca119",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-eee0750982",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797791557_hd/1797791557_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Persebaya Surabaya",
-            "team_b": "Persik Kediri",
-            "logo_a": "https://images.keovip88.net/images/teams/persebaya-surabaya.png",
-            "logo_b": "https://images.keovip88.net/images/teams/persik-kediri.png",
-            "time": "19:00:00",
-            "date": "22/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393d6_999894e7_20261222.png?v=999894e7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7f31f8b070",
           "name": "FC Goa vs Mohun Bagan | 21:00 22/12",
