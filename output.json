@@ -737,6 +737,78 @@
           }
         },
         {
+          "id": "gv-f2453ec655",
+          "name": "Tigres UANL vs FC Juarez | 21:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f2453ec655",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f2453ec655",
+                  "name": "Tigres UANL vs FC Juarez",
+                  "streams": [
+                    {
+                      "id": "st-f2453ec655",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-58148fad35",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797924352_hd/1797924352_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giao hữu",
+            "team_a": "Tigres UANL",
+            "team_b": "FC Juarez",
+            "logo_a": "https://images.keovip88.net/images/teams/tigres-uanl.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-juarez.png",
+            "time": "21:00:00",
+            "date": "22/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29e7b313378499933398c1_958ed752_20261222.png?v=958ed752",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-066faa21ef",
           "name": "Abo Qair Semads vs Wadi Degla SC | 22:00 22/12",
           "type": "single",
