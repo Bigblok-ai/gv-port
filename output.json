@@ -2648,83 +2648,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (2 LIVE)",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-220e537a8b",
-          "name": "Kansas City Chiefs vs New England Patriots | 08:15 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-220e537a8b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-220e537a8b",
-                  "name": "Kansas City Chiefs vs New England Patriots",
-                  "streams": [
-                    {
-                      "id": "st-220e537a8b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2a769663b3",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797826807_hd/1797826807_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Kansas City Chiefs",
-            "team_b": "New England Patriots",
-            "logo_a": "https://static.flashscore.com/res/image/data/0ly3wzFG-8KiTm088.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/6BZuUlhl-Yo1QgCpL.png",
-            "time": "08:15:00",
-            "date": "22/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/n8fj2dqzw5qe_f419fa78_20261222.png?v=f419fa78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1085a037b1",
           "name": "Las Vegas Golden Knights vs Carolina Hurricanes | 10:00 22/12",
