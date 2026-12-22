@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -89,78 +89,6 @@
           }
         },
         {
-          "id": "gv-2ea67bcd47",
-          "name": "Bangkok United FC vs Chiangrai United | 19:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2ea67bcd47",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2ea67bcd47",
-                  "name": "Bangkok United FC vs Chiangrai United",
-                  "streams": [
-                    {
-                      "id": "st-2ea67bcd47",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3fa429bc96",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797924082_hd/1797924082_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Bangkok United FC",
-            "team_b": "Chiangrai United",
-            "logo_a": "https://images.keovip88.net/images/teams/bangkok-united-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/chiangrai-united.png",
-            "time": "19:00:00",
-            "date": "22/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393ce_51fef714_20261222.png?v=51fef714",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-7f31f8b070",
           "name": "FC Goa vs Mohun Bagan | 21:00 22/12",
           "type": "single",
@@ -228,78 +156,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a80cc820fc8fb394a6_414da64f_20261222.png?v=414da64f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-f2453ec655",
-          "name": "Tigres UANL vs FC Juarez | 21:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f2453ec655",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f2453ec655",
-                  "name": "Tigres UANL vs FC Juarez",
-                  "streams": [
-                    {
-                      "id": "st-f2453ec655",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-58148fad35",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797924352_hd/1797924352_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giao hữu",
-            "team_a": "Tigres UANL",
-            "team_b": "FC Juarez",
-            "logo_a": "https://images.keovip88.net/images/teams/tigres-uanl.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-juarez.png",
-            "time": "21:00:00",
-            "date": "22/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29e7b313378499933398c1_958ed752_20261222.png?v=958ed752",
             "width": 1600,
             "height": 1200
           }
@@ -673,6 +529,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-a9ffa255ae",
+          "name": "Besiktas Cola Turka vs Fenerbahce Ulker | 00:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a9ffa255ae",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a9ffa255ae",
+                  "name": "Besiktas Cola Turka vs Fenerbahce Ulker",
+                  "streams": [
+                    {
+                      "id": "st-a9ffa255ae",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-577ce00890",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797701310_hd/1797701310_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EuroLeague",
+            "team_a": "Besiktas Cola Turka",
+            "team_b": "Fenerbahce Ulker",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/4c56f517bc64726563ed7f0d226a828e.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ad2880c512e15870ba354e89f5809541.png",
+            "time": "00:00:00",
+            "date": "23/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/28803278_fb0b3fc1_20261222.png?v=fb0b3fc1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-0e465ed5cc",
           "name": "Virtus Bologna vs Real Madrid Teka | 02:30 23/12",
