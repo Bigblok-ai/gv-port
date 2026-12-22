@@ -3570,6 +3570,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-c10b2577bc",
+          "name": "PDC vs PDC | 19:40 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c10b2577bc",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c10b2577bc",
+                  "name": "PDC vs PDC",
+                  "streams": [
+                    {
+                      "id": "st-c10b2577bc",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2d406f8b28",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797968134_hd/1797968134_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải vô địch phi tiêu thế giới PDC 2027 Day 13",
+            "team_a": "PDC",
+            "team_b": "PDC",
+            "logo_a": "https://imgs.search.brave.com/86oaw7rkf2ZzTTcY5B1DaW6IxcmgiqeANtlAQ2L0-oc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZmxhc2hzY29y/ZS5jb20vcmVzL2lt/YWdlL2RhdGEvMHJu/bXh4ZlUtSVRxdnF5/YWMucG5n",
+            "logo_b": "https://imgs.search.brave.com/86oaw7rkf2ZzTTcY5B1DaW6IxcmgiqeANtlAQ2L0-oc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZmxhc2hzY29y/ZS5jb20vcmVzL2lt/YWdlL2RhdGEvMHJu/bXh4ZlUtSVRxdnF5/YWMucG5n",
+            "time": "19:40:00",
+            "date": "23/12",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5jtmw5z3vqzx_787dd36e_20261223.png?v=787dd36e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
