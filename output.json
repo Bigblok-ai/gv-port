@@ -3008,83 +3008,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (3 LIVE)",
+      "name": "🏅 Thể Thao (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-11b8601716",
-          "name": "St.Louis Blues vs Florida Panthers | 07:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-11b8601716",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-11b8601716",
-                  "name": "St.Louis Blues vs Florida Panthers",
-                  "streams": [
-                    {
-                      "id": "st-11b8601716",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-886dd6b081",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797826939_hd/1797826939_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "St.Louis Blues",
-            "team_b": "Florida Panthers",
-            "logo_a": "https://static.flashscore.com/res/image/data/tSzmuoAr-WtL9K36g.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/d6TIwN9r-4U1I4vlB.png",
-            "time": "07:00:00",
-            "date": "22/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ynawhwruc3t4_6fe7bde6_20261222.png?v=6fe7bde6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-220e537a8b",
           "name": "Kansas City Chiefs vs New England Patriots | 08:15 22/12",
