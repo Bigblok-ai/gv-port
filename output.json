@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,150 @@
           }
         },
         {
+          "id": "gv-44395b02bf",
+          "name": "Al Ahli Jeddah vs Al-Nassr FC | 23:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-44395b02bf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-44395b02bf",
+                  "name": "Al Ahli Jeddah vs Al-Nassr FC",
+                  "streams": [
+                    {
+                      "id": "st-44395b02bf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-52a235d937",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797941140_hd/1797941140_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sandy Super Cup",
+            "team_a": "Al Ahli Jeddah",
+            "team_b": "Al-Nassr FC",
+            "logo_a": "https://images.keovip88.net/images/teams/al-ahli-sfc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-nassr.png",
+            "time": "23:00:00",
+            "date": "23/12",
+            "blv": "Ben",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd8b13378499931c7f4f_0902a3e2_20261223.png?v=0902a3e2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-43f9eec5dd",
+          "name": "Al Hussein vs Shabab | 23:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-43f9eec5dd",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-43f9eec5dd",
+                  "name": "Al Hussein vs Shabab",
+                  "streams": [
+                    {
+                      "id": "st-43f9eec5dd",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ff4a0e09d2",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798037986_hd/1798037986_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Jordan - Premier League",
+            "team_a": "Al Hussein",
+            "team_b": "Shabab",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-ANtTTL7YyZBbjxFm6uHs6mOvBkWJGRmJwtEJg6kQA&s=10",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Al_Shabab_FC_%28Riyadh%29.svg/1280px-Al_Shabab_FC_%28Riyadh%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+            "time": "23:00:00",
+            "date": "23/12",
+            "blv": "Súp",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4o2ie8v3h1ut_2f9ba1c0_20261223.png?v=2f9ba1c0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-fc56eb1947",
           "name": "Sukhothai vs Bangkok Glass | 18:30 23/12",
           "type": "single",
@@ -228,150 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb396a2_63e83d06_20261223.png?v=63e83d06",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-44395b02bf",
-          "name": "Al Ahli Jeddah vs Al-Nassr FC | 23:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-44395b02bf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-44395b02bf",
-                  "name": "Al Ahli Jeddah vs Al-Nassr FC",
-                  "streams": [
-                    {
-                      "id": "st-44395b02bf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-52a235d937",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797941140_hd/1797941140_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sandy Super Cup",
-            "team_a": "Al Ahli Jeddah",
-            "team_b": "Al-Nassr FC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ahli-sfc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-nassr.png",
-            "time": "23:00:00",
-            "date": "23/12",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd8b13378499931c7f4f_0902a3e2_20261223.png?v=0902a3e2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-43f9eec5dd",
-          "name": "Al Hussein vs Shabab | 23:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-43f9eec5dd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-43f9eec5dd",
-                  "name": "Al Hussein vs Shabab",
-                  "streams": [
-                    {
-                      "id": "st-43f9eec5dd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ff4a0e09d2",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798037986_hd/1798037986_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Jordan - Premier League",
-            "team_a": "Al Hussein",
-            "team_b": "Shabab",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-ANtTTL7YyZBbjxFm6uHs6mOvBkWJGRmJwtEJg6kQA&s=10",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Al_Shabab_FC_%28Riyadh%29.svg/1280px-Al_Shabab_FC_%28Riyadh%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-            "time": "23:00:00",
-            "date": "23/12",
-            "blv": "Súp",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4o2ie8v3h1ut_2f9ba1c0_20261223.png?v=2f9ba1c0",
             "width": 1600,
             "height": 1200
           }
@@ -524,7 +524,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -537,10 +537,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -589,7 +589,7 @@
             "time": "23:00:00",
             "date": "23/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
