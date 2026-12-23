@@ -881,6 +881,78 @@
           }
         },
         {
+          "id": "gv-6418820eea",
+          "name": "Al-Sharjah vs Al Ain | 22:35 24/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6418820eea",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6418820eea",
+                  "name": "Al-Sharjah vs Al Ain",
+                  "streams": [
+                    {
+                      "id": "st-6418820eea",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4dcdc9c2d6",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798042945_hd/1798042945_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG UAE",
+            "team_a": "Al-Sharjah",
+            "team_b": "Al Ain",
+            "logo_a": "https://images.keovip88.net/images/teams/al-sharjah.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-ain.png",
+            "time": "22:35:00",
+            "date": "24/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ac0cc820fc8fb399bd_1c213441_20261223.png?v=1c213441",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-5243a3e6fd",
           "name": "Al Ramtha vs Al Wihdat | 23:00 24/12",
           "type": "single",
