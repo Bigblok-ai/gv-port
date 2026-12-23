@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-43f9eec5dd",
-          "name": "Al Hussein vs Shabab | 23:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-43f9eec5dd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-43f9eec5dd",
-                  "name": "Al Hussein vs Shabab",
-                  "streams": [
-                    {
-                      "id": "st-43f9eec5dd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ff4a0e09d2",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798037986_hd/1798037986_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Jordan - Premier League",
-            "team_a": "Al Hussein",
-            "team_b": "Shabab",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-ANtTTL7YyZBbjxFm6uHs6mOvBkWJGRmJwtEJg6kQA&s=10",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Al_Shabab_FC_%28Riyadh%29.svg/1280px-Al_Shabab_FC_%28Riyadh%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-            "time": "23:00:00",
-            "date": "23/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4o2ie8v3h1ut_2f9ba1c0_20261224.png?v=2f9ba1c0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-ab8ccda70c",
           "name": "Galatasaray vs Mus Spor | 00:30 24/12",
