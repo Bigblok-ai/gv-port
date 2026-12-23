@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-abc5d00301",
-          "name": "Rasi Salai United vs Prachuap Khiri Khan | 18:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-abc5d00301",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-abc5d00301",
-                  "name": "Rasi Salai United vs Prachuap Khiri Khan",
-                  "streams": [
-                    {
-                      "id": "st-abc5d00301",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-825b1d877f",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967478_hd/1797967478_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Rasi Salai United",
-            "team_b": "Prachuap Khiri Khan",
-            "logo_a": "https://images.keovip88.net/images/teams/rasi-salai-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/prachuap-khiri-khan.png",
-            "time": "18:00:00",
-            "date": "23/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb3967c_22787fc6_20261223.png?v=22787fc6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-6f270d7812",
           "name": "Persib Bandung vs Bhayangkara Solo FC | 19:00 23/12",
