@@ -962,78 +962,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-d9a169652a",
-          "name": "Melbourne United vs Cairns Taipans | 16:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d9a169652a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d9a169652a",
-                  "name": "Melbourne United vs Cairns Taipans",
-                  "streams": [
-                    {
-                      "id": "st-d9a169652a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b63c2faadd",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967653_hd/1797967653_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball League(Australia)",
-            "team_a": "Melbourne United",
-            "team_b": "Cairns Taipans",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/21d2a46a9599ab792dc3a7884839072f.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/690d69ad99fc8d3bd6fe4a7131521421.png",
-            "time": "16:00:00",
-            "date": "23/12",
-            "blv": "Vịt",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/11132276_565568b5_20261223.png?v=565568b5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-07b60ab30f",
           "name": "Goyang Orions vs Daegu KoGas Pegasus | 17:00 23/12",
           "type": "single",
@@ -1250,6 +1178,78 @@
           }
         },
         {
+          "id": "gv-d74e588dec",
+          "name": "Ningbo Rockets vs Zhejiang Golden Bulls | 18:35 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d74e588dec",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d74e588dec",
+                  "name": "Ningbo Rockets vs Zhejiang Golden Bulls",
+                  "streams": [
+                    {
+                      "id": "st-d74e588dec",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4e079a6049",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967987_hd/1797967987_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Ningbo Rockets",
+            "team_b": "Zhejiang Golden Bulls",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
+            "time": "18:35:00",
+            "date": "23/12",
+            "blv": "Chồn",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36873475_f337f663_20261223.png?v=f337f663",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-ebd7ab96c7",
           "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons | 18:35 23/12",
           "type": "single",
@@ -1461,78 +1461,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35873474_b4413f55_20261223.png?v=b4413f55",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-d74e588dec",
-          "name": "Ningbo Rockets vs Zhejiang Golden Bulls | 18:35 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d74e588dec",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d74e588dec",
-                  "name": "Ningbo Rockets vs Zhejiang Golden Bulls",
-                  "streams": [
-                    {
-                      "id": "st-d74e588dec",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4e079a6049",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967987_hd/1797967987_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Ningbo Rockets",
-            "team_b": "Zhejiang Golden Bulls",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
-            "time": "18:35:00",
-            "date": "23/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36873475_f337f663_20261223.png?v=f337f663",
             "width": 1600,
             "height": 1200
           }
