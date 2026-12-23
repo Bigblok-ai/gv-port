@@ -2620,6 +2620,87 @@
       ]
     },
     {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-1e69fc5a4c",
+          "name": "Hungkuk Nữ vs SOOP SOOPers Nữ | 17:00 24/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1e69fc5a4c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1e69fc5a4c",
+                  "name": "Hungkuk Nữ vs SOOP SOOPers Nữ",
+                  "streams": [
+                    {
+                      "id": "st-1e69fc5a4c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2fabb7a6cb",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798043129_hd/1798043129_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hàn Quốc Volleyball League Nữ",
+            "team_a": "Hungkuk Nữ",
+            "team_b": "SOOP SOOPers Nữ",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Incheon_Heungkuk_Life_Pink_Spiders_logo.png/250px-Incheon_Heungkuk_Life_Pink_Spiders_logo.png?utm_source=it.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "logo_b": "https://volleybox.net/media/upload/teams/big_1792261121Jon3i.png",
+            "time": "17:00:00",
+            "date": "24/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vai41x58mwb3_c1c42dcd_20261223.png?v=c1c42dcd",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_esport",
       "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
