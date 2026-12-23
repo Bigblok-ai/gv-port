@@ -956,7 +956,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (3 LIVE)",
+      "name": "🏀 Bóng Rổ (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1106,6 +1106,78 @@
           }
         },
         {
+          "id": "gv-c4f6bff58d",
+          "name": "Guangzhou Loong Lions vs Zhejiang Lions | 18:35 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c4f6bff58d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c4f6bff58d",
+                  "name": "Guangzhou Loong Lions vs Zhejiang Lions",
+                  "streams": [
+                    {
+                      "id": "st-c4f6bff58d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8cb62190f5",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967830_hd/1797967830_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Guangzhou Loong Lions",
+            "team_b": "Zhejiang Lions",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/17bf3755eecad867cf5fcc08b83104af.png",
+            "time": "18:35:00",
+            "date": "23/12",
+            "blv": "Riko",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/32873471_30d6d4ac_20261223.png?v=30d6d4ac",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-aa6be86abe",
           "name": "NanJing Monkey Kings vs Shanxi Loongs Fenjiu | 18:35 23/12",
           "type": "single",
@@ -1245,78 +1317,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34873473_53291036_20261223.png?v=53291036",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c4f6bff58d",
-          "name": "Guangzhou Loong Lions vs Zhejiang Lions | 18:35 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c4f6bff58d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c4f6bff58d",
-                  "name": "Guangzhou Loong Lions vs Zhejiang Lions",
-                  "streams": [
-                    {
-                      "id": "st-c4f6bff58d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8cb62190f5",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967830_hd/1797967830_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Guangzhou Loong Lions",
-            "team_b": "Zhejiang Lions",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/17bf3755eecad867cf5fcc08b83104af.png",
-            "time": "18:35:00",
-            "date": "23/12",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/32873471_30d6d4ac_20261223.png?v=30d6d4ac",
             "width": 1600,
             "height": 1200
           }
