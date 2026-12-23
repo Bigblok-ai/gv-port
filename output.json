@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4beda03f41",
-          "name": "Machida vs Kashiwa | 16:30 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4beda03f41",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4beda03f41",
-                  "name": "Machida vs Kashiwa",
-                  "streams": [
-                    {
-                      "id": "st-4beda03f41",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-308eb95781",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967381_hd/1797967381_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Japan - Emperor cup ",
-            "team_a": "Machida",
-            "team_b": "Kashiwa",
-            "logo_a": "https://static.flashscore.com/res/image/data/zcqIEsil-6uZPCvr9.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/ln1GwEYA-A1NlaOLn.png",
-            "time": "16:30:00",
-            "date": "23/12",
-            "blv": "Cầy",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5xfv25smdytb_1ea034bc_20261223.png?v=1ea034bc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-abc5d00301",
           "name": "Rasi Salai United vs Prachuap Khiri Khan | 18:00 23/12",
@@ -956,7 +884,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (4 LIVE)",
+      "name": "🏀 Bóng Rổ (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1029,6 +957,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21860375_fc447cb2_20261223.png?v=fc447cb2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ebd7ab96c7",
+          "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons | 18:35 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ebd7ab96c7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ebd7ab96c7",
+                  "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons",
+                  "streams": [
+                    {
+                      "id": "st-ebd7ab96c7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f6d0d40616",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967790_hd/1797967790_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Liaoning Flying Leopards",
+            "team_b": "Fujian Xunxing Sturgeons",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/513a673e2abf3080d21b0dc4d0b0dad8.png",
+            "time": "18:35:00",
+            "date": "23/12",
+            "blv": "Ben",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34873473_53291036_20261223.png?v=53291036",
             "width": 1600,
             "height": 1200
           }
@@ -1178,6 +1178,78 @@
           }
         },
         {
+          "id": "gv-08cddc8682",
+          "name": "Tianjin Pioneers vs Shenzhen Leopards | 18:35 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-08cddc8682",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-08cddc8682",
+                  "name": "Tianjin Pioneers vs Shenzhen Leopards",
+                  "streams": [
+                    {
+                      "id": "st-08cddc8682",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c043e4414d",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967950_hd/1797967950_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Tianjin Pioneers",
+            "team_b": "Shenzhen Leopards",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/4d9ec843176ad902c32b3b317118e543.png",
+            "time": "18:35:00",
+            "date": "23/12",
+            "blv": "Cú",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35873474_b4413f55_20261223.png?v=b4413f55",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-d74e588dec",
           "name": "Ningbo Rockets vs Zhejiang Golden Bulls | 18:35 23/12",
           "type": "single",
@@ -1250,38 +1322,38 @@
           }
         },
         {
-          "id": "gv-ebd7ab96c7",
-          "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons | 18:35 23/12",
+          "id": "gv-faf9a14d2d",
+          "name": "Xinjiang Flying Tigers vs Guangdong Southern Tigers | 19:00 23/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-ebd7ab96c7",
+              "id": "src-faf9a14d2d",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-ebd7ab96c7",
-                  "name": "Liaoning Flying Leopards vs Fujian Xunxing Sturgeons",
+                  "id": "ct-faf9a14d2d",
+                  "name": "Xinjiang Flying Tigers vs Guangdong Southern Tigers",
                   "streams": [
                     {
-                      "id": "st-ebd7ab96c7",
+                      "id": "st-faf9a14d2d",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-f6d0d40616",
-                          "name": "Ben",
+                          "id": "lnk-07f117222c",
+                          "name": "Cầy",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967790_hd/1797967790_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797968008_hd/1797968008_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1302,21 +1374,21 @@
           ],
           "org_metadata": {
             "league": "Chinese Basketball Association",
-            "team_a": "Liaoning Flying Leopards",
-            "team_b": "Fujian Xunxing Sturgeons",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e5b2db0dc53319933071f194e099180f.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/513a673e2abf3080d21b0dc4d0b0dad8.png",
-            "time": "18:35:00",
+            "team_a": "Xinjiang Flying Tigers",
+            "team_b": "Guangdong Southern Tigers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
+            "time": "19:00:00",
             "date": "23/12",
-            "blv": "Ben",
-            "is_live": false,
+            "blv": "Cầy",
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34873473_53291036_20261223.png?v=53291036",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38873477_d48aa272_20261223.png?v=d48aa272",
             "width": 1600,
             "height": 1200
           }
@@ -1389,150 +1461,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37873476_7bfa1e9e_20261223.png?v=7bfa1e9e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-08cddc8682",
-          "name": "Tianjin Pioneers vs Shenzhen Leopards | 18:35 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-08cddc8682",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-08cddc8682",
-                  "name": "Tianjin Pioneers vs Shenzhen Leopards",
-                  "streams": [
-                    {
-                      "id": "st-08cddc8682",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c043e4414d",
-                          "name": "Cú",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967950_hd/1797967950_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Tianjin Pioneers",
-            "team_b": "Shenzhen Leopards",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/4d9ec843176ad902c32b3b317118e543.png",
-            "time": "18:35:00",
-            "date": "23/12",
-            "blv": "Cú",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35873474_b4413f55_20261223.png?v=b4413f55",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-faf9a14d2d",
-          "name": "Xinjiang Flying Tigers vs Guangdong Southern Tigers | 19:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-faf9a14d2d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-faf9a14d2d",
-                  "name": "Xinjiang Flying Tigers vs Guangdong Southern Tigers",
-                  "streams": [
-                    {
-                      "id": "st-faf9a14d2d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-07f117222c",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797968008_hd/1797968008_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Xinjiang Flying Tigers",
-            "team_b": "Guangdong Southern Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
-            "time": "19:00:00",
-            "date": "23/12",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38873477_d48aa272_20261223.png?v=d48aa272",
             "width": 1600,
             "height": 1200
           }
