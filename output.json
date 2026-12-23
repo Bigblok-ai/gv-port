@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -305,6 +305,78 @@
           }
         },
         {
+          "id": "gv-9e65a8ae7c",
+          "name": "Terengganu vs Kuching FA | 20:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9e65a8ae7c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9e65a8ae7c",
+                  "name": "Terengganu vs Kuching FA",
+                  "streams": [
+                    {
+                      "id": "st-9e65a8ae7c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cb2d5f1bdc",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967587_hd/1797967587_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Malaysia",
+            "team_a": "Terengganu",
+            "team_b": "Kuching FA",
+            "logo_a": "https://images.keovip88.net/images/teams/terengganu.png",
+            "logo_b": "https://images.keovip88.net/images/teams/kuching-fa.png",
+            "time": "20:00:00",
+            "date": "23/12",
+            "blv": "Hấu",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb39732_9552872b_20261223.png?v=9552872b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-fc56eb1947",
           "name": "Sukhothai vs Bangkok Glass | 18:30 23/12",
           "type": "single",
@@ -372,78 +444,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb396a2_63e83d06_20261223.png?v=63e83d06",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9e65a8ae7c",
-          "name": "Terengganu vs Kuching FA | 20:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9e65a8ae7c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9e65a8ae7c",
-                  "name": "Terengganu vs Kuching FA",
-                  "streams": [
-                    {
-                      "id": "st-9e65a8ae7c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cb2d5f1bdc",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797967587_hd/1797967587_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Malaysia",
-            "team_a": "Terengganu",
-            "team_b": "Kuching FA",
-            "logo_a": "https://images.keovip88.net/images/teams/terengganu.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kuching-fa.png",
-            "time": "20:00:00",
-            "date": "23/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477aa0cc820fc8fb39732_9552872b_20261223.png?v=9552872b",
             "width": 1600,
             "height": 1200
           }
