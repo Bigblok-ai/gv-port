@@ -3201,6 +3201,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-590cf8b42f",
+          "name": "Ziraat Bankasi vs Istanbul GSK | 18:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-590cf8b42f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-590cf8b42f",
+                  "name": "Ziraat Bankasi vs Istanbul GSK",
+                  "streams": [
+                    {
+                      "id": "st-590cf8b42f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-52fa79e271",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798052029_hd/1798052029_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkey Sultanlar Ligi",
+            "team_a": "Ziraat Bankasi",
+            "team_b": "Istanbul GSK",
+            "logo_a": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8CHi7lwS-EiasJpFF.png",
+            "time": "18:00:00",
+            "date": "26/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/sq8ceczqxb9o_ecd7fd63_20261224.png?v=ecd7fd63",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
