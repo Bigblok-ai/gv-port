@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-44395b02bf",
-          "name": "Al Ahli Jeddah vs Al-Nassr FC | 23:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-44395b02bf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-44395b02bf",
-                  "name": "Al Ahli Jeddah vs Al-Nassr FC",
-                  "streams": [
-                    {
-                      "id": "st-44395b02bf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-52a235d937",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797941140_hd/1797941140_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sandy Super Cup",
-            "team_a": "Al Ahli Jeddah",
-            "team_b": "Al-Nassr FC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ahli-sfc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-nassr.png",
-            "time": "23:00:00",
-            "date": "23/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd8b13378499931c7f4f_0902a3e2_20261224.png?v=0902a3e2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-43f9eec5dd",
           "name": "Al Hussein vs Shabab | 23:00 23/12",
@@ -807,6 +735,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-40000d5405",
+          "name": "Ceramica Cleopatra FC vs Al Ahly | 01:00 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-40000d5405",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-40000d5405",
+                  "name": "Ceramica Cleopatra FC vs Al Ahly",
+                  "streams": [
+                    {
+                      "id": "st-40000d5405",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-704c886047",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797956832_hd/1797956832_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Ai Cập",
+            "team_a": "Ceramica Cleopatra FC",
+            "team_b": "Al Ahly",
+            "logo_a": "https://images.keovip88.net/images/teams/ceramica-cleopatra-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-ahly-sc.png",
+            "time": "01:00:00",
+            "date": "25/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ac0cc820fc8fb39a3c_db29ac38_20261224.png?v=db29ac38",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-cc6dfc65e1",
+          "name": "Petrojet FC vs Future FC | 01:00 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cc6dfc65e1",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-cc6dfc65e1",
+                  "name": "Petrojet FC vs Future FC",
+                  "streams": [
+                    {
+                      "id": "st-cc6dfc65e1",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-82139df787",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797956864_hd/1797956864_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Ai Cập",
+            "team_a": "Petrojet FC",
+            "team_b": "Future FC",
+            "logo_a": "https://images.keovip88.net/images/teams/petrojet.png",
+            "logo_b": "https://images.keovip88.net/images/teams/future-fc.png",
+            "time": "01:00:00",
+            "date": "25/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39a44_3b935117_20261224.png?v=3b935117",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -918,7 +990,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-8f6b7a4083",
-                          "name": "Súp",
+                          "name": "Chồn",
                           "type": "hls",
                           "default": true,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1798039818_hd/1798039818_hd@720p.m3u8",
@@ -948,7 +1020,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
             "time": "01:00:00",
             "date": "24/12",
-            "blv": "Súp",
+            "blv": "Chồn",
             "is_live": true,
             "cate_type": "basketball"
           },
