@@ -2621,83 +2621,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-9deba052ce",
-          "name": "Hyundai E&C Hillstate Nữ vs IBK Nữ | 17:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9deba052ce",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9deba052ce",
-                  "name": "Hyundai E&C Hillstate Nữ vs IBK Nữ",
-                  "streams": [
-                    {
-                      "id": "st-9deba052ce",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8e97397c61",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797968033_hd/1797968033_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Hyundai E&C Hillstate Nữ",
-            "team_b": "IBK Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
-            "time": "17:00:00",
-            "date": "23/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/u0hjfam4wmzd_0c347dfb_20261223.png?v=0c347dfb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-fa3acf734f",
           "name": "Sultanbeyli vs Ziraat Bankasi | 20:00 23/12",
@@ -2774,7 +2702,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2787,10 +2715,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2839,7 +2767,7 @@
             "time": "19:40:00",
             "date": "23/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
