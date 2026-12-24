@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-74e4f5737b",
-          "name": "Zob Ahan vs Kheybar Khorramabad | 18:30 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-74e4f5737b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-74e4f5737b",
-                  "name": "Zob Ahan vs Kheybar Khorramabad",
-                  "streams": [
-                    {
-                      "id": "st-74e4f5737b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b85a27fc2d",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798040900_hd/1798040900_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Iran",
-            "team_a": "Zob Ahan",
-            "team_b": "Kheybar Khorramabad",
-            "logo_a": "https://images.keovip88.net/images/teams/zob-ahan.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kheybar-khorramabad.png",
-            "time": "18:30:00",
-            "date": "24/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ab0cc820fc8fb398c8_f914740d_20261224.png?v=f914740d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-2ad36660b2",
           "name": "Lamphun Warrior vs Ratchaburi FC | 19:00 24/12",
