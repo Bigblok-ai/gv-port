@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2ad36660b2",
-          "name": "Lamphun Warrior vs Ratchaburi FC | 19:00 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2ad36660b2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2ad36660b2",
-                  "name": "Lamphun Warrior vs Ratchaburi FC",
-                  "streams": [
-                    {
-                      "id": "st-2ad36660b2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7fb45a7a0a",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798041456_hd/1798041456_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Lamphun Warrior",
-            "team_b": "Ratchaburi FC",
-            "logo_a": "https://images.keovip88.net/images/teams/lamphun-warrior.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ratchaburi-fc.png",
-            "time": "19:00:00",
-            "date": "24/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ab0cc820fc8fb398e3_3393439e_20261224.png?v=3393439e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c59561e5e1",
           "name": "Al Nasr Dubai vs Khor Fakkan | 19:50 24/12",
@@ -233,6 +161,78 @@
           }
         },
         {
+          "id": "gv-78bf7fd4ea",
+          "name": "Besiktas vs Eskisehirspor | 00:30 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-78bf7fd4ea",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-78bf7fd4ea",
+                  "name": "Besiktas vs Eskisehirspor",
+                  "streams": [
+                    {
+                      "id": "st-78bf7fd4ea",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-03bea16246",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798120814_hd/1798120814_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkish Cup - Qualification - Final",
+            "team_a": "Besiktas",
+            "team_b": "Eskisehirspor",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WCOIffPMnmzgN_ZwQwsj3g_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/qUv9_-P3hTWtdH3-ZjNA3Q_96x96.png",
+            "time": "00:30:00",
+            "date": "25/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/l8511iete6m4_5928aaef_20261224.png?v=5928aaef",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-40000d5405",
           "name": "Ceramica Cleopatra FC vs Al Ahly | 01:00 25/12",
           "type": "single",
@@ -258,25 +258,7 @@
                     {
                       "id": "st-40000d5405",
                       "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-704c886047",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797956832_hd/1797956832_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
+                      "stream_links": []
                     }
                   ]
                 }
@@ -291,7 +273,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/al-ahly-sc.png",
             "time": "01:00:00",
             "date": "25/12",
-            "blv": "Ngọng",
+            "blv": "",
             "is_live": false,
             "cate_type": "football"
           },
@@ -2437,6 +2419,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-f4f8edc153",
+          "name": "Wyoming Cowboys vs Tulane Green Wave | 02:30 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f4f8edc153",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f4f8edc153",
+                  "name": "Wyoming Cowboys vs Tulane Green Wave",
+                  "streams": [
+                    {
+                      "id": "st-f4f8edc153",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e1c2ce7223",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798120606_hd/1798120606_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NCAA - New Mexico Bowl",
+            "team_a": "Wyoming Cowboys",
+            "team_b": "Tulane Green Wave",
+            "logo_a": "https://static.flashscore.com/res/image/data/bR32KQHG-2HajF7er.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/zegtqGfM-vVvaImX3.png",
+            "time": "02:30:00",
+            "date": "25/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wpx06o6bqko7_68e69f49_20261224.png?v=68e69f49",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-7bed1665ef",
           "name": "Houston Texans vs Philadelphia Eagles | 08:15 25/12",
