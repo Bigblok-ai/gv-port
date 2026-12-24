@@ -2274,6 +2274,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-4af9b231b6",
+          "name": "Lynn Vision vs DQZS | 10:00 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4af9b231b6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4af9b231b6",
+                  "name": "Lynn Vision vs DQZS",
+                  "streams": [
+                    {
+                      "id": "st-4af9b231b6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4778fd6891",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798117693_hd/1798117693_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CS2-MaceMedia VOID Masters 2026",
+            "team_a": "Lynn Vision",
+            "team_b": "DQZS",
+            "logo_a": "https://static.flashscore.com/res/image/data/besKk4jl-Ak3ZnXJg.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/xxsA5LcM-2cgxZQe3.png",
+            "time": "10:00:00",
+            "date": "25/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cerefalqy5qy_7fd22feb_20261224.png?v=7fd22feb",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
