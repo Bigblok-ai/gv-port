@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-78bf7fd4ea",
-          "name": "Besiktas vs Eskisehirspor | 00:30 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-78bf7fd4ea",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-78bf7fd4ea",
-                  "name": "Besiktas vs Eskisehirspor",
-                  "streams": [
-                    {
-                      "id": "st-78bf7fd4ea",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-03bea16246",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798120814_hd/1798120814_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkish Cup - Qualification - Final",
-            "team_a": "Besiktas",
-            "team_b": "Eskisehirspor",
-            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WCOIffPMnmzgN_ZwQwsj3g_96x96.png",
-            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/qUv9_-P3hTWtdH3-ZjNA3Q_96x96.png",
-            "time": "00:30:00",
-            "date": "25/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/l8511iete6m4_5928aaef_20261225.png?v=5928aaef",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4e13e96c57",
           "name": "Nassaji Mazandaran vs Sanat Naft | 18:30 25/12",
