@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-c59561e5e1",
-          "name": "Al Nasr Dubai vs Khor Fakkan | 19:50 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c59561e5e1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c59561e5e1",
-                  "name": "Al Nasr Dubai vs Khor Fakkan",
-                  "streams": [
-                    {
-                      "id": "st-c59561e5e1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-45d663fbad",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798041498_hd/1798041498_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG UAE",
-            "team_a": "Al Nasr Dubai",
-            "team_b": "Khor Fakkan",
-            "logo_a": "https://images.keovip88.net/images/teams/al-nasr-dubai.png",
-            "logo_b": "https://images.keovip88.net/images/teams/khor-fakkan.png",
-            "time": "19:50:00",
-            "date": "24/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ac0cc820fc8fb398f3_cec6a5b4_20261224.png?v=cec6a5b4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-6418820eea",
           "name": "Al-Sharjah vs Al Ain | 22:35 24/12",
