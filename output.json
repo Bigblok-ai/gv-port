@@ -447,6 +447,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-1eeec3dafa",
+          "name": "Shabab Al Ahli vs Al Wahda | 22:40 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1eeec3dafa",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1eeec3dafa",
+                  "name": "Shabab Al Ahli vs Al Wahda",
+                  "streams": [
+                    {
+                      "id": "st-1eeec3dafa",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f3f260729d",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047789_hd/1798047789_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG UAE",
+            "team_a": "Shabab Al Ahli",
+            "team_b": "Al Wahda",
+            "logo_a": "https://images.keovip88.net/images/teams/shabab-al-ahli.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-wahdauae.png",
+            "time": "22:40:00",
+            "date": "25/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39b4d_190a2d56_20261224.png?v=190a2d56",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
