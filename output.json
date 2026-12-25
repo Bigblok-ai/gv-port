@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "19:50:00",
             "date": "25/12",
             "blv": "Tèo",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -948,6 +948,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c4f_b9cd1974_20261225.png?v=b9cd1974",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7b04fe0a98",
+          "name": "Chiangrai United vs Rayong FC | 19:30 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7b04fe0a98",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7b04fe0a98",
+                  "name": "Chiangrai United vs Rayong FC",
+                  "streams": [
+                    {
+                      "id": "st-7b04fe0a98",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-618cf0c175",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050750_hd/1798050750_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Thái Lan",
+            "team_a": "Chiangrai United",
+            "team_b": "Rayong FC",
+            "logo_a": "https://images.keovip88.net/images/teams/chiangrai-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/rayong-fc.png",
+            "time": "19:30:00",
+            "date": "26/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477af0cc820fc8fb39cdc_15225088_20261225.png?v=15225088",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-8402d1edcb",
+          "name": "Aston Villa vs Leeds United | 19:30 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8402d1edcb",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8402d1edcb",
+                  "name": "Aston Villa vs Leeds United",
+                  "streams": [
+                    {
+                      "id": "st-8402d1edcb",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-33d141e5c3",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050692_hd/1798050692_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Aston Villa",
+            "team_b": "Leeds United",
+            "logo_a": "https://images.keovip88.net/images/teams/aston-villa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/leeds-united.png",
+            "time": "19:30:00",
+            "date": "26/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477af0cc820fc8fb39cbc_617cc9ca_20261225.png?v=617cc9ca",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-f7aede1b5a",
+          "name": "Club Brugge vs Sporting Charleroi | 19:30 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f7aede1b5a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-f7aede1b5a",
+                  "name": "Club Brugge vs Sporting Charleroi",
+                  "streams": [
+                    {
+                      "id": "st-f7aede1b5a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ee7d3198c4",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050790_hd/1798050790_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bỉ",
+            "team_a": "Club Brugge",
+            "team_b": "Sporting Charleroi",
+            "logo_a": "https://images.keovip88.net/images/teams/club-brugge.png",
+            "logo_b": "https://images.keovip88.net/images/teams/charleroi.png",
+            "time": "19:30:00",
+            "date": "26/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477af0cc820fc8fb39cd0_32f53989_20261225.png?v=32f53989",
             "width": 1600,
             "height": 1200
           }
