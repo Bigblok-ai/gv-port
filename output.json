@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1eeec3dafa",
-          "name": "Shabab Al Ahli vs Al Wahda | 22:40 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1eeec3dafa",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1eeec3dafa",
-                  "name": "Shabab Al Ahli vs Al Wahda",
-                  "streams": [
-                    {
-                      "id": "st-1eeec3dafa",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f3f260729d",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047789_hd/1798047789_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG UAE",
-            "team_a": "Shabab Al Ahli",
-            "team_b": "Al Wahda",
-            "logo_a": "https://images.keovip88.net/images/teams/shabab-al-ahli.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-wahdauae.png",
-            "time": "22:40:00",
-            "date": "25/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39b4d_190a2d56_20261226.png?v=190a2d56",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-47c45ba8ac",
           "name": "Bali United FC vs Persebaya Surabaya | 15:30 26/12",
@@ -1613,6 +1541,95 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9uodrzfq3gnm_61718a1d_20261226.png?v=61718a1d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-da9b0a5f5a",
+          "name": "Hull City vs Liverpool | 00:30 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-da9b0a5f5a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-da9b0a5f5a",
+                  "name": "Hull City vs Liverpool",
+                  "streams": [
+                    {
+                      "id": "st-da9b0a5f5a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0584243450",
+                          "name": "Đầu cầu cò: Bón + Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798086523_hd/1798086523_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-68168ef046",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798086528_hd/1798086528_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Hull City",
+            "team_b": "Liverpool",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/riiyZbb1JHuFQgZ3831jUQ_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_96x96.png",
+            "time": "00:30:00",
+            "date": "27/12",
+            "blv": "Đầu cầu cò: Bón + Tỵ, Ben",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8d0gor0x3ilo_39412be0_20261226.png?v=39412be0",
             "width": 1600,
             "height": 1200
           }
