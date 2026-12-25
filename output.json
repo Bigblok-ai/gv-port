@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-827d8e0d86",
-          "name": "Al-Jazira(UAE) vs Al-Dhafra | 19:50 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-827d8e0d86",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-827d8e0d86",
-                  "name": "Al-Jazira(UAE) vs Al-Dhafra",
-                  "streams": [
-                    {
-                      "id": "st-827d8e0d86",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a808b7f06f",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047760_hd/1798047760_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG UAE",
-            "team_a": "Al-Jazira(UAE)",
-            "team_b": "Al-Dhafra",
-            "logo_a": "https://images.keovip88.net/images/teams/al-jazirauae.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-dhafra.png",
-            "time": "19:50:00",
-            "date": "25/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39aeb_13edbd20_20261225.png?v=13edbd20",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bbcf7ccdbf",
           "name": "Al-Ittifaq vs Al Ali CSC | 22:00 25/12",
