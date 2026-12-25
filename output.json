@@ -447,6 +447,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-7ef728301e",
+          "name": "Western Sydney Wanderers vs Newcastle Jets FC | 15:40 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7ef728301e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7ef728301e",
+                  "name": "Western Sydney Wanderers vs Newcastle Jets FC",
+                  "streams": [
+                    {
+                      "id": "st-7ef728301e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1878ab922d",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049531_hd/1798049531_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Western Sydney Wanderers",
+            "team_b": "Newcastle Jets FC",
+            "logo_a": "https://images.keovip88.net/images/teams/western-sydney.png",
+            "logo_b": "https://images.keovip88.net/images/teams/newcastle-jets.png",
+            "time": "15:40:00",
+            "date": "26/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c44_dee2165c_20261225.png?v=dee2165c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
