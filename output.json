@@ -980,11 +980,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-f40045dcd8",
-                          "name": "Ben",
+                          "id": "lnk-112af69d90",
+                          "name": "Mù",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051149_hd/1798051149_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798274488_hd/1798274488_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1011,7 +1011,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
             "time": "22:00:00",
             "date": "26/12",
-            "blv": "Ben",
+            "blv": "Mù",
             "is_live": false,
             "cate_type": "football"
           },
@@ -3479,6 +3479,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-8435145b25",
+          "name": "Rajadamnern vs All Star Fight by Buakaw | 19:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8435145b25",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8435145b25",
+                  "name": "Rajadamnern vs All Star Fight by Buakaw",
+                  "streams": [
+                    {
+                      "id": "st-8435145b25",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ed5dc6425a",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798274697_hd/1798274697_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Rajadamnern x All Star Fight by Buakaw",
+            "team_a": "Rajadamnern",
+            "team_b": "All Star Fight by Buakaw",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdprseCuNK4No-VZkrBxYCKxO83ZZ34cVyEJWdhpVeMr9tv-54RXWtOixz&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoIHQxmBkreSQSjdJRaFTPj1WOhdvXOUH1L-3sAPWYK1J5Hjv_Jidd-80&s=10",
+            "time": "19:00:00",
+            "date": "26/12",
+            "blv": "Cú",
+            "is_live": false,
+            "cate_type": "vothuat"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/raaa3bp40ect_89d05371_20261226.png?v=89d05371",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-b9929c66d6",
           "name": "Super RIZIN.6 vs Super RIZIN.6 | 11:00 31/12",
