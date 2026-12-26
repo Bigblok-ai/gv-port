@@ -965,83 +965,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-d436d0a24d",
-          "name": "Lublin vs Zawiercie | 23:59 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d436d0a24d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d436d0a24d",
-                  "name": "Lublin vs Zawiercie",
-                  "streams": [
-                    {
-                      "id": "st-d436d0a24d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-49fe5e69ec",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798300338_hd/1798300338_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkey Sultanlar Ligi ",
-            "team_a": "Lublin",
-            "team_b": "Zawiercie",
-            "logo_a": "https://upload.wikimedia.org/wikipedia/en/9/92/Start_Lublin_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-            "logo_b": "https://static.flashscore.com/res/image/data/Me3bLOAr-EewOCxZq.png",
-            "time": "23:59:00",
-            "date": "26/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9amq0r5o4ktf_4cd05a4a_20261227.png?v=4cd05a4a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-009a03f666",
           "name": "Toray Arrows Nữ vs Hisamitsu Springs Nữ | 11:05 27/12",
