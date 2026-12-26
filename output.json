@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-7ef728301e",
-          "name": "Western Sydney Wanderers vs Newcastle Jets FC | 15:40 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7ef728301e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7ef728301e",
-                  "name": "Western Sydney Wanderers vs Newcastle Jets FC",
-                  "streams": [
-                    {
-                      "id": "st-7ef728301e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1878ab922d",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049531_hd/1798049531_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Western Sydney Wanderers",
-            "team_b": "Newcastle Jets FC",
-            "logo_a": "https://images.keovip88.net/images/teams/western-sydney.png",
-            "logo_b": "https://images.keovip88.net/images/teams/newcastle-jets.png",
-            "time": "15:40:00",
-            "date": "26/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c44_dee2165c_20261226.png?v=dee2165c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-64a5334f9a",
           "name": "Buriram United vs Bangkok United FC | 18:00 26/12",
@@ -1566,83 +1494,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-16b2f6e00e",
-          "name": "Tasmania JackJumpers vs South East Melbourne Phoenix | 15:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-16b2f6e00e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-16b2f6e00e",
-                  "name": "Tasmania JackJumpers vs South East Melbourne Phoenix",
-                  "streams": [
-                    {
-                      "id": "st-16b2f6e00e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6c3e883414",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798044389_hd/1798044389_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball League(Australia)",
-            "team_a": "Tasmania JackJumpers",
-            "team_b": "South East Melbourne Phoenix",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b4775c62432e01185c4fd9669952b258.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5c63f30ad74c5c5159f1e7695173ae5.png",
-            "time": "15:30:00",
-            "date": "26/12",
-            "blv": "Vịt",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/14132279_b31151b7_20261226.png?v=b31151b7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b802b91e18",
           "name": "Beijing Shougang Ducks vs Guangdong Southern Tigers | 18:35 26/12",
