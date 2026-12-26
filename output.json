@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-1e17bdd2d8",
-          "name": "Blackburn Rovers vs Birmingham | 22:00 26/12",
+          "id": "gv-14d77695a9",
+          "name": "OH Leuven vs Westerlo | 00:15 27/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,383 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-1e17bdd2d8",
+              "id": "src-14d77695a9",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-1e17bdd2d8",
-                  "name": "Blackburn Rovers vs Birmingham",
+                  "id": "ct-14d77695a9",
+                  "name": "OH Leuven vs Westerlo",
                   "streams": [
                     {
-                      "id": "st-1e17bdd2d8",
+                      "id": "st-14d77695a9",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-cbef258c4d",
-                          "name": "Trĩ",
+                          "id": "lnk-744b9b605e",
+                          "name": "Ngọng",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050868_hd/1798050868_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Blackburn Rovers",
-            "team_b": "Birmingham",
-            "logo_a": "https://images.keovip88.net/images/teams/blackburn-rovers.png",
-            "logo_b": "https://images.keovip88.net/images/teams/birmingham-city.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e4e_63f9206b_20261226.png?v=63f9206b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b8f5890ab9",
-          "name": "Charlton Athletic vs Southampton | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b8f5890ab9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b8f5890ab9",
-                  "name": "Charlton Athletic vs Southampton",
-                  "streams": [
-                    {
-                      "id": "st-b8f5890ab9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-02baae789c",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050919_hd/1798050919_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Charlton Athletic",
-            "team_b": "Southampton",
-            "logo_a": "https://images.keovip88.net/images/teams/charlton-athletic.png",
-            "logo_b": "https://images.keovip88.net/images/teams/southampton.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e54_bae8aeb6_20261226.png?v=bae8aeb6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-caf017c574",
-          "name": "West Ham United vs Norwich City | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-caf017c574",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-caf017c574",
-                  "name": "West Ham United vs Norwich City",
-                  "streams": [
-                    {
-                      "id": "st-caf017c574",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8f010abc3a",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051290_hd/1798051290_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "West Ham United",
-            "team_b": "Norwich City",
-            "logo_a": "https://images.keovip88.net/images/teams/west-ham-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/norwich-city.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e70_9fa4fa7e_20261226.png?v=9fa4fa7e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b1cb830082",
-          "name": "Wolves vs Swansea City | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b1cb830082",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b1cb830082",
-                  "name": "Wolves vs Swansea City",
-                  "streams": [
-                    {
-                      "id": "st-b1cb830082",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c30f85c6a5",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051336_hd/1798051336_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Wolves",
-            "team_b": "Swansea City",
-            "logo_a": "https://images.keovip88.net/images/teams/wolves.png",
-            "logo_b": "https://images.keovip88.net/images/teams/swansea-city.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e80_8c7dd16e_20261226.png?v=8c7dd16e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-fdade4cd69",
-          "name": "Ipswich vs Brentford | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fdade4cd69",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fdade4cd69",
-                  "name": "Ipswich vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-fdade4cd69",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-112af69d90",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798274488_hd/1798274488_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Ipswich",
-            "team_b": "Brentford",
-            "logo_a": "https://images.keovip88.net/images/teams/ipswich-town.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e43_66f72800_20261226.png?v=66f72800",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-44e72dd9d6",
-          "name": "Kortrijk vs Cercle Brugge | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-44e72dd9d6",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-44e72dd9d6",
-                  "name": "Kortrijk vs Cercle Brugge",
-                  "streams": [
-                    {
-                      "id": "st-44e72dd9d6",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bbc9d80396",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051220_hd/1798051220_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798086434_hd/1798086434_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -429,13 +69,13 @@
           ],
           "org_metadata": {
             "league": "VĐQG Bỉ",
-            "team_a": "Kortrijk",
-            "team_b": "Cercle Brugge",
-            "logo_a": "https://images.keovip88.net/images/teams/kortrijk.png",
-            "logo_b": "https://images.keovip88.net/images/teams/cercle-brugge.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Tèo",
+            "team_a": "OH Leuven",
+            "team_b": "Westerlo",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9W4VKkg6FW8LsS3YzAlFqg_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/mYdYJ-mIL4MpB8jy9cY-SQ_96x96.png",
+            "time": "00:15:00",
+            "date": "27/12",
+            "blv": "Ngọng",
             "is_live": true,
             "cate_type": "football"
           },
@@ -443,7 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e88_105e457a_20261226.png?v=105e457a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9uodrzfq3gnm_61718a1d_20261227.png?v=61718a1d",
             "width": 1600,
             "height": 1200
           }
@@ -532,7 +172,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8d0gor0x3ilo_39412be0_20261226.png?v=39412be0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8d0gor0x3ilo_39412be0_20261227.png?v=39412be0",
             "width": 1600,
             "height": 1200
           }
@@ -604,7 +244,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716cc_813c6023_20261226.png?v=813c6023",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716cc_813c6023_20261227.png?v=813c6023",
             "width": 1600,
             "height": 1200
           }
@@ -676,7 +316,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716c3_7dfefcd5_20261226.png?v=7dfefcd5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716c3_7dfefcd5_20261227.png?v=7dfefcd5",
             "width": 1600,
             "height": 1200
           }
@@ -765,7 +405,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716d9_ae922b9f_20261226.png?v=ae922b9f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716d9_ae922b9f_20261227.png?v=ae922b9f",
             "width": 1600,
             "height": 1200
           }
@@ -837,7 +477,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261226.png?v=20e65e87",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87",
             "width": 1600,
             "height": 1200
           }
@@ -918,7 +558,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34648271_edbc7abf_20261226.png?v=edbc7abf",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34648271_edbc7abf_20261227.png?v=edbc7abf",
             "width": 1600,
             "height": 1200
           }
@@ -990,7 +630,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35648272_4fadc7da_20261226.png?v=4fadc7da",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35648272_4fadc7da_20261227.png?v=4fadc7da",
             "width": 1600,
             "height": 1200
           }
@@ -1062,7 +702,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26509279_9a328777_20261226.png?v=9a328777",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26509279_9a328777_20261227.png?v=9a328777",
             "width": 1600,
             "height": 1200
           }
@@ -1134,7 +774,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36648273_29bb09b7_20261226.png?v=29bb09b7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36648273_29bb09b7_20261227.png?v=29bb09b7",
             "width": 1600,
             "height": 1200
           }
@@ -1206,7 +846,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37648274_446a6131_20261226.png?v=446a6131",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37648274_446a6131_20261227.png?v=446a6131",
             "width": 1600,
             "height": 1200
           }
@@ -1278,7 +918,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37509270_7fffbd05_20261226.png?v=7fffbd05",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37509270_7fffbd05_20261227.png?v=7fffbd05",
             "width": 1600,
             "height": 1200
           }
@@ -1350,7 +990,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38648275_3d8a0dff_20261226.png?v=3d8a0dff",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38648275_3d8a0dff_20261227.png?v=3d8a0dff",
             "width": 1600,
             "height": 1200
           }
@@ -1422,7 +1062,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38509271_e1490a59_20261226.png?v=e1490a59",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38509271_e1490a59_20261227.png?v=e1490a59",
             "width": 1600,
             "height": 1200
           }
@@ -1494,7 +1134,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25132270_189f537e_20261226.png?v=189f537e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25132270_189f537e_20261227.png?v=189f537e",
             "width": 1600,
             "height": 1200
           }
@@ -1566,7 +1206,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20960375_f3d057f8_20261226.png?v=f3d057f8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20960375_f3d057f8_20261227.png?v=f3d057f8",
             "width": 1600,
             "height": 1200
           }
@@ -1638,7 +1278,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39860373_0db99a70_20261226.png?v=0db99a70",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39860373_0db99a70_20261227.png?v=0db99a70",
             "width": 1600,
             "height": 1200
           }
@@ -1710,7 +1350,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26132271_5049f5a6_20261226.png?v=5049f5a6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26132271_5049f5a6_20261227.png?v=5049f5a6",
             "width": 1600,
             "height": 1200
           }
@@ -1782,7 +1422,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21960376_bb913f9f_20261226.png?v=bb913f9f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21960376_bb913f9f_20261227.png?v=bb913f9f",
             "width": 1600,
             "height": 1200
           }
@@ -1854,7 +1494,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/10013273_9bc123b1_20261226.png?v=9bc123b1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/10013273_9bc123b1_20261227.png?v=9bc123b1",
             "width": 1600,
             "height": 1200
           }
@@ -1935,7 +1575,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9amq0r5o4ktf_4cd05a4a_20261226.png?v=4cd05a4a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/9amq0r5o4ktf_4cd05a4a_20261227.png?v=4cd05a4a",
             "width": 1600,
             "height": 1200
           }
@@ -2007,7 +1647,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qhrvgy9hofxu_0436d00f_20261226.png?v=0436d00f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qhrvgy9hofxu_0436d00f_20261227.png?v=0436d00f",
             "width": 1600,
             "height": 1200
           }
@@ -2079,7 +1719,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jlwc8fe679re_1e490edd_20261226.png?v=1e490edd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jlwc8fe679re_1e490edd_20261227.png?v=1e490edd",
             "width": 1600,
             "height": 1200
           }
@@ -2151,7 +1791,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/906hpkeiycw6_9801ae29_20261226.png?v=9801ae29",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/906hpkeiycw6_9801ae29_20261227.png?v=9801ae29",
             "width": 1600,
             "height": 1200
           }
@@ -2232,7 +1872,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/raaa3bp40ect_89d05371_20261226.png?v=89d05371",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/raaa3bp40ect_89d05371_20261227.png?v=89d05371",
             "width": 1600,
             "height": 1200
           }
@@ -2304,7 +1944,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/o6rxtrc7bzs6_2c102ec5_20261226.png?v=2c102ec5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/o6rxtrc7bzs6_2c102ec5_20261227.png?v=2c102ec5",
             "width": 1600,
             "height": 1200
           }
@@ -2376,7 +2016,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dhh4x22247jm_3d9c567b_20261226.png?v=3d9c567b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dhh4x22247jm_3d9c567b_20261227.png?v=3d9c567b",
             "width": 1600,
             "height": 1200
           }
@@ -2457,7 +2097,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cqkpxfxp659i_ea15aae1_20261226.png?v=ea15aae1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/cqkpxfxp659i_ea15aae1_20261227.png?v=ea15aae1",
             "width": 1600,
             "height": 1200
           }
@@ -2529,7 +2169,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/opthraxlry3a_56e31f1e_20261226.png?v=56e31f1e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/opthraxlry3a_56e31f1e_20261227.png?v=56e31f1e",
             "width": 1600,
             "height": 1200
           }
@@ -2601,7 +2241,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/r7vlh3ao4lav_b08ee03e_20261226.png?v=b08ee03e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/r7vlh3ao4lav_b08ee03e_20261227.png?v=b08ee03e",
             "width": 1600,
             "height": 1200
           }
@@ -2673,7 +2313,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ysjgvko64qgp_ef2c1011_20261226.png?v=ef2c1011",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ysjgvko64qgp_ef2c1011_20261227.png?v=ef2c1011",
             "width": 1600,
             "height": 1200
           }
@@ -2745,7 +2385,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/uavh9f6dtuqs_2e027479_20261226.png?v=2e027479",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/uavh9f6dtuqs_2e027479_20261227.png?v=2e027479",
             "width": 1600,
             "height": 1200
           }
