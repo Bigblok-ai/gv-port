@@ -11,100 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1744bb72cf",
-          "name": "Newcastle United vs Manchester City | 03:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1744bb72cf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1744bb72cf",
-                  "name": "Newcastle United vs Manchester City",
-                  "streams": [
-                    {
-                      "id": "st-1744bb72cf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c21581356e",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798299992_hd/1798299992_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-bbbbc2b899",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798300019_hd/1798300019_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Newcastle United",
-            "team_b": "Manchester City",
-            "logo_a": "https://images.keovip88.net/images/teams/newcastle-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
-            "time": "03:00:00",
-            "date": "27/12",
-            "blv": "Ben, Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716d9_ae922b9f_20261227.png?v=ae922b9f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a249aabb84",
           "name": "Melbourne City vs Auckland FC | 14:00 27/12",
