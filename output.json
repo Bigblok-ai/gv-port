@@ -2870,6 +2870,87 @@
       ]
     },
     {
+      "id": "cate_tennis",
+      "name": "🎾 Tennis",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-015443739a",
+          "name": "Elena Rybakina vs Aryna Sabalenka | 12:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-015443739a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-015443739a",
+                  "name": "Elena Rybakina vs Aryna Sabalenka",
+                  "streams": [
+                    {
+                      "id": "st-015443739a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-111fc44a62",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798250863_hd/1798250863_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "The Six",
+            "team_a": "Elena Rybakina",
+            "team_b": "Aryna Sabalenka",
+            "logo_a": "https://static.flashscore.com/res/image/data/nwc71xXg-2wyL104C.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/xhwEtyEa-I9HZAz1R.png",
+            "time": "12:00:00",
+            "date": "26/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/yg0snip1lsgh_cbfdacf6_20261226.png?v=cbfdacf6",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_bongchuyen",
       "name": "🏐 Bóng Chuyền",
       "display": "vertical",
@@ -3535,7 +3616,7 @@
       "channels": [
         {
           "id": "gv-edbcb62dc8",
-          "name": "CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026 | 10:00 26/12",
+          "name": "CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026 | 14:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -3590,7 +3671,7 @@
             "team_b": "CS2-MaceMedia VOID Masters 2026",
             "logo_a": "https://liquipedia.net/commons/images/5/58/VOID_Masters_2026.jpg",
             "logo_b": "https://liquipedia.net/commons/images/5/58/VOID_Masters_2026.jpg",
-            "time": "10:00:00",
+            "time": "14:00:00",
             "date": "26/12",
             "blv": "Mickey",
             "is_live": false,
