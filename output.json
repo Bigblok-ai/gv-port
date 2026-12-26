@@ -2736,83 +2736,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1a4a6d3bf4",
-          "name": "Expressway Co Nữ vs IBK Nữ | 14:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1a4a6d3bf4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1a4a6d3bf4",
-                  "name": "Expressway Co Nữ vs IBK Nữ",
-                  "streams": [
-                    {
-                      "id": "st-1a4a6d3bf4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6257807990",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184909_hd/1798184909_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Expressway Co Nữ",
-            "team_b": "IBK Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/2wkn81yB-WnWXnBkk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
-            "time": "14:00:00",
-            "date": "26/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/2mgg8e7r91yf_dbb13fb3_20261226.png?v=dbb13fb3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-590cf8b42f",
           "name": "Ziraat Bankasi vs Istanbul GSK | 18:00 26/12",
@@ -3177,7 +3105,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3250,78 +3178,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kboo4dymf6sl_001f2d95_20261226.png?v=001f2d95",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-edbcb62dc8",
-          "name": "CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026 | 14:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-edbcb62dc8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-edbcb62dc8",
-                  "name": "CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026",
-                  "streams": [
-                    {
-                      "id": "st-edbcb62dc8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-974ff2a9d3",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184623_hd/1798184623_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "CS2-MaceMedia VOID Masters 2026",
-            "team_a": "CS2-MaceMedia VOID Masters 2026",
-            "team_b": "CS2-MaceMedia VOID Masters 2026",
-            "logo_a": "https://liquipedia.net/commons/images/5/58/VOID_Masters_2026.jpg",
-            "logo_b": "https://liquipedia.net/commons/images/5/58/VOID_Masters_2026.jpg",
-            "time": "14:00:00",
-            "date": "26/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/txpu7gk24c3n_a32f0783_20261226.png?v=a32f0783",
             "width": 1600,
             "height": 1200
           }
