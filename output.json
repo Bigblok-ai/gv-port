@@ -1953,7 +1953,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1966,10 +1966,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2018,7 +2018,7 @@
             "time": "04:30:00",
             "date": "27/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
@@ -2103,78 +2103,6 @@
           }
         },
         {
-          "id": "gv-c289e2c555",
-          "name": "Washington Commanders vs Minnesota Vikings | 08:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c289e2c555",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c289e2c555",
-                  "name": "Washington Commanders vs Minnesota Vikings",
-                  "streams": [
-                    {
-                      "id": "st-c289e2c555",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4ecd46e9dd",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184536_hd/1798184536_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Washington Commanders",
-            "team_b": "Minnesota Vikings",
-            "logo_a": "https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/biIGYHdM-lKpbmRGS.png",
-            "time": "08:00:00",
-            "date": "27/12",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/r7vlh3ao4lav_b08ee03e_20261227.png?v=b08ee03e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-0a93298028",
           "name": "Columbus Blue Jackets vs Washington Capitals | 08:00 27/12",
           "type": "single",
@@ -2242,6 +2170,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ysjgvko64qgp_ef2c1011_20261227.png?v=ef2c1011",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-c289e2c555",
+          "name": "Washington Commanders vs Minnesota Vikings | 08:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c289e2c555",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c289e2c555",
+                  "name": "Washington Commanders vs Minnesota Vikings",
+                  "streams": [
+                    {
+                      "id": "st-c289e2c555",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ecd46e9dd",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184536_hd/1798184536_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Washington Commanders",
+            "team_b": "Minnesota Vikings",
+            "logo_a": "https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/biIGYHdM-lKpbmRGS.png",
+            "time": "08:00:00",
+            "date": "27/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/r7vlh3ao4lav_b08ee03e_20261227.png?v=b08ee03e",
             "width": 1600,
             "height": 1200
           }
