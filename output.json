@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -24,10 +24,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -76,7 +76,7 @@
             "time": "15:30:00",
             "date": "26/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "15:30:00",
             "date": "26/12",
             "blv": "Súp",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "15:40:00",
             "date": "26/12",
             "blv": "Hấu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -377,78 +377,6 @@
           }
         },
         {
-          "id": "gv-e942d9d9bd",
-          "name": "Persijap Jepara vs PSM Makassar | 19:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e942d9d9bd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e942d9d9bd",
-                  "name": "Persijap Jepara vs PSM Makassar",
-                  "streams": [
-                    {
-                      "id": "st-e942d9d9bd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d28a4866b9",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050379_hd/1798050379_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Persijap Jepara",
-            "team_b": "PSM Makassar",
-            "logo_a": "https://images.keovip88.net/images/teams/persijap-jepara.png",
-            "logo_b": "https://images.keovip88.net/images/teams/psm-makassar.png",
-            "time": "19:00:00",
-            "date": "26/12",
-            "blv": "Ngu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c8e_4f6abeed_20261226.png?v=4f6abeed",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-23f634cdf0",
           "name": "Port FC vs Uthai Thani FC | 19:00 26/12",
           "type": "single",
@@ -516,6 +444,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c83_edf2ccfb_20261226.png?v=edf2ccfb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-e942d9d9bd",
+          "name": "Persijap Jepara vs PSM Makassar | 19:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e942d9d9bd",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e942d9d9bd",
+                  "name": "Persijap Jepara vs PSM Makassar",
+                  "streams": [
+                    {
+                      "id": "st-e942d9d9bd",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d28a4866b9",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050379_hd/1798050379_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "Persijap Jepara",
+            "team_b": "PSM Makassar",
+            "logo_a": "https://images.keovip88.net/images/teams/persijap-jepara.png",
+            "logo_b": "https://images.keovip88.net/images/teams/psm-makassar.png",
+            "time": "19:00:00",
+            "date": "26/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c8e_4f6abeed_20261226.png?v=4f6abeed",
             "width": 1600,
             "height": 1200
           }
@@ -1710,7 +1710,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1795,10 +1795,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1847,7 +1847,7 @@
             "time": "15:30:00",
             "date": "26/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
