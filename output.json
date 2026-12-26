@@ -92,7 +92,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -249,10 +249,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -301,7 +301,7 @@
             "time": "07:00:00",
             "date": "27/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -413,11 +413,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-60baab3a50",
-                          "name": "Sún",
+                          "id": "lnk-2e07b62097",
+                          "name": "Nem",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798285098_hd/1798285098_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798327926_hd/1798327926_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -444,7 +444,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png",
             "time": "08:00:00",
             "date": "27/12",
-            "blv": "Sún",
+            "blv": "Nem",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -1487,7 +1487,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1572,10 +1572,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1624,7 +1624,7 @@
             "time": "07:00:00",
             "date": "27/12",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
