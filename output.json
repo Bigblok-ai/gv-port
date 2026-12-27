@@ -596,83 +596,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (6 LIVE)",
+      "name": "🏀 Bóng Rổ (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-dff4305dcf",
-          "name": "Houston Rockets vs Oklahoma City Thunder | 03:30 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dff4305dcf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-dff4305dcf",
-                  "name": "Houston Rockets vs Oklahoma City Thunder",
-                  "streams": [
-                    {
-                      "id": "st-dff4305dcf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-00a675b334",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378098_hd/1798378098_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Houston Rockets",
-            "team_b": "Oklahoma City Thunder",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png",
-            "time": "03:30:00",
-            "date": "28/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39509272_e429a364_20261228.png?v=e429a364",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-e8cfede311",
           "name": "New York Knicks vs Brooklyn Nets | 06:00 28/12",
@@ -1317,6 +1245,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23609277_e460ac94_20261228.png?v=e460ac94",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-71807ef9d3",
+          "name": "Los Angeles Clippers vs Philadelphia 76ers | 09:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-71807ef9d3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-71807ef9d3",
+                  "name": "Los Angeles Clippers vs Philadelphia 76ers",
+                  "streams": [
+                    {
+                      "id": "st-71807ef9d3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c5e6930287",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412131_hd/1798412131_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Los Angeles Clippers",
+            "team_b": "Philadelphia 76ers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png",
+            "time": "09:00:00",
+            "date": "28/12",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24609278_df3e0769_20261228.png?v=df3e0769",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-025bb4531a",
+          "name": "Los Angeles Lakers vs Memphis Grizzlies | 09:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-025bb4531a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-025bb4531a",
+                  "name": "Los Angeles Lakers vs Memphis Grizzlies",
+                  "streams": [
+                    {
+                      "id": "st-025bb4531a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fbabe58aef",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412155_hd/1798412155_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Los Angeles Lakers",
+            "team_b": "Memphis Grizzlies",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png",
+            "time": "09:00:00",
+            "date": "28/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25609279_850ad530_20261228.png?v=850ad530",
             "width": 1600,
             "height": 1200
           }
@@ -2922,6 +2994,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-a59d6db323",
+          "name": "5star vs Morningstar | 10:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a59d6db323",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a59d6db323",
+                  "name": "5star vs Morningstar",
+                  "streams": [
+                    {
+                      "id": "st-a59d6db323",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-84f8f0226a",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412225_hd/1798412225_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CS2-MaceMedia VOID Masters 2026",
+            "team_a": "5star",
+            "team_b": "Morningstar",
+            "logo_a": "https://img-cdn.hltv.org/teamlogo/pBTqJCv1AfJpZWmYUgNmRW.png?ixlib=java-2.1.0&w=200&s=30f24163aab43f5f6d45d8ec7fb31ed3",
+            "logo_b": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=200&s=0fb51ba74c1cab99159313a91831bfa3",
+            "time": "10:00:00",
+            "date": "28/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fpb38jpsgudk_bf339e3a_20261228.png?v=bf339e3a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-52934ad19c",
+          "name": "Lynn Vision vs WXM | 12:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-52934ad19c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-52934ad19c",
+                  "name": "Lynn Vision vs WXM",
+                  "streams": [
+                    {
+                      "id": "st-52934ad19c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-144ee7d64f",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412271_hd/1798412271_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CS2-MaceMedia VOID Masters 2026",
+            "team_a": "Lynn Vision",
+            "team_b": "WXM",
+            "logo_a": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=200&s=3626534ba142cbfbf1937138db691c01",
+            "logo_b": "https://img-cdn.hltv.org/teamlogo/VI0OcS7JDuS-lWRk5n8568.png?ixlib=java-2.1.0&w=200&s=fc7f17f8db5a23ad674d64979406191f",
+            "time": "12:00:00",
+            "date": "28/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/tdzzoh9pkwco_eba5ba54_20261228.png?v=eba5ba54",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -3225,6 +3441,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/17en0qy807sz_dfc6970d_20261228.png?v=dfc6970d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-5581e0979a",
+          "name": "Jacksonville Jaguars vs Dallas Cowboys | 08:20 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5581e0979a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5581e0979a",
+                  "name": "Jacksonville Jaguars vs Dallas Cowboys",
+                  "streams": [
+                    {
+                      "id": "st-5581e0979a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f269fea74",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412347_hd/1798412347_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Jacksonville Jaguars",
+            "team_b": "Dallas Cowboys",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/lvrPIb0a9oUMgZmkh2DLeQ_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/FkbA-uDEoPb3KPl-JD7yBg_96x96.png",
+            "time": "08:20:00",
+            "date": "28/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4e933z0wyilm_f4b44e71_20261228.png?v=f4b44e71",
             "width": 1600,
             "height": 1200
           }
