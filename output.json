@@ -619,78 +619,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-0581a05cd5",
-          "name": "Daegu KoGas Pegasus vs Seoul Samsung Thunders | 12:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0581a05cd5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0581a05cd5",
-                  "name": "Daegu KoGas Pegasus vs Seoul Samsung Thunders",
-                  "streams": [
-                    {
-                      "id": "st-0581a05cd5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2466fceec0",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798185699_hd/1798185699_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Daegu KoGas Pegasus",
-            "team_b": "Seoul Samsung Thunders",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/a322b3f45e8fc272b36c48003e467f20.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/77da210054627a8fde62b8e6d76f3d74.png",
-            "time": "12:00:00",
-            "date": "27/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39860373_0db99a70_20261227.png?v=0db99a70",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-9e181564a8",
           "name": "Brisbane Bullets vs Cairns Taipans | 13:00 27/12",
           "type": "single",
@@ -770,10 +698,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -822,7 +750,7 @@
             "time": "14:30:00",
             "date": "27/12",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
