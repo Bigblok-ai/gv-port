@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-f038bcb914",
-          "name": "Adelaide United FC vs Central Coast Mariners FC | 16:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f038bcb914",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f038bcb914",
-                  "name": "Adelaide United FC vs Central Coast Mariners FC",
-                  "streams": [
-                    {
-                      "id": "st-f038bcb914",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1ebb78f458",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798347565_hd/1798347565_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Adelaide United FC",
-            "team_b": "Central Coast Mariners FC",
-            "logo_a": "https://images.keovip88.net/images/teams/adelaide-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/central-coast-mariners.png",
-            "time": "16:00:00",
-            "date": "27/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471730_f9f84d78_20261227.png?v=f9f84d78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-e56e4b6073",
           "name": "Life FC vs Nagaworld | 18:00 27/12",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +148,7 @@
             "time": "19:00:00",
             "date": "27/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
