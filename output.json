@@ -1096,7 +1096,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1109,10 +1109,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1161,7 +1161,7 @@
             "time": "22:30:00",
             "date": "27/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2110,6 +2110,222 @@
           }
         },
         {
+          "id": "gv-fdced82e3d",
+          "name": "Suzhou Dragons Kentier vs Xinjiang Flying Tigers | 18:35 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fdced82e3d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-fdced82e3d",
+                  "name": "Suzhou Dragons Kentier vs Xinjiang Flying Tigers",
+                  "streams": [
+                    {
+                      "id": "st-fdced82e3d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4140aa0b39",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383630_hd/1798383630_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Suzhou Dragons Kentier",
+            "team_b": "Xinjiang Flying Tigers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
+            "time": "18:35:00",
+            "date": "29/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21183474_14f5f633_20261227.png?v=14f5f633",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-935065c49c",
+          "name": "Shenzhen Leopards vs Ningbo Rockets | 18:35 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-935065c49c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-935065c49c",
+                  "name": "Shenzhen Leopards vs Ningbo Rockets",
+                  "streams": [
+                    {
+                      "id": "st-935065c49c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ea2ca77ee5",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383662_hd/1798383662_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Shenzhen Leopards",
+            "team_b": "Ningbo Rockets",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/4d9ec843176ad902c32b3b317118e543.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
+            "time": "18:35:00",
+            "date": "29/12",
+            "blv": "Cú",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20183473_e487ca76_20261227.png?v=e487ca76",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-155f184c1d",
+          "name": "Macau Hou Chon vs KCC Egis | 19:10 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-155f184c1d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-155f184c1d",
+                  "name": "Macau Hou Chon vs KCC Egis",
+                  "streams": [
+                    {
+                      "id": "st-155f184c1d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-850673d524",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383710_hd/1798383710_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EASL",
+            "team_a": "Macau Hou Chon",
+            "team_b": "KCC Egis",
+            "logo_a": "https://static.flashscore.com/res/image/data/QaQVdAeM-0QppNaPc.png",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_pHAJp1Yomh-vWnGgMcjg_ui0gKjuJ882dRmgRBD3CQ&s=10",
+            "time": "19:10:00",
+            "date": "29/12",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22gf2joe506d_5cb9af1a_20261227.png?v=5cb9af1a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-b293bc6360",
           "name": "Saski Baskonia vs Pamesa Valencia | 02:30 30/12",
           "type": "single",
@@ -2411,6 +2627,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/nfqfix48nbvh_a10f0b74_20261227.png?v=a10f0b74",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-ad1dc5b25c",
+          "name": "GS Caltex Nữ vs Hungkuk Nữ | 17:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad1dc5b25c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ad1dc5b25c",
+                  "name": "GS Caltex Nữ vs Hungkuk Nữ",
+                  "streams": [
+                    {
+                      "id": "st-ad1dc5b25c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2b5f3f3e04",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383893_hd/1798383893_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hàn Quốc Volleyball League Nữ",
+            "team_a": "GS Caltex Nữ",
+            "team_b": "Hungkuk Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Incheon_Heungkuk_Life_Pink_Spiders_logo.png/250px-Incheon_Heungkuk_Life_Pink_Spiders_logo.png?utm_source=it.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "time": "17:00:00",
+            "date": "29/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aixwn7jalaq_fa3dc280_20261227.png?v=fa3dc280",
             "width": 1600,
             "height": 1200
           }
