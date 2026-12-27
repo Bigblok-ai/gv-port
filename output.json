@@ -1423,83 +1423,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-cc9f8babd9",
-          "name": "Gunma Greenwings Nữ vs NEC Red Rockets Nữ | 11:05 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cc9f8babd9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-cc9f8babd9",
-                  "name": "Gunma Greenwings Nữ vs NEC Red Rockets Nữ",
-                  "streams": [
-                    {
-                      "id": "st-cc9f8babd9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-51a9490e46",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798185175_hd/1798185175_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Gunma Greenwings Nữ",
-            "team_b": "NEC Red Rockets Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
-            "time": "11:05:00",
-            "date": "27/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/jlwc8fe679re_1e490edd_20261227.png?v=1e490edd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d27e768897",
           "name": "SOOP SOOPers Nữ vs Hyundai E&C Hillstate Nữ | 14:00 27/12",
