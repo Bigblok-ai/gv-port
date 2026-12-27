@@ -11,100 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-097a43a063",
-          "name": "Coventry vs Chelsea FC | 21:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-097a43a063",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-097a43a063",
-                  "name": "Coventry vs Chelsea FC",
-                  "streams": [
-                    {
-                      "id": "st-097a43a063",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-006234baf3",
-                          "name": "Fan chè xanh: Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798347969_hd/1798347969_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-a89a4257e9",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798347965_hd/1798347965_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Coventry",
-            "team_b": "Chelsea FC",
-            "logo_a": "https://images.keovip88.net/images/teams/coventry-city.png",
-            "logo_b": "https://images.keovip88.net/images/teams/chelsea.png",
-            "time": "21:00:00",
-            "date": "27/12",
-            "blv": "Fan chè xanh: Chồn, Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20d133784999347183a_6e533a70_20261227.png?v=6e533a70",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-6e8f08c038",
           "name": "Al-Nassr FC vs Al Wasl FC | 23:00 27/12",
