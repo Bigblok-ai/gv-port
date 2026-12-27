@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -237,7 +237,7 @@
             "time": "21:00:00",
             "date": "27/12",
             "blv": "Fan chè xanh: Chồn, Mason",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -317,6 +317,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20e13378499934718a2_2844dcc2_20261227.png?v=2844dcc2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6e8f08c038",
+          "name": "Al-Nassr FC vs Al Wasl FC | 23:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6e8f08c038",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6e8f08c038",
+                  "name": "Al-Nassr FC vs Al Wasl FC",
+                  "streams": [
+                    {
+                      "id": "st-6e8f08c038",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d5dcdae3b3",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378499_hd/1798378499_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League",
+            "team_a": "Al-Nassr FC",
+            "team_b": "Al Wasl FC",
+            "logo_a": "https://images.keovip88.net/images/teams/al-nassr.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-wasl.png",
+            "time": "23:00:00",
+            "date": "27/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7865d02aeccba00527d2_114e3d7f_20261227.png?v=114e3d7f",
             "width": 1600,
             "height": 1200
           }
@@ -880,83 +952,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-be8fb488fa",
-          "name": "Suzhou Dragons Kentier vs Guangzhou Loong Lions | 18:35 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-be8fb488fa",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-be8fb488fa",
-                  "name": "Suzhou Dragons Kentier vs Guangzhou Loong Lions",
-                  "streams": [
-                    {
-                      "id": "st-be8fb488fa",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-dceaf0071d",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798348086_hd/1798348086_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Suzhou Dragons Kentier",
-            "team_b": "Guangzhou Loong Lions",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png",
-            "time": "18:35:00",
-            "date": "27/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22083474_1804919e_20261227.png?v=1804919e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-1b28cd0c4b",
           "name": "Leyma Coruna vs Unicaja | 22:30 27/12",
@@ -1174,6 +1174,222 @@
           }
         },
         {
+          "id": "gv-14e03e9d48",
+          "name": "Sacramento Kings vs Utah Jazz | 06:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-14e03e9d48",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-14e03e9d48",
+                  "name": "Sacramento Kings vs Utah Jazz",
+                  "streams": [
+                    {
+                      "id": "st-14e03e9d48",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-71849a74ff",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378252_hd/1798378252_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Sacramento Kings",
+            "team_b": "Utah Jazz",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png",
+            "time": "06:00:00",
+            "date": "28/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20609274_82c27fff_20261227.png?v=82c27fff",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-954cb8a74f",
+          "name": "Orlando Magic vs Milwaukee Bucks | 06:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-954cb8a74f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-954cb8a74f",
+                  "name": "Orlando Magic vs Milwaukee Bucks",
+                  "streams": [
+                    {
+                      "id": "st-954cb8a74f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-34ea25a7bd",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378296_hd/1798378296_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Orlando Magic",
+            "team_b": "Milwaukee Bucks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png",
+            "time": "06:00:00",
+            "date": "28/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21748279_3d874316_20261227.png?v=3d874316",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-0c63b4bc5f",
+          "name": "Miami Heat vs Charlotte Hornets | 06:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0c63b4bc5f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0c63b4bc5f",
+                  "name": "Miami Heat vs Charlotte Hornets",
+                  "streams": [
+                    {
+                      "id": "st-0c63b4bc5f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-221655b8c1",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378336_hd/1798378336_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Miami Heat",
+            "team_b": "Charlotte Hornets",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png",
+            "time": "06:00:00",
+            "date": "28/12",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39648276_0f336773_20261227.png?v=0f336773",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-b293bc6360",
           "name": "Saski Baskonia vs Pamesa Valencia | 02:30 30/12",
           "type": "single",
@@ -1241,6 +1457,87 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/10013273_9bc123b1_20261227.png?v=9bc123b1",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_tennis",
+      "name": "🎾 Tennis",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-aee3acef69",
+          "name": "Alexander Zverev vs Casper Ruud | 01:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aee3acef69",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-aee3acef69",
+                  "name": "Alexander Zverev vs Casper Ruud",
+                  "streams": [
+                    {
+                      "id": "st-aee3acef69",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ad9a0bef76",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378439_hd/1798378439_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Six Kings Slam",
+            "team_a": "Alexander Zverev",
+            "team_b": "Casper Ruud",
+            "logo_a": "https://static.flashscore.com/res/image/data/tO5cePjl-2DqYxEbl.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/EwLW3og5-6NHltuug.png",
+            "time": "01:00:00",
+            "date": "28/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/sed5gzm3epbx_5ea7bc53_20261227.png?v=5ea7bc53",
             "width": 1600,
             "height": 1200
           }
@@ -1550,6 +1847,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-e44b21f5a3",
+          "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs Round 3 Day 1 Evening | 02:15 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e44b21f5a3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e44b21f5a3",
+                  "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs Round 3 Day 1 Evening",
+                  "streams": [
+                    {
+                      "id": "st-e44b21f5a3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-679541e484",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378588_hd/1798378588_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "PDC",
+            "team_a": "Giải vô địch phi tiêu thế giới PDC 2027",
+            "team_b": "Round 3 Day 1 Evening",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeNJEBp5GfaoD6oJ8dGBFwjM7jSLwoKKjh4pgea7Lg-w&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhTYfjd33OSLsYrm5sAx9KotQENYZswcGnuXy_otti5w&s=10",
+            "time": "02:15:00",
+            "date": "28/12",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kbbrluvsvscn_810a912a_20261227.png?v=810a912a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1772,6 +2141,87 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dhh4x22247jm_3d9c567b_20261227.png?v=3d9c567b",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-d8bb5b0d9a",
+          "name": "Arizona Cardinals vs New Orleans Saints | 01:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d8bb5b0d9a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d8bb5b0d9a",
+                  "name": "Arizona Cardinals vs New Orleans Saints",
+                  "streams": [
+                    {
+                      "id": "st-d8bb5b0d9a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0e434ae8fe",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378746_hd/1798378746_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Arizona Cardinals",
+            "team_b": "New Orleans Saints",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VKf35yOV-6xMtJMrQ2bGuA_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VXbaB02tR54ZSCUrh13R6Q_96x96.png",
+            "time": "01:00:00",
+            "date": "28/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gst356lx4og3_a252b90f_20261227.png?v=a252b90f",
             "width": 1600,
             "height": 1200
           }
