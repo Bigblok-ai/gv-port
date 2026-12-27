@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-af933db5a0",
-          "name": "Sisaket FC vs Pattani | 18:30 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-af933db5a0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-af933db5a0",
-                  "name": "Sisaket FC vs Pattani",
-                  "streams": [
-                    {
-                      "id": "st-af933db5a0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e36cd9c238",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798347699_hd/1798347699_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Sisaket FC",
-            "team_b": "Pattani",
-            "logo_a": "https://images.keovip88.net/images/teams/sisaket-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/pattani.png",
-            "time": "18:30:00",
-            "date": "27/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20d133784999347178a_c59867a4_20261227.png?v=c59867a4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7f9a512bd2",
           "name": "Persib Bandung vs PSIM Yogyakarta | 19:00 27/12",
@@ -644,6 +572,95 @@
           }
         },
         {
+          "id": "gv-d6165a5151",
+          "name": "Crystal Palace vs Arsenal | 02:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d6165a5151",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d6165a5151",
+                  "name": "Crystal Palace vs Arsenal",
+                  "streams": [
+                    {
+                      "id": "st-d6165a5151",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2cc0aaf775",
+                          "name": "Fan Arsenal: Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798377976_hd/1798377976_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-6856899ad5",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798377963_hd/1798377963_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Crystal Palace",
+            "team_b": "Arsenal",
+            "logo_a": "https://images.keovip88.net/images/teams/crystal-palace.png",
+            "logo_b": "https://images.keovip88.net/images/teams/arsenal.png",
+            "time": "02:00:00",
+            "date": "28/12",
+            "blv": "Fan Arsenal: Ngọng, Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd9513378499931c856b_7e11ef0a_20261227.png?v=7e11ef0a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-9d8c28605c",
           "name": "Sydney FC vs FC Macarthur | 15:00 28/12",
           "type": "single",
@@ -863,7 +880,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -941,78 +958,6 @@
           }
         },
         {
-          "id": "gv-a52422c7e9",
-          "name": "Shanghai Jiushi Sharks vs Xinjiang Flying Tigers | 18:35 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a52422c7e9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a52422c7e9",
-                  "name": "Shanghai Jiushi Sharks vs Xinjiang Flying Tigers",
-                  "streams": [
-                    {
-                      "id": "st-a52422c7e9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6421985418",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798348213_hd/1798348213_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Shanghai Jiushi Sharks",
-            "team_b": "Xinjiang Flying Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d67cd54e91fe7a46a2f9bdd646544989.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
-            "time": "18:35:00",
-            "date": "27/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/23083475_55e144a2_20261227.png?v=55e144a2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-1b28cd0c4b",
           "name": "Leyma Coruna vs Unicaja | 22:30 27/12",
           "type": "single",
@@ -1080,6 +1025,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/d5w4gcur0vmj_3e28692b_20261227.png?v=3e28692b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-dff4305dcf",
+          "name": "Houston Rockets vs Oklahoma City Thunder | 03:30 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dff4305dcf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-dff4305dcf",
+                  "name": "Houston Rockets vs Oklahoma City Thunder",
+                  "streams": [
+                    {
+                      "id": "st-dff4305dcf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-00a675b334",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378098_hd/1798378098_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Houston Rockets",
+            "team_b": "Oklahoma City Thunder",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/cd4e8cb86960160ecba025ba8d73cd3f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png",
+            "time": "03:30:00",
+            "date": "28/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39509272_e429a364_20261227.png?v=e429a364",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-e8cfede311",
+          "name": "New York Knicks vs Brooklyn Nets | 06:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e8cfede311",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e8cfede311",
+                  "name": "New York Knicks vs Brooklyn Nets",
+                  "streams": [
+                    {
+                      "id": "st-e8cfede311",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-142a4909de",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798378155_hd/1798378155_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "New York Knicks",
+            "team_b": "Brooklyn Nets",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png",
+            "time": "06:00:00",
+            "date": "28/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/32748270_664ed4c6_20261227.png?v=664ed4c6",
             "width": 1600,
             "height": 1200
           }
