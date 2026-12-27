@@ -3106,7 +3106,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3179,6 +3179,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gst356lx4og3_a252b90f_20261228.png?v=a252b90f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3d0c837a3f",
+          "name": "San Francisco 49ers vs Kansas City Chiefs | 04:25 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3d0c837a3f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3d0c837a3f",
+                  "name": "San Francisco 49ers vs Kansas City Chiefs",
+                  "streams": [
+                    {
+                      "id": "st-3d0c837a3f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-99005b9b24",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798396685_hd/1798396685_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "San Francisco 49ers",
+            "team_b": "Kansas City Chiefs",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Sc-eM0054yQ9Pv4_HmNe0Q_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/UVLlczXJQ1wxxKMT9ShJQw_96x96.png",
+            "time": "04:25:00",
+            "date": "28/12",
+            "blv": "Riko",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/17en0qy807sz_dfc6970d_20261228.png?v=dfc6970d",
             "width": 1600,
             "height": 1200
           }
