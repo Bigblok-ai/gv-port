@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-509f692e7e",
-          "name": "FC Porto vs CD Nacional | 03:45 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-509f692e7e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-509f692e7e",
-                  "name": "FC Porto vs CD Nacional",
-                  "streams": [
-                    {
-                      "id": "st-509f692e7e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-847bed2767",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798482952_hd/1798482952_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "FC Porto",
-            "team_b": "CD Nacional",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-porto.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nacional-da-madeira.png",
-            "time": "03:45:00",
-            "date": "29/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db2121337849993471ce3_ad80e4a0_20261229.png?v=ad80e4a0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-ba825f1c31",
           "name": "Botafogo vs Bahia | 07:00 29/12",
@@ -3135,87 +3063,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dhh4x22247jm_3d9c567b_20261229.png?v=3d9c567b",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-3dd9a726fc",
-          "name": "Army Black Knights vs Virginia Tech Hokies | 02:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3dd9a726fc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3dd9a726fc",
-                  "name": "Army Black Knights vs Virginia Tech Hokies",
-                  "streams": [
-                    {
-                      "id": "st-3dd9a726fc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-efe29f6eef",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798472747_hd/1798472747_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NCAA - Military Bowl",
-            "team_a": "Army Black Knights",
-            "team_b": "Virginia Tech Hokies",
-            "logo_a": "https://static.flashscore.com/res/image/data/GrzSIHf5-lrmBkyL7.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4v7llwcM-vwai7dK9.png",
-            "time": "02:00:00",
-            "date": "29/12",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/1l0i9phwgi5e_18823397_20261229.png?v=18823397",
             "width": 1600,
             "height": 1200
           }
