@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2e381cb20f",
-          "name": "Globe Soccer Award vs Globe Soccer Award | 23:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2e381cb20f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2e381cb20f",
-                  "name": "Globe Soccer Award vs Globe Soccer Award",
-                  "streams": [
-                    {
-                      "id": "st-2e381cb20f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7d2bd37736",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798443770_hd/1798443770_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Globe Soccer Award",
-            "team_a": "Globe Soccer Award",
-            "team_b": "Globe Soccer Award",
-            "logo_a": "https://www.globesoccer.com/wp-content/uploads/2025/11/Globe_Soccer_Awards_Dubai_Edition_2025_single.jpg",
-            "logo_b": "https://www.globesoccer.com/wp-content/uploads/2026/11/globe-History-image-2025.jpg",
-            "time": "23:00:00",
-            "date": "28/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hp4jjm3ip1p3_f790e3a0_20261229.png?v=f790e3a0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-6ea54ddb4d",
           "name": "Al Ahly vs Ittihad Alexandria | 01:00 29/12",
