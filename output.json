@@ -737,6 +737,78 @@
           }
         },
         {
+          "id": "gv-ba825f1c31",
+          "name": "Botafogo vs Bahia | 07:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ba825f1c31",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ba825f1c31",
+                  "name": "Botafogo vs Bahia",
+                  "streams": [
+                    {
+                      "id": "st-ba825f1c31",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-01091fa024",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798450139_hd/1798450139_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Brazil",
+            "team_a": "Botafogo",
+            "team_b": "Bahia",
+            "logo_a": "https://static.flashscore.com/res/image/data/jBDSUABr-ldMpXQG1.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/f5V5z1Cr-dKUmd286.png",
+            "time": "07:00:00",
+            "date": "29/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/o9wi7taysetq_1b88c4b6_20261228.png?v=1b88c4b6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-43ae0f354c",
           "name": "Melbourne Victory FC vs Wellington Phoenix | 15:45 29/12",
           "type": "single",
@@ -812,7 +884,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -825,10 +897,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -877,7 +949,7 @@
             "time": "17:00:00",
             "date": "28/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1245,6 +1317,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39083471_5c3097eb_20261228.png?v=5c3097eb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-cb0fd8ae7e",
+          "name": "Toronto Raptors vs New Orleans Pelicans | 07:30 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cb0fd8ae7e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-cb0fd8ae7e",
+                  "name": "Toronto Raptors vs New Orleans Pelicans",
+                  "streams": [
+                    {
+                      "id": "st-cb0fd8ae7e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-92b7207cd5",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798450222_hd/1798450222_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Toronto Raptors",
+            "team_b": "New Orleans Pelicans",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
+            "time": "07:30:00",
+            "date": "29/12",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34748272_85463198_20261228.png?v=85463198",
             "width": 1600,
             "height": 1200
           }
