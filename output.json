@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e690af2597",
-          "name": "Al Jandal vs Al Ula | 19:30 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e690af2597",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e690af2597",
-                  "name": "Al Jandal vs Al Ula",
-                  "streams": [
-                    {
-                      "id": "st-e690af2597",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-847dfa5ae7",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798379628_hd/1798379628_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Arabia - Division 1",
-            "team_a": "Al Jandal",
-            "team_b": "Al Ula",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-AJgw8eaRwGb5-gy1x6GpadWWh-vAhvQ6gOJ5RyDwXQ&s",
-            "logo_b": "https://static.flashscore.com/res/image/data/zVXQXTXg-O0yydsS1.png",
-            "time": "19:30:00",
-            "date": "28/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/n5qzjmlk8uvd_ba0a4035_20261228.png?v=ba0a4035",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-013e9fa9bb",
-          "name": "Al Taee vs Al Jeel | 19:30 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-013e9fa9bb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-013e9fa9bb",
-                  "name": "Al Taee vs Al Jeel",
-                  "streams": [
-                    {
-                      "id": "st-013e9fa9bb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf8bfaf568",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798380801_hd/1798380801_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Arabia - Division 1",
-            "team_a": "Al Taee",
-            "team_b": "Al Jeel",
-            "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/21831.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Eyaf2bil-fe8kvGSu.png",
-            "time": "19:30:00",
-            "date": "28/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/mldw48qccyl9_799d88ec_20261228.png?v=799d88ec",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-f6f69b9b37",
           "name": "Al Anwar vs Al Raed | 21:50 28/12",
@@ -2333,7 +2189,7 @@
     },
     {
       "id": "cate_tennis",
-      "name": "🎾 Tennis",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2346,10 +2202,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2398,7 +2254,7 @@
             "time": "23:30:00",
             "date": "28/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
