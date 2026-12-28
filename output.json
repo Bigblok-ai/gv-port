@@ -596,83 +596,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (4 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2c8d51e2cb",
-          "name": "Denver Nuggets vs Indiana Pacers | 08:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2c8d51e2cb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2c8d51e2cb",
-                  "name": "Denver Nuggets vs Indiana Pacers",
-                  "streams": [
-                    {
-                      "id": "st-2c8d51e2cb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-15aa8187ed",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412069_hd/1798412069_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Denver Nuggets",
-            "team_b": "Indiana Pacers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3a8c9a8a304f078913c60b52698ab585.png",
-            "time": "08:00:00",
-            "date": "28/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22609276_e392151d_20261228.png?v=e392151d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0615ba3a7e",
           "name": "Golden State Warriors vs Minnesota Timberwolves | 08:30 28/12",
@@ -2951,78 +2879,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-9db1ea22b9",
-          "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs PDC 2027 | 19:40 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9db1ea22b9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9db1ea22b9",
-                  "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs PDC 2027",
-                  "streams": [
-                    {
-                      "id": "st-9db1ea22b9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-79be1b329a",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383418_hd/1798383418_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải vô địch phi tiêu thế giới PDC 2027",
-            "team_a": "Giải vô địch phi tiêu thế giới PDC 2027",
-            "team_b": "PDC 2027",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-yWFIeRA0sEXIC7Bg75XPkDsTwRLKACRrLF-0S-j51hE75kiY5jRWwA3&s=10",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUsGH6qPV4l6l-8J1e2ArehDph5xi47ljzKvi4-AiKSJs58rs1qfPdWvQ&s=10",
-            "time": "19:40:00",
-            "date": "28/12",
-            "blv": "Nem",
-            "is_live": false,
-            "cate_type": "formula1"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20f8rf3ws7w9_a8071c71_20261228.png?v=a8071c71",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-70ce2a3cae",
           "name": "KPC LIVE S7 vs KPC LIVE S7 | 20:00 28/12",
           "type": "single",
@@ -3050,11 +2906,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-4879b0ce2e",
+                          "id": "lnk-27f3f36fa4",
                           "name": "Ngu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1798383497_hd/1798383497_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383497_hd/1798383497_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
