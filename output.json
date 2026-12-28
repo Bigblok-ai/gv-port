@@ -3007,45 +3007,45 @@
       ]
     },
     {
-      "id": "cate_formula1",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-70ce2a3cae",
-          "name": "KPC LIVE S7 vs KPC LIVE S7 | 20:00 28/12",
+          "id": "gv-3dd9a726fc",
+          "name": "Army Black Knights vs Virginia Tech Hokies | 02:00 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-70ce2a3cae",
+              "id": "src-3dd9a726fc",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-70ce2a3cae",
-                  "name": "KPC LIVE S7 vs KPC LIVE S7",
+                  "id": "ct-3dd9a726fc",
+                  "name": "Army Black Knights vs Virginia Tech Hokies",
                   "streams": [
                     {
-                      "id": "st-70ce2a3cae",
+                      "id": "st-3dd9a726fc",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-27f3f36fa4",
-                          "name": "Ngu",
+                          "id": "lnk-efe29f6eef",
+                          "name": "Riko",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383497_hd/1798383497_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798472747_hd/1798472747_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3065,26 +3065,35 @@
             }
           ],
           "org_metadata": {
-            "league": "KPC",
-            "team_a": "KPC LIVE S7",
-            "team_b": "KPC LIVE S7",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbtqwkO2xUER2t2_kMa6D5kqDgI27Xck4aTBIRLjH8-A&s",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVCqFUDlr2Ih9jbvVhw6Af1fRK1gYSiOTGR5HlVhwbOJtrHkn78Buh5fBr&s=10",
-            "time": "20:00:00",
-            "date": "28/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "formula1"
+            "league": "NCAA - Military Bowl",
+            "team_a": "Army Black Knights",
+            "team_b": "Virginia Tech Hokies",
+            "logo_a": "https://static.flashscore.com/res/image/data/GrzSIHf5-lrmBkyL7.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/4v7llwcM-vwai7dK9.png",
+            "time": "02:00:00",
+            "date": "29/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/rjey1o07ld1u_1aa59b45_20261229.png?v=1aa59b45",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/1l0i9phwgi5e_18823397_20261229.png?v=18823397",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_formula1",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-b2403f867c",
           "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs PDC 2027 | 19:40 29/12",
@@ -3225,87 +3234,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/c27rxgs3bfcj_4d2f7964_20261229.png?v=4d2f7964",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-3dd9a726fc",
-          "name": "Army Black Knights vs Virginia Tech Hokies | 02:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3dd9a726fc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3dd9a726fc",
-                  "name": "Army Black Knights vs Virginia Tech Hokies",
-                  "streams": [
-                    {
-                      "id": "st-3dd9a726fc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-efe29f6eef",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798472747_hd/1798472747_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NCAA - Military Bowl",
-            "team_a": "Army Black Knights",
-            "team_b": "Virginia Tech Hokies",
-            "logo_a": "https://static.flashscore.com/res/image/data/GrzSIHf5-lrmBkyL7.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4v7llwcM-vwai7dK9.png",
-            "time": "02:00:00",
-            "date": "29/12",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/1l0i9phwgi5e_18823397_20261229.png?v=18823397",
             "width": 1600,
             "height": 1200
           }
