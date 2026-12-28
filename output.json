@@ -2270,83 +2270,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-5f241d5a0c",
-          "name": "Colorado Avalanche vs Anaheim Ducks | 08:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5f241d5a0c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5f241d5a0c",
-                  "name": "Colorado Avalanche vs Anaheim Ducks",
-                  "streams": [
-                    {
-                      "id": "st-5f241d5a0c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8c0eb6fcf0",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412419_hd/1798412419_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Colorado Avalanche",
-            "team_b": "Anaheim Ducks",
-            "logo_a": "https://static.flashscore.com/res/image/data/hzAqe0zB-UkrSKu1K.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/dGAnXtZg-QFG0DyKS.png",
-            "time": "08:00:00",
-            "date": "28/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/182e7yrkg8eh_f39d7a00_20261228.png?v=f39d7a00",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a59d6db323",
           "name": "5star vs Morningstar | 10:00 28/12",
