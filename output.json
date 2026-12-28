@@ -2126,83 +2126,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-a59d6db323",
-          "name": "5star vs Morningstar | 10:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a59d6db323",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a59d6db323",
-                  "name": "5star vs Morningstar",
-                  "streams": [
-                    {
-                      "id": "st-a59d6db323",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-84f8f0226a",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798412225_hd/1798412225_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "CS2-MaceMedia VOID Masters 2026",
-            "team_a": "5star",
-            "team_b": "Morningstar",
-            "logo_a": "https://img-cdn.hltv.org/teamlogo/pBTqJCv1AfJpZWmYUgNmRW.png?ixlib=java-2.1.0&w=200&s=30f24163aab43f5f6d45d8ec7fb31ed3",
-            "logo_b": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=200&s=0fb51ba74c1cab99159313a91831bfa3",
-            "time": "10:00:00",
-            "date": "28/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/fpb38jpsgudk_bf339e3a_20261228.png?v=bf339e3a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-52934ad19c",
           "name": "Lynn Vision vs WXM | 12:00 28/12",
