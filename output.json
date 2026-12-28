@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-9d8c28605c",
-          "name": "Sydney FC vs FC Macarthur | 15:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9d8c28605c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9d8c28605c",
-                  "name": "Sydney FC vs FC Macarthur",
-                  "streams": [
-                    {
-                      "id": "st-9d8c28605c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6ddd931408",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798347474_hd/1798347474_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Sydney FC",
-            "team_b": "FC Macarthur",
-            "logo_a": "https://images.keovip88.net/images/teams/sydney-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/fc-macarthur.png",
-            "time": "15:00:00",
-            "date": "28/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd9513378499931c857c_d34533a6_20261228.png?v=d34533a6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7f8f24f811",
           "name": "Arema Malang vs Persita Tangerang | 15:30 28/12",
@@ -3085,6 +3013,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-a5c367bb25",
+          "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027 | 19:40 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a5c367bb25",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a5c367bb25",
+                  "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027",
+                  "streams": [
+                    {
+                      "id": "st-a5c367bb25",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-79be1b329a",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383418_hd/1798383418_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "PDC",
+            "team_a": "Giải vô địch phi tiêu thế giới PDC 2027",
+            "team_b": "Giải vô địch phi tiêu thế giới PDC 2027",
+            "logo_a": "https://m.dongqiudi.com/_zb/img/vcg/VCG111688702116-m.jpg",
+            "logo_b": "https://m.dongqiudi.com/_zb/img/vcg/VCG111688702116-m.jpg",
+            "time": "19:40:00",
+            "date": "28/12",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "formula1"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/p6yen7gm59uq_4d2f7964_20261228.png?v=4d2f7964",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-70ce2a3cae",
           "name": "KPC LIVE S7 vs KPC LIVE S7 | 20:00 28/12",
