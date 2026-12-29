@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-82b5b2928c",
-          "name": "Everton vs Manchester City | 03:15 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-82b5b2928c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-82b5b2928c",
-                  "name": "Everton vs Manchester City",
-                  "streams": [
-                    {
-                      "id": "st-82b5b2928c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d9a47fb3aa",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474759_hd/1798474759_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Everton",
-            "team_b": "Manchester City",
-            "logo_a": "https://images.keovip88.net/images/teams/everton.png",
-            "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
-            "time": "03:15:00",
-            "date": "30/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd9913378499931c8826_b5266b9f_20261230.png?v=b5266b9f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c8667937a0",
           "name": "Avotthava PK vs Ratchaburi FC | 15:00 30/12",
