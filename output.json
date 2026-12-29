@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-bf2cbf0c2b",
-          "name": "Al-Sharjah vs Al Nasr Dubai | 19:55 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bf2cbf0c2b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bf2cbf0c2b",
-                  "name": "Al-Sharjah vs Al Nasr Dubai",
-                  "streams": [
-                    {
-                      "id": "st-bf2cbf0c2b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a6f87ca511",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798382881_hd/1798382881_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG UAE",
-            "team_a": "Al-Sharjah",
-            "team_b": "Al Nasr Dubai",
-            "logo_a": "https://images.keovip88.net/images/teams/al-sharjah.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-nasr-dubai.png",
-            "time": "19:55:00",
-            "date": "29/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6add46ca24d46db870f8a792_b6675863_20261229.png?v=b6675863",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b85fd642f6",
           "name": "Dubai United vs Khor Fakkan | 19:55 29/12",
