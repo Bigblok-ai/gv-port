@@ -2630,83 +2630,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport (2 LIVE)",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-72ce2816b8",
-          "name": "Edmonton Oilers vs Washington Capitals | 07:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-72ce2816b8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-72ce2816b8",
-                  "name": "Edmonton Oilers vs Washington Capitals",
-                  "streams": [
-                    {
-                      "id": "st-72ce2816b8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c700706a25",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798501328_hd/1798501328_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "Edmonton Oilers",
-            "team_b": "Washington Capitals",
-            "logo_a": "https://static.flashscore.com/res/image/data/pOwPVde5-8tsWJaGQ.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4OnfGCdM-CrRgOfUf.png",
-            "time": "07:00:00",
-            "date": "29/12",
-            "blv": "Fin",
-            "is_live": true,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hwsqgzire5hb_b44b23b2_20261229.png?v=b44b23b2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-376e17ec9a",
           "name": "Los Angeles Kings vs Vancouver Canucks | 09:30 29/12",
