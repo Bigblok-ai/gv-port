@@ -1239,49 +1239,40 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-fdced82e3d",
-          "name": "Suzhou Dragons Kentier vs Xinjiang Flying Tigers | 18:35 29/12",
+          "id": "gv-d1f8c46f58",
+          "name": "Al Naft vs Al Zawara | 20:30 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-fdced82e3d",
+              "id": "src-d1f8c46f58",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-fdced82e3d",
-                  "name": "Suzhou Dragons Kentier vs Xinjiang Flying Tigers",
+                  "id": "ct-d1f8c46f58",
+                  "name": "Al Naft vs Al Zawara",
                   "streams": [
                     {
-                      "id": "st-fdced82e3d",
+                      "id": "st-d1f8c46f58",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-4140aa0b39",
-                          "name": "Mickey",
+                          "id": "lnk-9edb366ee0",
+                          "name": "Tèo",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798383630_hd/1798383630_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798385618_hd/1798385618_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1301,26 +1292,35 @@
             }
           ],
           "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Suzhou Dragons Kentier",
-            "team_b": "Xinjiang Flying Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
-            "time": "18:35:00",
-            "date": "29/12",
-            "blv": "Mickey",
-            "is_live": true,
-            "cate_type": "basketball"
+            "league": "Iraq - Stars League ",
+            "team_a": "Al Naft",
+            "team_b": "Al Zawara",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64qiJhL1b9QhY0HdXO7lRuGl9wqi7Nq9E-Cy4wQczSg&s",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcn_XwPy9Bl_DTbDPn6VVX9VGhJnmgvwq57OfUR7dbCA&s=10",
+            "time": "20:30:00",
+            "date": "30/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21183474_14f5f633_20261229.png?v=14f5f633",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wfkyrw448vw4_2075c8e3_20261229.png?v=2075c8e3",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_basketball",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-935065c49c",
           "name": "Shenzhen Leopards vs Ningbo Rockets | 18:35 29/12",
