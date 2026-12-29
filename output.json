@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-43ae0f354c",
-          "name": "Melbourne Victory FC vs Wellington Phoenix | 15:45 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-43ae0f354c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-43ae0f354c",
-                  "name": "Melbourne Victory FC vs Wellington Phoenix",
-                  "streams": [
-                    {
-                      "id": "st-43ae0f354c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-38d180ea09",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798381480_hd/1798381480_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Melbourne Victory FC",
-            "team_b": "Wellington Phoenix",
-            "logo_a": "https://images.keovip88.net/images/teams/melbourne-victory.png",
-            "logo_b": "https://images.keovip88.net/images/teams/wellington-phoenix.png",
-            "time": "15:45:00",
-            "date": "29/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db2121337849993471d1b_91c4edf4_20261229.png?v=91c4edf4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4c525c7f56",
           "name": "Kheybar Khorramabad vs Esteghlal Tehran | 19:00 29/12",
