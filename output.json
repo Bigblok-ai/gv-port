@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4c525c7f56",
-          "name": "Kheybar Khorramabad vs Esteghlal Tehran | 19:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4c525c7f56",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4c525c7f56",
-                  "name": "Kheybar Khorramabad vs Esteghlal Tehran",
-                  "streams": [
-                    {
-                      "id": "st-4c525c7f56",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-df17c1d122",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798537398_hd/1798537398_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Iran",
-            "team_a": "Kheybar Khorramabad",
-            "team_b": "Esteghlal Tehran",
-            "logo_a": "https://images.keovip88.net/images/teams/kheybar-khorramabad.png",
-            "logo_b": "https://images.keovip88.net/images/teams/esteghlal-tehran.png",
-            "time": "19:00:00",
-            "date": "29/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6af7a4a524d46db870c86c25_aca7e281_20261229.png?v=aca7e281",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bf2cbf0c2b",
           "name": "Al-Sharjah vs Al Nasr Dubai | 19:55 29/12",
