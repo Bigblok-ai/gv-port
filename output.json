@@ -1322,8 +1322,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-ea5b9a9b90",
-          "name": "Fenerbahce Ulker vs Panathinaikos | 00:45 30/12",
+          "id": "gv-138a910ea5",
+          "name": "Real Madrid Teka vs Dubai | 03:00 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1333,78 +1333,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ea5b9a9b90",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ea5b9a9b90",
-                  "name": "Fenerbahce Ulker vs Panathinaikos",
-                  "streams": [
-                    {
-                      "id": "st-ea5b9a9b90",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9070e9caff",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474799_hd/1798474799_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Fenerbahce Ulker",
-            "team_b": "Panathinaikos",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad2880c512e15870ba354e89f5809541.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/81bfed8510a92e9b85ca73ef13f5e97a.png",
-            "time": "00:45:00",
-            "date": "30/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/28903279_5338dd83_20261230.png?v=5338dd83",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-138a910ea5",
-          "name": "Real Madrid Teka vs Dubai | 03:00 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1453,7 +1381,7 @@
             "time": "03:00:00",
             "date": "30/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
