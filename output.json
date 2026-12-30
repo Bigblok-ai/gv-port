@@ -233,78 +233,6 @@
           }
         },
         {
-          "id": "gv-8d4d29a54e",
-          "name": "Al Faisaly Amman vs Al Salt | 23:00 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8d4d29a54e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-8d4d29a54e",
-                  "name": "Al Faisaly Amman vs Al Salt",
-                  "streams": [
-                    {
-                      "id": "st-8d4d29a54e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-73b0d242b5",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798614965_hd/1798614965_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Jordan - Jordan League",
-            "team_a": "Al Faisaly Amman",
-            "team_b": "Al Salt",
-            "logo_a": "https://static.flashscore.com/res/image/data/8t0XF0eM-K8APFB8k.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/j9OWVtWg-rm5ZWem7.png",
-            "time": "23:00:00",
-            "date": "30/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/7ojcoej90ulv_b08d27cf_20261230.png?v=b08d27cf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-0a82ba1b9c",
           "name": "Coventry vs Brentford | 02:30 31/12",
           "type": "single",
@@ -1325,7 +1253,7 @@
     },
     {
       "id": "cate_tennis",
-      "name": "🎾 Tennis",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1338,10 +1266,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1390,7 +1318,7 @@
             "time": "23:30:00",
             "date": "30/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
