@@ -1324,6 +1324,159 @@
       ]
     },
     {
+      "id": "cate_tennis",
+      "name": "🎾 Tennis",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-51db78104f",
+          "name": "Carlos Alcaraz vs Alexander Zverev | 23:30 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-51db78104f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-51db78104f",
+                  "name": "Carlos Alcaraz vs Alexander Zverev",
+                  "streams": [
+                    {
+                      "id": "st-51db78104f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e822243d78",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798642544_hd/1798642544_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Six Kings Slam",
+            "team_a": "Carlos Alcaraz",
+            "team_b": "Alexander Zverev",
+            "logo_a": "https://static.flashscore.com/res/image/data/OfjQEPjl-KjZlrI8i.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/tO5cePjl-2DqYxEbl.png",
+            "time": "23:30:00",
+            "date": "30/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/q9jnaewo0r6g_d8da1fa6_20261230.png?v=d8da1fa6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-e823339677",
+          "name": "Lorenzo Musetti vs Novak Djokovic | 01:00 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e823339677",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e823339677",
+                  "name": "Lorenzo Musetti vs Novak Djokovic",
+                  "streams": [
+                    {
+                      "id": "st-e823339677",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-74c67d7b40",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798642673_hd/1798642673_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Six Kings Slam",
+            "team_a": "Lorenzo Musetti",
+            "team_b": "Novak Djokovic",
+            "logo_a": "https://static.flashscore.com/res/image/data/beye6ugl-dO8eBuOC.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/tSfwGCdM-MJZajegG.png",
+            "time": "01:00:00",
+            "date": "31/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/wm8mutg3ejc1_6703eab5_20261230.png?v=6703eab5",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_esport",
       "name": "🎮 Esport",
       "display": "vertical",
