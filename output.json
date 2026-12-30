@@ -524,83 +524,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-402c0ad886",
-          "name": "Efes Pilsen vs FC Barcelona | 00:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-402c0ad886",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-402c0ad886",
-                  "name": "Efes Pilsen vs FC Barcelona",
-                  "streams": [
-                    {
-                      "id": "st-402c0ad886",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1776e025b9",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798476714_hd/1798476714_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Efes Pilsen",
-            "team_b": "FC Barcelona",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/39e14cf9edd095fe5daed21f75b67bd3.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c98a3d8df4a10628be76ab5e38a4d65c.png",
-            "time": "00:30:00",
-            "date": "31/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/13013276_dabfa7c8_20261231.png?v=dabfa7c8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-24181dd980",
           "name": "Detroit Pistons vs New Orleans Pelicans | 07:00 31/12",
@@ -1043,8 +971,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-51db78104f",
-          "name": "Carlos Alcaraz vs Alexander Zverev | 23:30 30/12",
+          "id": "gv-e823339677",
+          "name": "Lorenzo Musetti vs Novak Djokovic | 01:00 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1054,78 +982,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-51db78104f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-51db78104f",
-                  "name": "Carlos Alcaraz vs Alexander Zverev",
-                  "streams": [
-                    {
-                      "id": "st-51db78104f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e822243d78",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798642544_hd/1798642544_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Six Kings Slam",
-            "team_a": "Carlos Alcaraz",
-            "team_b": "Alexander Zverev",
-            "logo_a": "https://static.flashscore.com/res/image/data/OfjQEPjl-KjZlrI8i.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/tO5cePjl-2DqYxEbl.png",
-            "time": "23:30:00",
-            "date": "30/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "tennis"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/q9jnaewo0r6g_d8da1fa6_20261231.png?v=d8da1fa6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-e823339677",
-          "name": "Lorenzo Musetti vs Novak Djokovic | 01:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1174,7 +1030,7 @@
             "time": "01:00:00",
             "date": "31/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
