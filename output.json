@@ -2589,6 +2589,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-d788578038",
+          "name": "Quads Kickstarter vs Quads Kickstarter | 21:00 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d788578038",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d788578038",
+                  "name": "Quads Kickstarter vs Quads Kickstarter",
+                  "streams": [
+                    {
+                      "id": "st-d788578038",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a329b5f029",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798606818_hd/1798606818_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "QPC",
+            "team_a": "Quads Kickstarter",
+            "team_b": "Quads Kickstarter",
+            "logo_a": "https://yt3.googleusercontent.com/pGjNfA0jq3_1lc0Airq6mfxS-5D1i8xyOYVYw-D27U7wpt8SNujZ_BdODKX2ngAZoN0W_JlcY70=s900-c-k-c0x00ffffff-no-rj",
+            "logo_b": "https://yt3.googleusercontent.com/pGjNfA0jq3_1lc0Airq6mfxS-5D1i8xyOYVYw-D27U7wpt8SNujZ_BdODKX2ngAZoN0W_JlcY70=s900-c-k-c0x00ffffff-no-rj",
+            "time": "21:00:00",
+            "date": "30/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "formula1"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/w8jlj0eodcbw_83abb96b_20261230.png?v=83abb96b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
