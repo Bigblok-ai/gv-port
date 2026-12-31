@@ -596,7 +596,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -674,6 +674,78 @@
           }
         },
         {
+          "id": "gv-e9f23bd76e",
+          "name": "Indiana Pacers vs Orlando Magic | 03:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e9f23bd76e",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e9f23bd76e",
+                  "name": "Indiana Pacers vs Orlando Magic",
+                  "streams": [
+                    {
+                      "id": "st-e9f23bd76e",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6195a58fb7",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798685904_hd/1798685904_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Indiana Pacers",
+            "team_b": "Orlando Magic",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3a8c9a8a304f078913c60b52698ab585.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
+            "time": "03:00:00",
+            "date": "01/01",
+            "blv": "Riko",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/33848272_2c5c53fb_20270101.png?v=2c5c53fb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2d1eef462c",
           "name": "Cleveland Cavaliers vs Los Angeles Clippers | 03:00 01/01",
           "type": "single",
@@ -746,78 +818,6 @@
           }
         },
         {
-          "id": "gv-e9f23bd76e",
-          "name": "Indiana Pacers vs Orlando Magic | 03:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e9f23bd76e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e9f23bd76e",
-                  "name": "Indiana Pacers vs Orlando Magic",
-                  "streams": [
-                    {
-                      "id": "st-e9f23bd76e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6195a58fb7",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798685904_hd/1798685904_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Indiana Pacers",
-            "team_b": "Orlando Magic",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3a8c9a8a304f078913c60b52698ab585.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
-            "time": "03:00:00",
-            "date": "01/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/33848272_2c5c53fb_20270101.png?v=2c5c53fb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-cba6a7b227",
           "name": "Atlanta Hawks vs Milwaukee Bucks | 03:00 01/01",
           "type": "single",
@@ -825,10 +825,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -877,7 +877,7 @@
             "time": "03:00:00",
             "date": "01/01",
             "blv": "Điếc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
