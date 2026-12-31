@@ -17,6 +17,150 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-515a8777cb",
+          "name": "Auckland FC vs Adelaide United FC | 11:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-515a8777cb",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-515a8777cb",
+                  "name": "Auckland FC vs Adelaide United FC",
+                  "streams": [
+                    {
+                      "id": "st-515a8777cb",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-211ed8869a",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760518_hd/1798760518_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Auckland FC",
+            "team_b": "Adelaide United FC",
+            "logo_a": "https://images.keovip88.net/images/teams/auckland-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/adelaide-united.png",
+            "time": "11:00:00",
+            "date": "01/01",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2c609213378499938ffcf3_2827dfbc_20270101.png?v=2827dfbc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7f116fdf93",
+          "name": "Kashima Antlers vs Gamba Osaka | 11:45 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7f116fdf93",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7f116fdf93",
+                  "name": "Kashima Antlers vs Gamba Osaka",
+                  "streams": [
+                    {
+                      "id": "st-7f116fdf93",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a686f69245",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760555_hd/1798760555_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Japan - Emperors Cup",
+            "team_a": "Kashima Antlers",
+            "team_b": "Gamba Osaka",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/uNmrpwD81EyvuuDOTK0cbA_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/EIY4eXUN0FJHMBDBAN-Mvw_96x96.png",
+            "time": "11:45:00",
+            "date": "01/01",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/bhnsbsuolnvq_de2c5799_20270101.png?v=de2c5799",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-009912d2a7",
           "name": "Millwall vs Wolves | 19:30 01/01",
           "type": "single",
@@ -741,6 +885,366 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38709273_4bdc3a00_20270101.png?v=4bdc3a00",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6bdaf7e024",
+          "name": "Oklahoma City Thunder vs Miami Heat | 08:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6bdaf7e024",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6bdaf7e024",
+                  "name": "Oklahoma City Thunder vs Miami Heat",
+                  "streams": [
+                    {
+                      "id": "st-6bdaf7e024",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4525441601",
+                          "name": "Nem",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760608_hd/1798760608_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Oklahoma City Thunder",
+            "team_b": "Miami Heat",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png",
+            "time": "08:00:00",
+            "date": "01/01",
+            "blv": "Nem",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20809276_336cd39e_20270101.png?v=336cd39e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-29c4c35f77",
+          "name": "New Orleans Pelicans vs Los Angeles Lakers | 08:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-29c4c35f77",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-29c4c35f77",
+                  "name": "New Orleans Pelicans vs Los Angeles Lakers",
+                  "streams": [
+                    {
+                      "id": "st-29c4c35f77",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d4ab634ff7",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760630_hd/1798760630_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "New Orleans Pelicans",
+            "team_b": "Los Angeles Lakers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png",
+            "time": "08:00:00",
+            "date": "01/01",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39709274_b7792900_20270101.png?v=b7792900",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2523543312",
+          "name": "Phoenix Suns vs New York Knicks | 09:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2523543312",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2523543312",
+                  "name": "Phoenix Suns vs New York Knicks",
+                  "streams": [
+                    {
+                      "id": "st-2523543312",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7531f4978c",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760651_hd/1798760651_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Phoenix Suns",
+            "team_b": "New York Knicks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
+            "time": "09:00:00",
+            "date": "01/01",
+            "blv": "Vịt",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21809277_956ac2ed_20270101.png?v=956ac2ed",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-292dbd0afa",
+          "name": "Wonju Dongbu Promy vs Changwon LG Sakers | 12:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-292dbd0afa",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-292dbd0afa",
+                  "name": "Wonju Dongbu Promy vs Changwon LG Sakers",
+                  "streams": [
+                    {
+                      "id": "st-292dbd0afa",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0e3e399476",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760672_hd/1798760672_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Wonju Dongbu Promy",
+            "team_b": "Changwon LG Sakers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad13a8e4c726a65f277f7da7a19a4126.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ccac4cdb678cc18454c6aecd42e321d6.png",
+            "time": "12:00:00",
+            "date": "01/01",
+            "blv": "Cận",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37960372_eec235b1_20270101.png?v=eec235b1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a21baa730b",
+          "name": "Ulsan Hyundai Mobis Phoebus vs Seoul SK Knights | 14:30 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a21baa730b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a21baa730b",
+                  "name": "Ulsan Hyundai Mobis Phoebus vs Seoul SK Knights",
+                  "streams": [
+                    {
+                      "id": "st-a21baa730b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6863a4eb83",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760694_hd/1798760694_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Ulsan Hyundai Mobis Phoebus",
+            "team_b": "Seoul SK Knights",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
+            "time": "14:30:00",
+            "date": "01/01",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/38960373_142698fc_20270101.png?v=142698fc",
             "width": 1600,
             "height": 1200
           }
