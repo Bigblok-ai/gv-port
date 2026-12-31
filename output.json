@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-5b420f8466",
-          "name": "Al Ittihad Jeddah vs Al-Taawon | 00:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5b420f8466",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5b420f8466",
-                  "name": "Al Ittihad Jeddah vs Al-Taawon",
-                  "streams": [
-                    {
-                      "id": "st-5b420f8466",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-02b2a560e5",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798725863_hd/1798725863_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al Ittihad Jeddah",
-            "team_b": "Al-Taawon",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ittihad.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-taawoun.png",
-            "time": "00:00:00",
-            "date": "01/01",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b10b13c24d46db870360941_bb57466d_20270101.png?v=bb57466d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-009912d2a7",
           "name": "Millwall vs Wolves | 19:30 01/01",
