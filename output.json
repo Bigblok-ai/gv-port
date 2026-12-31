@@ -1907,6 +1907,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-2edd8f3cdf",
+          "name": "GS Caltex Nữ vs SOOP SOOPers Nữ | 14:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2edd8f3cdf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2edd8f3cdf",
+                  "name": "GS Caltex Nữ vs SOOP SOOPers Nữ",
+                  "streams": [
+                    {
+                      "id": "st-2edd8f3cdf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-394c21414e",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760871_hd/1798760871_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hàn Quốc Volleyball League Nữ",
+            "team_a": "GS Caltex Nữ",
+            "team_b": "SOOP SOOPers Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/zaBfVVfM-jZFjtRuk.png",
+            "time": "14:00:00",
+            "date": "01/01",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/5a1a2xfo4gq5_f99e604f_20270101.png?v=f99e604f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2cdf3a4f7e",
           "name": "Osaka Bluteon vs Hokkaido Yellow Stars | 15:05 03/01",
           "type": "single",
@@ -1987,6 +2059,78 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-817bac2a75",
+          "name": "Rangers vs Stars | 09:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-817bac2a75",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-817bac2a75",
+                  "name": "Rangers vs Stars",
+                  "streams": [
+                    {
+                      "id": "st-817bac2a75",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-79dc8783e9",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760810_hd/1798760810_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "Rangers",
+            "team_b": "Stars",
+            "logo_a": "https://static.flashscore.com/res/image/data/QB4GmWBr-nDR1Ewvl.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/zNemh2Xg-hQU6HNTr.png",
+            "time": "09:00:00",
+            "date": "01/01",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/y0h0145zihcg_ec27e719_20270101.png?v=ec27e719",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-ec7197097e",
           "name": "Wild vs Penguins | 06:00 02/01",
@@ -2863,6 +3007,231 @@
       ]
     },
     {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-9b0a06085f",
+          "name": "Baltimore Ravens vs Cincinnati Bengals | 08:15 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9b0a06085f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9b0a06085f",
+                  "name": "Baltimore Ravens vs Cincinnati Bengals",
+                  "streams": [
+                    {
+                      "id": "st-9b0a06085f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-32f6129c60",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760746_hd/1798760746_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Baltimore Ravens",
+            "team_b": "Cincinnati Bengals",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4o4skCUO63LJdhtbyNbtCQ_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WCVajjIFMyLDIeGymbgJRg_96x96.png",
+            "time": "08:15:00",
+            "date": "01/01",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/377m5knpfuj0_fe54b89c_20270101.png?v=fe54b89c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-705f8ac30b",
+          "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes | 23:50 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-705f8ac30b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-705f8ac30b",
+                  "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
+                  "streams": [
+                    {
+                      "id": "st-705f8ac30b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-de023eab19",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686217_hd/1798686217_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Tứ Kết NCAA: ''Goodyear Cotton Bowl''",
+            "team_a": "Notre Dame Fighting Irish",
+            "team_b": "Iowa Hawkeyes",
+            "logo_a": "https://static.flashscore.com/res/image/data/AcFaZqAr-tnXVfe4U.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",
+            "time": "23:50:00",
+            "date": "01/01",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/yvgq5kp6pi9f_c21a4cce_20270101.png?v=c21a4cce",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7abbfeb27b",
+          "name": "Georgia Bulldogs vs BYU Cougars | 04:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7abbfeb27b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7abbfeb27b",
+                  "name": "Georgia Bulldogs vs BYU Cougars",
+                  "streams": [
+                    {
+                      "id": "st-7abbfeb27b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6971c7c6b1",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686353_hd/1798686353_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Tứ Kết NCAA: ''The Peach Bowl''",
+            "team_a": "Georgia Bulldogs",
+            "team_b": "BYU Cougars",
+            "logo_a": "https://static.flashscore.com/res/image/data/2Z4WEQFG-vy4cOz7a.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/bHobPyFa-bsWICHeI.png",
+            "time": "04:00:00",
+            "date": "02/01",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pwrpl8orcz96_469ed217_20270101.png?v=469ed217",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_formula1",
       "name": "🏅 Thể Thao",
       "display": "vertical",
@@ -3009,159 +3378,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/72d83umxv111_fd781f24_20270101.png?v=fd781f24",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-705f8ac30b",
-          "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes | 23:50 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-705f8ac30b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-705f8ac30b",
-                  "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
-                  "streams": [
-                    {
-                      "id": "st-705f8ac30b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-de023eab19",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686217_hd/1798686217_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Tứ Kết NCAA: ''Goodyear Cotton Bowl''",
-            "team_a": "Notre Dame Fighting Irish",
-            "team_b": "Iowa Hawkeyes",
-            "logo_a": "https://static.flashscore.com/res/image/data/AcFaZqAr-tnXVfe4U.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",
-            "time": "23:50:00",
-            "date": "01/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/yvgq5kp6pi9f_c21a4cce_20270101.png?v=c21a4cce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7abbfeb27b",
-          "name": "Georgia Bulldogs vs BYU Cougars | 04:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7abbfeb27b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7abbfeb27b",
-                  "name": "Georgia Bulldogs vs BYU Cougars",
-                  "streams": [
-                    {
-                      "id": "st-7abbfeb27b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6971c7c6b1",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686353_hd/1798686353_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Tứ Kết NCAA: ''The Peach Bowl''",
-            "team_a": "Georgia Bulldogs",
-            "team_b": "BYU Cougars",
-            "logo_a": "https://static.flashscore.com/res/image/data/2Z4WEQFG-vy4cOz7a.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/bHobPyFa-bsWICHeI.png",
-            "time": "04:00:00",
-            "date": "02/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pwrpl8orcz96_469ed217_20270101.png?v=469ed217",
             "width": 1600,
             "height": 1200
           }
