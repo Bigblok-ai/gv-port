@@ -458,6 +458,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-8b70541c37",
+          "name": "Illawarra Hawks vs South East Melbourne Phoenix | 13:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8b70541c37",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-8b70541c37",
+                  "name": "Illawarra Hawks vs South East Melbourne Phoenix",
+                  "streams": [
+                    {
+                      "id": "st-8b70541c37",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d6a4fb8fd3",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798695112_hd/1798695112_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball League(Australia)",
+            "team_a": "Illawarra Hawks",
+            "team_b": "South East Melbourne Phoenix",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e97aa6ff62044e05b1dc126043568a18.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5c63f30ad74c5c5159f1e7695173ae5.png",
+            "time": "13:30:00",
+            "date": "31/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29132274_65ff094c_20261231.png?v=65ff094c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2282801364",
           "name": "Cairns Taipans vs New Zealand Breakers | 15:30 31/12",
           "type": "single",
