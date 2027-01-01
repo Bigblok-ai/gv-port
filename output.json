@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-009912d2a7",
-          "name": "Millwall vs Wolves | 19:30 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-009912d2a7",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-009912d2a7",
-                  "name": "Millwall vs Wolves",
-                  "streams": [
-                    {
-                      "id": "st-009912d2a7",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ca919300da",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798545975_hd/1798545975_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Millwall",
-            "team_b": "Wolves",
-            "logo_a": "https://images.keovip88.net/images/teams/millwall.png",
-            "logo_b": "https://images.keovip88.net/images/teams/wolves.png",
-            "time": "19:30:00",
-            "date": "01/01",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2c609213378499938ffd3c_7681cf37_20270101.png?v=7681cf37",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7c5903d8f2",
           "name": "Abha vs Al-Fateh SC | 19:50 01/01",
@@ -2648,7 +2576,7 @@
     },
     {
       "id": "cate_formula1",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2661,10 +2589,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -2713,7 +2641,7 @@
             "time": "19:40:00",
             "date": "01/01",
             "blv": "Nem",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "formula1"
           },
           "image": {
