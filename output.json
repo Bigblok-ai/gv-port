@@ -3237,6 +3237,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-e287c780f4",
+          "name": "Washington Commanders vs Jacksonville Jaguars | 04:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e287c780f4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e287c780f4",
+                  "name": "Washington Commanders vs Jacksonville Jaguars",
+                  "streams": [
+                    {
+                      "id": "st-e287c780f4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d54ae401f6",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798785256_hd/1798785256_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Washington Commanders",
+            "team_b": "Jacksonville Jaguars",
+            "logo_a": "https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/CppQTQil-4W6lTFv5.png",
+            "time": "04:30:00",
+            "date": "03/01",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/k7nern893ik3_6b0145b6_20270101.png?v=6b0145b6",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
