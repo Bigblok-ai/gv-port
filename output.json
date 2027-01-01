@@ -812,7 +812,7 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -969,10 +969,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -989,11 +989,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-4525441601",
-                          "name": "Nem",
+                          "id": "lnk-b1d120fb50",
+                          "name": "Trực Tiếp Nhà Đài",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760608_hd/1798760608_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798764854_hd/1798764854_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1020,8 +1020,8 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png",
             "time": "08:00:00",
             "date": "01/01",
-            "blv": "Nem",
-            "is_live": false,
+            "blv": "Trực Tiếp Nhà Đài",
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
