@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-515a8777cb",
-          "name": "Auckland FC vs Adelaide United FC | 11:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-515a8777cb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-515a8777cb",
-                  "name": "Auckland FC vs Adelaide United FC",
-                  "streams": [
-                    {
-                      "id": "st-515a8777cb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-211ed8869a",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760518_hd/1798760518_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Auckland FC",
-            "team_b": "Adelaide United FC",
-            "logo_a": "https://images.keovip88.net/images/teams/auckland-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/adelaide-united.png",
-            "time": "11:00:00",
-            "date": "01/01",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2c609213378499938ffcf3_2827dfbc_20270101.png?v=2827dfbc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7f116fdf93",
           "name": "Kashima Antlers vs Gamba Osaka | 11:45 01/01",
@@ -156,6 +84,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/bhnsbsuolnvq_de2c5799_20270101.png?v=de2c5799",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-14e0e453d1",
+          "name": "Western Sydney Wanderers vs FC Macarthur | 15:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-14e0e453d1",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-14e0e453d1",
+                  "name": "Western Sydney Wanderers vs FC Macarthur",
+                  "streams": [
+                    {
+                      "id": "st-14e0e453d1",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f442c2179a",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798782959_hd/1798782959_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Western Sydney Wanderers",
+            "team_b": "FC Macarthur",
+            "logo_a": "https://images.keovip88.net/images/teams/western-sydney.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-macarthur.png",
+            "time": "15:00:00",
+            "date": "01/01",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2c609213378499938ffd0c_84cfd5cc_20270101.png?v=84cfd5cc",
             "width": 1600,
             "height": 1200
           }
@@ -300,6 +300,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b10b13c24d46db870360929_581f7c3b_20270101.png?v=581f7c3b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-63ac190156",
+          "name": "Muaither SC vs Al Mesaimeer | 20:15 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-63ac190156",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-63ac190156",
+                  "name": "Muaither SC vs Al Mesaimeer",
+                  "streams": [
+                    {
+                      "id": "st-63ac190156",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2abb975979",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798783016_hd/1798783016_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Qatar - Emir Cup",
+            "team_a": "Muaither SC",
+            "team_b": "Al Mesaimeer",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNF50WphSkDK9bfjXrmxd6WVAmhcx8Qk9n7vuEb9iRA&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQV8Z04dPpF8O-p0ISEL1qrX6QJ-YJvLs2-0VK8c0rXg&s",
+            "time": "20:15:00",
+            "date": "01/01",
+            "blv": "Fin",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/sqrx1b8kt7m1_01e02a39_20270101.png?v=01e02a39",
             "width": 1600,
             "height": 1200
           }
