@@ -1705,6 +1705,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-284013d30b",
+          "name": "Sporting CP vs Santa Clara | 03:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-284013d30b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-284013d30b",
+                  "name": "Sporting CP vs Santa Clara",
+                  "streams": [
+                    {
+                      "id": "st-284013d30b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-93cb394eb2",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798785076_hd/1798785076_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "Sporting CP",
+            "team_b": "Santa Clara",
+            "logo_a": "https://images.keovip88.net/images/teams/sporting-cp.png",
+            "logo_b": "https://images.keovip88.net/images/teams/santa-clara.png",
+            "time": "03:30:00",
+            "date": "03/01",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2f039c1337849993031d89_24912bbb_20270102.png?v=24912bbb",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
