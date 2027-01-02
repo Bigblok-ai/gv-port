@@ -2528,83 +2528,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-2cedf32e68",
-          "name": "Vakifbank Nữ vs Goztepe Nữ | 18:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2cedf32e68",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-2cedf32e68",
-                  "name": "Vakifbank Nữ vs Goztepe Nữ",
-                  "streams": [
-                    {
-                      "id": "st-2cedf32e68",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7cc55f5d78",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798856782_hd/1798856782_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkey Sultanlar Ligi Nữ",
-            "team_a": "Vakifbank Nữ",
-            "team_b": "Goztepe Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/CS0WQUh5-27rUgAz8.png",
-            "time": "18:00:00",
-            "date": "02/01",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lvsludyfwwkq_6700f6c2_20270102.png?v=6700f6c2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-5523572ce7",
           "name": "Fenerbahce Nữ vs Besiktas Nữ | 23:00 02/01",
