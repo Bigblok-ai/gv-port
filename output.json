@@ -1722,6 +1722,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-d0a87f9f94",
+          "name": "Bangkok Glass vs Ratchaburi FC | 19:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d0a87f9f94",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d0a87f9f94",
+                  "name": "Bangkok Glass vs Ratchaburi FC",
+                  "streams": [
+                    {
+                      "id": "st-d0a87f9f94",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e2d7f946d3",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798728008_hd/1798728008_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Thái Lan",
+            "team_a": "Bangkok Glass",
+            "team_b": "Ratchaburi FC",
+            "logo_a": "https://images.keovip88.net/images/teams/bg-pathum-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ratchaburi-fc.png",
+            "time": "19:00:00",
+            "date": "03/01",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b31a6a51337849993a63f8244_6e029702_20270102.png?v=6e029702",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
